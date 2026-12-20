@@ -1,0 +1,6320 @@
+fileFormatVersion: 2
+guid: 1b6f1338dd59b264fa57954bbd846fd3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2603621071176236158
+    second: Enemy_Turuncu_Zirhli_0
+  - first:
+      213: -5208782022690737078
+    second: Enemy_Turuncu_Zirhli_1
+  - first:
+      213: -2206643749663604946
+    second: Enemy_Turuncu_Zirhli_2
+  - first:
+      213: 7283743557162594245
+    second: Enemy_Turuncu_Zirhli_3
+  - first:
+      213: -4180781267666624920
+    second: Enemy_Turuncu_Zirhli_4
+  - first:
+      213: -8865639598399419009
+    second: Enemy_Turuncu_Zirhli_5
+  - first:
+      213: 7300408020252233714
+    second: Enemy_Turuncu_Zirhli_6
+  - first:
+      213: 5944653373177295278
+    second: Enemy_Turuncu_Zirhli_7
+  - first:
+      213: 6895865610241241103
+    second: Enemy_Turuncu_Zirhli_8
+  - first:
+      213: 1392780579722560894
+    second: Enemy_Turuncu_Zirhli_9
+  - first:
+      213: -2337640919973668024
+    second: Enemy_Turuncu_Zirhli_10
+  - first:
+      213: 8342486474209296922
+    second: Enemy_Turuncu_Zirhli_11
+  - first:
+      213: 4824125833257861293
+    second: Enemy_Turuncu_Zirhli_12
+  - first:
+      213: 6439854409472707014
+    second: Enemy_Turuncu_Zirhli_13
+  - first:
+      213: 654466643254943593
+    second: Enemy_Turuncu_Zirhli_14
+  - first:
+      213: 8933283244843015351
+    second: Enemy_Turuncu_Zirhli_15
+  - first:
+      213: 1777228129311593865
+    second: Enemy_Turuncu_Zirhli_16
+  - first:
+      213: -5799893435884722892
+    second: Enemy_Turuncu_Zirhli_17
+  - first:
+      213: 3381912811965667413
+    second: Enemy_Turuncu_Zirhli_18
+  - first:
+      213: 8013697905200837685
+    second: Enemy_Turuncu_Zirhli_19
+  - first:
+      213: -6394114003388114563
+    second: Enemy_Turuncu_Zirhli_20
+  - first:
+      213: -6670034282964306149
+    second: Enemy_Turuncu_Zirhli_21
+  - first:
+      213: -7300637962983521896
+    second: Enemy_Turuncu_Zirhli_22
+  - first:
+      213: 2175737166233326068
+    second: Enemy_Turuncu_Zirhli_23
+  - first:
+      213: 8699828793301568014
+    second: Enemy_Turuncu_Zirhli_24
+  - first:
+      213: 6534987340237767745
+    second: Enemy_Turuncu_Zirhli_25
+  - first:
+      213: 5009982241206142184
+    second: Enemy_Turuncu_Zirhli_26
+  - first:
+      213: -3845356449521962757
+    second: Enemy_Turuncu_Zirhli_27
+  - first:
+      213: -2436381592578957376
+    second: Enemy_Turuncu_Zirhli_28
+  - first:
+      213: 1303939911423933302
+    second: Enemy_Turuncu_Zirhli_29
+  - first:
+      213: -4107929059591536380
+    second: Enemy_Turuncu_Zirhli_30
+  - first:
+      213: 5105698202453515699
+    second: Enemy_Turuncu_Zirhli_31
+  - first:
+      213: -6867287069102989083
+    second: Enemy_Turuncu_Zirhli_32
+  - first:
+      213: -5528474600539666886
+    second: Enemy_Turuncu_Zirhli_33
+  - first:
+      213: 1225583197438595898
+    second: Enemy_Turuncu_Zirhli_34
+  - first:
+      213: -7711193616073988371
+    second: Enemy_Turuncu_Zirhli_35
+  - first:
+      213: 2173393002800497339
+    second: Enemy_Turuncu_Zirhli_36
+  - first:
+      213: -859864976301376884
+    second: Enemy_Turuncu_Zirhli_37
+  - first:
+      213: 2924336806176607872
+    second: Enemy_Turuncu_Zirhli_38
+  - first:
+      213: 5616573960701346556
+    second: Enemy_Turuncu_Zirhli_39
+  - first:
+      213: 162463163927273867
+    second: Enemy_Turuncu_Zirhli_40
+  - first:
+      213: -5225661641514034754
+    second: Enemy_Turuncu_Zirhli_41
+  - first:
+      213: 1190653112127718665
+    second: Enemy_Turuncu_Zirhli_42
+  - first:
+      213: -7963712112441862120
+    second: Enemy_Turuncu_Zirhli_43
+  - first:
+      213: 4614538596687730042
+    second: Enemy_Turuncu_Zirhli_44
+  - first:
+      213: 4595366135979402028
+    second: Enemy_Turuncu_Zirhli_45
+  - first:
+      213: 3746560279724546089
+    second: Enemy_Turuncu_Zirhli_46
+  - first:
+      213: 3836001187948974604
+    second: Enemy_Turuncu_Zirhli_47
+  - first:
+      213: 73285946782433017
+    second: Enemy_Turuncu_Zirhli_48
+  - first:
+      213: 3793855297521807462
+    second: Enemy_Turuncu_Zirhli_49
+  - first:
+      213: 4771056948291825709
+    second: Enemy_Turuncu_Zirhli_50
+  - first:
+      213: -8677292157838021968
+    second: Enemy_Turuncu_Zirhli_51
+  - first:
+      213: -3227200279321058483
+    second: Enemy_Turuncu_Zirhli_52
+  - first:
+      213: 2939339802045295569
+    second: Enemy_Turuncu_Zirhli_53
+  - first:
+      213: -3917180519272879460
+    second: Enemy_Turuncu_Zirhli_54
+  - first:
+      213: -2617394129204000527
+    second: Enemy_Turuncu_Zirhli_55
+  - first:
+      213: -7064325230437356258
+    second: Enemy_Turuncu_Zirhli_56
+  - first:
+      213: -3165254544594780390
+    second: Enemy_Turuncu_Zirhli_57
+  - first:
+      213: -8697753838227844859
+    second: Enemy_Turuncu_Zirhli_58
+  - first:
+      213: -5331842712257744647
+    second: Enemy_Turuncu_Zirhli_59
+  - first:
+      213: -5039299543102778389
+    second: Enemy_Turuncu_Zirhli_60
+  - first:
+      213: 8515626167188023921
+    second: Enemy_Turuncu_Zirhli_61
+  - first:
+      213: -4749045746290714066
+    second: Enemy_Turuncu_Zirhli_62
+  - first:
+      213: -4339735001689618669
+    second: Enemy_Turuncu_Zirhli_63
+  - first:
+      213: -8755424168734522239
+    second: Enemy_Turuncu_Zirhli_64
+  - first:
+      213: -1393379848078147725
+    second: Enemy_Turuncu_Zirhli_65
+  - first:
+      213: 384917293092686525
+    second: Enemy_Turuncu_Zirhli_66
+  - first:
+      213: 5553004562104233393
+    second: Enemy_Turuncu_Zirhli_67
+  - first:
+      213: -2187003246195074791
+    second: Enemy_Turuncu_Zirhli_68
+  - first:
+      213: 8823315589483773692
+    second: Enemy_Turuncu_Zirhli_69
+  - first:
+      213: -4753762370945985703
+    second: Enemy_Turuncu_Zirhli_70
+  - first:
+      213: -2134334804948532598
+    second: Enemy_Turuncu_Zirhli_71
+  - first:
+      213: 232131234884169493
+    second: Enemy_Turuncu_Zirhli_72
+  - first:
+      213: -227007304930164858
+    second: Enemy_Turuncu_Zirhli_73
+  - first:
+      213: -6164226862896215556
+    second: Enemy_Turuncu_Zirhli_74
+  - first:
+      213: -4266512938528326757
+    second: Enemy_Turuncu_Zirhli_75
+  - first:
+      213: 1224496345512804585
+    second: Enemy_Turuncu_Zirhli_76
+  - first:
+      213: 6561821120150048606
+    second: Enemy_Turuncu_Zirhli_77
+  - first:
+      213: 8942620632416105333
+    second: Enemy_Turuncu_Zirhli_78
+  - first:
+      213: -210776297605976578
+    second: Enemy_Turuncu_Zirhli_79
+  - first:
+      213: -3253355315086834741
+    second: Enemy_Turuncu_Zirhli_80
+  - first:
+      213: 991819257930166803
+    second: Enemy_Turuncu_Zirhli_81
+  - first:
+      213: 5143837113761226870
+    second: Enemy_Turuncu_Zirhli_82
+  - first:
+      213: 1905272166166401969
+    second: Enemy_Turuncu_Zirhli_83
+  - first:
+      213: 9187191543365040338
+    second: Enemy_Turuncu_Zirhli_84
+  - first:
+      213: 264575640407132413
+    second: Enemy_Turuncu_Zirhli_85
+  - first:
+      213: 6535376042603371670
+    second: Enemy_Turuncu_Zirhli_86
+  - first:
+      213: 7754345799206035003
+    second: Enemy_Turuncu_Zirhli_87
+  - first:
+      213: 255308855321036966
+    second: Enemy_Turuncu_Zirhli_88
+  - first:
+      213: 2886090944450805825
+    second: Enemy_Turuncu_Zirhli_89
+  - first:
+      213: 3270888680099554374
+    second: Enemy_Turuncu_Zirhli_90
+  - first:
+      213: -2859311694350901812
+    second: Enemy_Turuncu_Zirhli_91
+  - first:
+      213: 3757823514056871010
+    second: Enemy_Turuncu_Zirhli_92
+  - first:
+      213: 4699127909108338081
+    second: Enemy_Turuncu_Zirhli_93
+  - first:
+      213: 5508500852408963998
+    second: Enemy_Turuncu_Zirhli_94
+  - first:
+      213: -1317311142500665656
+    second: Enemy_Turuncu_Zirhli_95
+  - first:
+      213: 398689857760411772
+    second: Enemy_Turuncu_Zirhli_96
+  - first:
+      213: 3708484699449047134
+    second: Enemy_Turuncu_Zirhli_97
+  - first:
+      213: -3161039683663934790
+    second: Enemy_Turuncu_Zirhli_98
+  - first:
+      213: 4063655270911196762
+    second: Enemy_Turuncu_Zirhli_99
+  - first:
+      213: -6479231542165939455
+    second: Enemy_Turuncu_Zirhli_100
+  - first:
+      213: -633600652636142144
+    second: Enemy_Turuncu_Zirhli_101
+  - first:
+      213: -8524832515056334865
+    second: Enemy_Turuncu_Zirhli_102
+  - first:
+      213: 3365504067955576530
+    second: Enemy_Turuncu_Zirhli_103
+  - first:
+      213: 2279196959554641846
+    second: Enemy_Turuncu_Zirhli_104
+  - first:
+      213: 5611940956859879953
+    second: Enemy_Turuncu_Zirhli_105
+  - first:
+      213: 1161619207597776948
+    second: Enemy_Turuncu_Zirhli_106
+  - first:
+      213: 5814717201910772152
+    second: Enemy_Turuncu_Zirhli_107
+  - first:
+      213: 8983858237413670436
+    second: Enemy_Turuncu_Zirhli_108
+  - first:
+      213: 1738846564234343483
+    second: Enemy_Turuncu_Zirhli_109
+  - first:
+      213: -3441087036876085721
+    second: Enemy_Turuncu_Zirhli_110
+  - first:
+      213: 2392806999587775109
+    second: Enemy_Turuncu_Zirhli_111
+  - first:
+      213: 7711725872714123634
+    second: Enemy_Turuncu_Zirhli_112
+  - first:
+      213: -6720218248022618453
+    second: Enemy_Turuncu_Zirhli_113
+  - first:
+      213: -4165033757763651968
+    second: Enemy_Turuncu_Zirhli_114
+  - first:
+      213: 7146719970090000651
+    second: Enemy_Turuncu_Zirhli_115
+  - first:
+      213: -249089344261579191
+    second: Enemy_Turuncu_Zirhli_116
+  - first:
+      213: 2360900869388449543
+    second: Enemy_Turuncu_Zirhli_117
+  - first:
+      213: 2977701438643557805
+    second: Enemy_Turuncu_Zirhli_118
+  - first:
+      213: -3869947819881094385
+    second: Enemy_Turuncu_Zirhli_119
+  - first:
+      213: -853878817266228008
+    second: Enemy_Turuncu_Zirhli_120
+  - first:
+      213: 8998235551122511317
+    second: Enemy_Turuncu_Zirhli_121
+  - first:
+      213: -212590565247037676
+    second: Enemy_Turuncu_Zirhli_122
+  - first:
+      213: -1815010485982512939
+    second: Enemy_Turuncu_Zirhli_123
+  - first:
+      213: -6785288498175759863
+    second: Enemy_Turuncu_Zirhli_124
+  - first:
+      213: -4088921727023969116
+    second: Enemy_Turuncu_Zirhli_125
+  - first:
+      213: -2459895093573262525
+    second: Enemy_Turuncu_Zirhli_126
+  - first:
+      213: -4390612689441246580
+    second: Enemy_Turuncu_Zirhli_127
+  - first:
+      213: 5044875779803529820
+    second: Enemy_Turuncu_Zirhli_128
+  - first:
+      213: 3149141308578272543
+    second: Enemy_Turuncu_Zirhli_129
+  - first:
+      213: 4936032253856855285
+    second: Enemy_Turuncu_Zirhli_130
+  - first:
+      213: -5369901025858676271
+    second: Enemy_Turuncu_Zirhli_131
+  - first:
+      213: 7887200493304491367
+    second: Enemy_Turuncu_Zirhli_132
+  - first:
+      213: -3858891583264371515
+    second: Enemy_Turuncu_Zirhli_133
+  - first:
+      213: 1820098676742418364
+    second: Enemy_Turuncu_Zirhli_134
+  - first:
+      213: 6595464436643932703
+    second: Enemy_Turuncu_Zirhli_135
+  - first:
+      213: 1866441787046038547
+    second: Enemy_Turuncu_Zirhli_136
+  - first:
+      213: -5828131918884795532
+    second: Enemy_Turuncu_Zirhli_137
+  - first:
+      213: 4022831176717255862
+    second: Enemy_Turuncu_Zirhli_138
+  - first:
+      213: 4335385978834429974
+    second: Enemy_Turuncu_Zirhli_139
+  - first:
+      213: 9209255521400677317
+    second: Enemy_Turuncu_Zirhli_140
+  - first:
+      213: -8728880180012749853
+    second: Enemy_Turuncu_Zirhli_141
+  - first:
+      213: -1229680501001029028
+    second: Enemy_Turuncu_Zirhli_142
+  - first:
+      213: -2454387658094611566
+    second: Enemy_Turuncu_Zirhli_143
+  - first:
+      213: 7865724220996254035
+    second: Enemy_Turuncu_Zirhli_144
+  - first:
+      213: -4502716856519643737
+    second: Enemy_Turuncu_Zirhli_145
+  - first:
+      213: 5138461239779367669
+    second: Enemy_Turuncu_Zirhli_146
+  - first:
+      213: -1158008054861435928
+    second: Enemy_Turuncu_Zirhli_147
+  - first:
+      213: -2302232299766394416
+    second: Enemy_Turuncu_Zirhli_148
+  - first:
+      213: 7140124554183827614
+    second: Enemy_Turuncu_Zirhli_149
+  - first:
+      213: -2046305664589233902
+    second: Enemy_Turuncu_Zirhli_150
+  - first:
+      213: -7419320061852914315
+    second: Enemy_Turuncu_Zirhli_151
+  - first:
+      213: 4474352976732703633
+    second: Enemy_Turuncu_Zirhli_152
+  - first:
+      213: 412047131022549781
+    second: Enemy_Turuncu_Zirhli_153
+  - first:
+      213: -7904536497960350645
+    second: Enemy_Turuncu_Zirhli_154
+  - first:
+      213: -1322295493268716049
+    second: Enemy_Turuncu_Zirhli_155
+  - first:
+      213: -8773217303548847127
+    second: Enemy_Turuncu_Zirhli_156
+  - first:
+      213: -1608140059984513963
+    second: Enemy_Turuncu_Zirhli_157
+  - first:
+      213: 5449662690670646941
+    second: Enemy_Turuncu_Zirhli_158
+  - first:
+      213: -1857978404326099114
+    second: Enemy_Turuncu_Zirhli_159
+  - first:
+      213: 6364136135361701885
+    second: Enemy_Turuncu_Zirhli_160
+  - first:
+      213: -5328999294232435812
+    second: Enemy_Turuncu_Zirhli_161
+  - first:
+      213: 4514411619887782315
+    second: Enemy_Turuncu_Zirhli_162
+  - first:
+      213: 2085821267308205790
+    second: Enemy_Turuncu_Zirhli_163
+  - first:
+      213: 6466772090433848766
+    second: Enemy_Turuncu_Zirhli_164
+  - first:
+      213: 3972987339567367105
+    second: Enemy_Turuncu_Zirhli_165
+  - first:
+      213: -2406851036058685475
+    second: Enemy_Turuncu_Zirhli_166
+  - first:
+      213: -3836027286448045288
+    second: Enemy_Turuncu_Zirhli_167
+  - first:
+      213: -2707307352503284159
+    second: Enemy_Turuncu_Zirhli_168
+  - first:
+      213: -1284452442517367569
+    second: Enemy_Turuncu_Zirhli_169
+  - first:
+      213: -4773898726676800188
+    second: Enemy_Turuncu_Zirhli_170
+  - first:
+      213: 7962144891100029820
+    second: Enemy_Turuncu_Zirhli_171
+  - first:
+      213: -8111091859864529856
+    second: Enemy_Turuncu_Zirhli_172
+  - first:
+      213: 2775347736875480927
+    second: Enemy_Turuncu_Zirhli_173
+  - first:
+      213: -8946984732277026693
+    second: Enemy_Turuncu_Zirhli_174
+  - first:
+      213: -238881590460623799
+    second: Enemy_Turuncu_Zirhli_175
+  - first:
+      213: 7170227643298927045
+    second: Enemy_Turuncu_Zirhli_176
+  - first:
+      213: 1562362486476722020
+    second: Enemy_Turuncu_Zirhli_177
+  - first:
+      213: -4472348649659629440
+    second: Enemy_Turuncu_Zirhli_178
+  - first:
+      213: 4071327094299850374
+    second: Enemy_Turuncu_Zirhli_179
+  - first:
+      213: 8348953917767409533
+    second: Enemy_Turuncu_Zirhli_180
+  - first:
+      213: -4817438357573184875
+    second: Enemy_Turuncu_Zirhli_181
+  - first:
+      213: -2709727757434837049
+    second: Enemy_Turuncu_Zirhli_182
+  - first:
+      213: 2897164717878302514
+    second: Enemy_Turuncu_Zirhli_183
+  - first:
+      213: -3644102702710118068
+    second: Enemy_Turuncu_Zirhli_184
+  - first:
+      213: -5973088115083588501
+    second: Enemy_Turuncu_Zirhli_185
+  - first:
+      213: 7378147197736494712
+    second: Enemy_Turuncu_Zirhli_186
+  - first:
+      213: -9170673848950520429
+    second: Enemy_Turuncu_Zirhli_187
+  - first:
+      213: 2655918076773659665
+    second: Enemy_Turuncu_Zirhli_188
+  - first:
+      213: -4315574389711361296
+    second: Enemy_Turuncu_Zirhli_189
+  - first:
+      213: -5254847630015242954
+    second: Enemy_Turuncu_Zirhli_190
+  - first:
+      213: 7388215085449567876
+    second: Enemy_Turuncu_Zirhli_191
+  - first:
+      213: 7520553057428708577
+    second: Enemy_Turuncu_Zirhli_192
+  - first:
+      213: 6573767992101586504
+    second: Enemy_Turuncu_Zirhli_193
+  - first:
+      213: 7117941205597586693
+    second: Enemy_Turuncu_Zirhli_194
+  - first:
+      213: 4701061017685612925
+    second: Enemy_Turuncu_Zirhli_195
+  - first:
+      213: 7458642579134852062
+    second: Enemy_Turuncu_Zirhli_196
+  - first:
+      213: -8775687761754677215
+    second: Enemy_Turuncu_Zirhli_197
+  - first:
+      213: -8247630745916103173
+    second: Enemy_Turuncu_Zirhli_198
+  - first:
+      213: 4337718322142865418
+    second: Enemy_Turuncu_Zirhli_199
+  - first:
+      213: 2343352113500840548
+    second: Enemy_Turuncu_Zirhli_200
+  - first:
+      213: 5641948361133728371
+    second: Enemy_Turuncu_Zirhli_201
+  - first:
+      213: 785722197401547733
+    second: Enemy_Turuncu_Zirhli_202
+  - first:
+      213: -1807889988712499032
+    second: Enemy_Turuncu_Zirhli_203
+  - first:
+      213: -8507699758170924501
+    second: Enemy_Turuncu_Zirhli_204
+  - first:
+      213: 2645325199792685363
+    second: Enemy_Turuncu_Zirhli_205
+  - first:
+      213: -8153268714122679865
+    second: Enemy_Turuncu_Zirhli_206
+  - first:
+      213: 440515963810079880
+    second: Enemy_Turuncu_Zirhli_207
+  - first:
+      213: -3818956010495307311
+    second: Enemy_Turuncu_Zirhli_208
+  - first:
+      213: -8660751349575658447
+    second: Enemy_Turuncu_Zirhli_209
+  - first:
+      213: 8097812021438694056
+    second: Enemy_Turuncu_Zirhli_210
+  - first:
+      213: 5404807206610535810
+    second: Enemy_Turuncu_Zirhli_211
+  - first:
+      213: -3361074450656418165
+    second: Enemy_Turuncu_Zirhli_212
+  - first:
+      213: -1694823192071393971
+    second: Enemy_Turuncu_Zirhli_213
+  - first:
+      213: -8160681454923605869
+    second: Enemy_Turuncu_Zirhli_214
+  - first:
+      213: -2618606596271563515
+    second: Enemy_Turuncu_Zirhli_215
+  - first:
+      213: -2657644173750157232
+    second: Enemy_Turuncu_Zirhli_216
+  - first:
+      213: 8714667389510337787
+    second: Enemy_Turuncu_Zirhli_217
+  - first:
+      213: -3930225710059769756
+    second: Enemy_Turuncu_Zirhli_218
+  - first:
+      213: 2557690357463168027
+    second: Enemy_Turuncu_Zirhli_219
+  - first:
+      213: -6656082953339832940
+    second: Enemy_Turuncu_Zirhli_220
+  - first:
+      213: 4939112346174815023
+    second: Enemy_Turuncu_Zirhli_221
+  - first:
+      213: -5419957982552460759
+    second: Enemy_Turuncu_Zirhli_222
+  - first:
+      213: -4951920440199690163
+    second: Enemy_Turuncu_Zirhli_223
+  - first:
+      213: -5390860552102738415
+    second: Enemy_Turuncu_Zirhli_224
+  - first:
+      213: 7380712489903412684
+    second: Enemy_Turuncu_Zirhli_225
+  - first:
+      213: -388980471353836119
+    second: Enemy_Turuncu_Zirhli_226
+  - first:
+      213: 8173194998786189420
+    second: Enemy_Turuncu_Zirhli_227
+  - first:
+      213: -6788544146239093686
+    second: Enemy_Turuncu_Zirhli_228
+  - first:
+      213: 7730419861766701090
+    second: Enemy_Turuncu_Zirhli_229
+  - first:
+      213: -4046363398907617556
+    second: Enemy_Turuncu_Zirhli_230
+  - first:
+      213: 7747586022681153328
+    second: Enemy_Turuncu_Zirhli_231
+  - first:
+      213: -3785325357221925528
+    second: Enemy_Turuncu_Zirhli_232
+  - first:
+      213: -9165381242744872286
+    second: Enemy_Turuncu_Zirhli_233
+  - first:
+      213: -8045324620305860946
+    second: Enemy_Turuncu_Zirhli_234
+  - first:
+      213: -2230579499012192657
+    second: Enemy_Turuncu_Zirhli_235
+  - first:
+      213: 1468811898957612316
+    second: Enemy_Turuncu_Zirhli_236
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1326
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c7e25d19be12420800000000000000
+      internalID: 2603621071176236158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_1
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1324
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44f3110950b6b7b0800000000000000
+      internalID: -5208782022690737078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_2
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1301
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ff673733d6061e0800000000000000
+      internalID: -2206643749663604946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1320
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf67bf9c2e051560800000000000000
+      internalID: 7283743557162594245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_4
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1256
+        width: 51
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e9f197691eaf5c0800000000000000
+      internalID: -4180781267666624920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_5
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 1275
+        width: 42
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d04c6e1cbe6f480800000000000000
+      internalID: -8865639598399419009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_6
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1101
+        width: 97
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff0c8a4a62405560800000000000000
+      internalID: 7300408020252233714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_7
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 1150
+        width: 414
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea17f0d2fb6af7250800000000000000
+      internalID: 5944653373177295278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_8
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 1287
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00f2459c3903bf50800000000000000
+      internalID: 6895865610241241103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_9
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1057
+        width: 851
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e750d68de86245310800000000000000
+      internalID: 1392780579722560894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_10
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 97
+        width: 420
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b5d88f7f70f8fd0800000000000000
+      internalID: -2337640919973668024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_11
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 1129
+        width: 67
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a120fb67f3776c370800000000000000
+      internalID: 8342486474209296922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_12
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 858
+        width: 85
+        height: 475
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0ce13d2ecb2f240800000000000000
+      internalID: 4824125833257861293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_13
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 1322
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c98ad13775fe5950800000000000000
+      internalID: 6439854409472707014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_14
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 1328
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f9d8cc1f1251900800000000000000
+      internalID: 654466643254943593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1272
+        width: 27
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc11d6d7c569fb70800000000000000
+      internalID: 8933283244843015351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1312
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9851374419bf9a810800000000000000
+      internalID: 1777228129311593865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1305
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435a8f236a3a28fa0800000000000000
+      internalID: -5799893435884722892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_18
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1310
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5585e8ac8c7feee20800000000000000
+      internalID: 3381912811965667413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_19
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1313
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534b9c059cf563f60800000000000000
+      internalID: 8013697905200837685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_20
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1297
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7953bef03b8347a0800000000000000
+      internalID: -6394114003388114563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_21
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1306
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b173c34b8274f63a0800000000000000
+      internalID: -6670034282964306149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_22
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1304
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891c2aef37ceeaa90800000000000000
+      internalID: -7300637962983521896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_23
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 1309
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1d3f5dc65c13e10800000000000000
+      internalID: 2175737166233326068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_24
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 1312
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a847f91300cb870800000000000000
+      internalID: 8699828793301568014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_25
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 1307
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1440c82bc50f0ba50800000000000000
+      internalID: 6534987340237767745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 303
+        width: 154
+        height: 1002
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e48b1aed48078540800000000000000
+      internalID: 5009982241206142184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_27
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1301
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf07c77ceac82aac0800000000000000
+      internalID: -3845356449521962757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_28
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 1287
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfd70d99db303ed0800000000000000
+      internalID: -2436381592578957376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_29
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 1301
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bb0ecd076881210800000000000000
+      internalID: 1303939911423933302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_30
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1288
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401ca88f844bdf6c0800000000000000
+      internalID: -4107929059591536380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_31
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 1281
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd9797c6751bd640800000000000000
+      internalID: 5105698202453515699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_32
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 1286
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0ab7b8bce72b0a0800000000000000
+      internalID: -6867287069102989083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_33
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1273
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36401554a9e643b0800000000000000
+      internalID: -5528474600539666886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_34
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 1270
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33d306bc65220110800000000000000
+      internalID: 1225583197438595898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_35
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 1267
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de666a703465cf490800000000000000
+      internalID: -7711193616073988371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_36
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 1281
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb24e31cb61792e10800000000000000
+      internalID: 2173393002800497339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_37
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 1272
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ab1cc1c552114f0800000000000000
+      internalID: -859864976301376884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1238
+        width: 12
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ec1c7d4d4559820800000000000000
+      internalID: 2924336806176607872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_39
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1268
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf20056624412fd40800000000000000
+      internalID: 5616573960701346556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_40
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1259
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81a8f6036f214200800000000000000
+      internalID: 162463163927273867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_41
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1256
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9db2d7c68ba77b0800000000000000
+      internalID: -5225661641514034754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_42
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1256
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905061772bc068010800000000000000
+      internalID: 1190653112127718665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1222
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8185d6cf6063b7190800000000000000
+      internalID: -7963712112441862120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_44
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 1179
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75d6e1a7622a0040800000000000000
+      internalID: 4614538596687730042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_45
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 1139
+        width: 26
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2369e3472506cf30800000000000000
+      internalID: 4595366135979402028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_46
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 1168
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928d19a69b47ef330800000000000000
+      internalID: 3746560279724546089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_47
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 1162
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02dca5a1c63c3530800000000000000
+      internalID: 3836001187948974604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_48
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 1116
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9febef82e2d540100800000000000000
+      internalID: 73285946782433017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_49
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 31
+        width: 1596
+        height: 1023
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660750ada4b76a430800000000000000
+      internalID: 3793855297521807462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_50
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 1048
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20f71e2403363240800000000000000
+      internalID: 4771056948291825709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_51
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 1038
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba28c7b1c0149780800000000000000
+      internalID: -8677292157838021968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_52
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 1039
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43e604c17ea633d0800000000000000
+      internalID: -3227200279321058483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_53
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 1027
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dba3170af1aac820800000000000000
+      internalID: 2939339802045295569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_54
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 1008
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ae8a3621163a9c0800000000000000
+      internalID: -3917180519272879460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_55
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 1002
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f84a9338e52dabd0800000000000000
+      internalID: -2617394129204000527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_56
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 1003
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1da3fd91a976fd90800000000000000
+      internalID: -7064325230437356258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_57
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 1010
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fbcbd03c1c214d0800000000000000
+      internalID: -3165254544594780390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_58
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 995
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50193a087fe5b4780800000000000000
+      internalID: -8697753838227844859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_59
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 981
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f03f917d4d7106b0800000000000000
+      internalID: -5331842712257744647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_60
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 970
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be31290d3cfc01ab0800000000000000
+      internalID: -5039299543102778389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_61
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 196
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a634f91e49d2670800000000000000
+      internalID: 8515626167188023921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_62
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 177
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a13462e00081eb0800000000000000
+      internalID: -4749045746290714066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_63
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 169
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31706f4420a26c3c0800000000000000
+      internalID: -4339735001689618669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_64
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 173
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18485b45b1c7e7680800000000000000
+      internalID: -8755424168734522239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_65
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 176
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f3d1e1968b9ace0800000000000000
+      internalID: -1393379848078147725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_66
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 157
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbac1ba1d30875500800000000000000
+      internalID: 384917293092686525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_67
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 155
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bda8586a3c301d40800000000000000
+      internalID: 5553004562104233393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_68
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 151
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9199ae3822436a1e0800000000000000
+      internalID: -2187003246195074791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_69
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 125
+        width: 10
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfeb85cd7c6b27a70800000000000000
+      internalID: 8823315589483773692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_70
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 140
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95355256f4e370eb0800000000000000
+      internalID: -4753762370945985703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_71
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 129
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a824a479dc15162e0800000000000000
+      internalID: -2134334804948532598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_72
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 145
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f2b84d022b83300800000000000000
+      internalID: 232131234884169493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_73
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 141
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ff7341f0289dcf0800000000000000
+      internalID: -227007304930164858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_74
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 141
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf98622e354447aa0800000000000000
+      internalID: -6164226862896215556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_75
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 111
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b396d561d4ac4c0800000000000000
+      internalID: -4266512938528326757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_76
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 128
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e00e0740f84ef010800000000000000
+      internalID: 1224496345512804585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_77
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 133
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f0332fa85401b50800000000000000
+      internalID: 6561821120150048606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_78
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 126
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573bd3cc5129a1c70800000000000000
+      internalID: 8942620632416105333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_79
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 136
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdaf16f21c231df0800000000000000
+      internalID: -210776297605976578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_80
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 117
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3ce14f392c9d2d0800000000000000
+      internalID: -3253355315086834741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_81
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 113
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312b1563c56a3cd00800000000000000
+      internalID: 991819257930166803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_82
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 115
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670653c0a94926740800000000000000
+      internalID: 5143837113761226870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_83
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 121
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b399c8c0f2e07a10800000000000000
+      internalID: 1905272166166401969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_84
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 67
+        width: 43
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8feb968067f7f70800000000000000
+      internalID: 9187191543365040338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_85
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df840b6a426fba300800000000000000
+      internalID: 264575640407132413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_86
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 120
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cd8f482e152ba50800000000000000
+      internalID: 6535376042603371670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_87
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 138
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ed73b8b68fc9b60800000000000000
+      internalID: 7754345799206035003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_88
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 103
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a80c6d1d0a0b8300800000000000000
+      internalID: 255308855321036966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_89
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 104
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140467d3c647d0820800000000000000
+      internalID: 2886090944450805825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_90
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 102
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6442e25bce7846d20800000000000000
+      internalID: 3270888680099554374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_91
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 106
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd181cc92fa158d0800000000000000
+      internalID: -2859311694350901812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_92
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 109
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c48f38398762430800000000000000
+      internalID: 3757823514056871010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_93
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 108
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1adc680bfe7a63140800000000000000
+      internalID: 4699127909108338081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_94
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 106
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93d5c80750227c40800000000000000
+      internalID: 5508500852408963998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_95
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 101
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6759cce78f7bde0800000000000000
+      internalID: -1317311142500665656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_96
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 107
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c704c53305e688500800000000000000
+      internalID: 398689857760411772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_97
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 101
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58b1ad8f2f277330800000000000000
+      internalID: 3708484699449047134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_98
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 109
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba4c46d72bb124d0800000000000000
+      internalID: -3161039683663934790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_99
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e3e4050f0056830800000000000000
+      internalID: 4063655270911196762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_100
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 102
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b51b7ad352516a0800000000000000
+      internalID: -6479231542165939455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_101
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 101
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5ca2a309ff437f0800000000000000
+      internalID: -633600652636142144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_102
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 95
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe70e5a7ef5b1b980800000000000000
+      internalID: -8524832515056334865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_103
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 108
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2decf9c5e1ca4be20800000000000000
+      internalID: 3365504067955576530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_104
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 104
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf976b1f8551af10800000000000000
+      internalID: 2279196959554641846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_105
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 104
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1125912219e91ed40800000000000000
+      internalID: 5611940956859879953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_106
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 0
+        width: 326
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430e229c386ee1010800000000000000
+      internalID: 1161619207597776948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_107
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 97
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1be39cc7602b050800000000000000
+      internalID: 5814717201910772152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_108
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 91
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e3289e7731dac70800000000000000
+      internalID: 8983858237413670436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_109
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 100
+        width: 38
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34b814ccbf912810800000000000000
+      internalID: 1738846564234343483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_110
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 95
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726acc5529dce30d0800000000000000
+      internalID: -3441087036876085721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_111
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 101
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5826f7ad945f43120800000000000000
+      internalID: 2392806999587775109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_112
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 97
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2798050a2dd850b60800000000000000
+      internalID: 7711725872714123634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_113
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 98
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae8381db1dfcb2a0800000000000000
+      internalID: -6720218248022618453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_114
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 99
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086bcf65dd3d236c0800000000000000
+      internalID: -4165033757763651968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_115
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 104
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01a766a2ff3e2360800000000000000
+      internalID: 7146719970090000651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_116
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 102
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e14f5af8e0b8cf0800000000000000
+      internalID: -249089344261579191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_117
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 97
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7073fc505da93c020800000000000000
+      internalID: 2360900869388449543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_118
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 99
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5d4819eabe25920800000000000000
+      internalID: 2977701438643557805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_119
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 97
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03a0b036fe2b4ac0800000000000000
+      internalID: -3869947819881094385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_120
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 101
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4ad9f5db96624f0800000000000000
+      internalID: -853878817266228008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_121
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 101
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5d2fd1f8720ec70800000000000000
+      internalID: 8998235551122511317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_122
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 96
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fc9dbd10abc0df0800000000000000
+      internalID: -212590565247037676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_123
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 94
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8376f4499cfc6e0800000000000000
+      internalID: -1815010485982512939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_124
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 0
+        width: 586
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90aa0b79f00d5d1a0800000000000000
+      internalID: -6785288498175759863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_125
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 95
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac0c527a5b3147c0800000000000000
+      internalID: -4088921727023969116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_126
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 94
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343e6da0272bcddd0800000000000000
+      internalID: -2459895093573262525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_127
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 89
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82388b75096113c0800000000000000
+      internalID: -4390612689441246580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_128
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 83
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c524927facff20640800000000000000
+      internalID: 5044875779803529820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_129
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 87
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f151155d55ff3bb20800000000000000
+      internalID: 3149141308578272543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_130
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 86
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f43203ce2f408440800000000000000
+      internalID: 4936032253856855285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_131
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 71
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d910bac7774a75b0800000000000000
+      internalID: -5369901025858676271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_132
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 75
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d23bb7f07f47d60800000000000000
+      internalID: 7887200493304491367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_133
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 78
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc48c0ec86727ac0800000000000000
+      internalID: -3858891583264371515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_134
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 67
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfe36b6a1a424910800000000000000
+      internalID: 1820098676742418364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_135
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 71
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a22eaf5fbc78b50800000000000000
+      internalID: 6595464436643932703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_136
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 76
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c03de9aeee6e910800000000000000
+      internalID: 1866441787046038547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_137
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 77
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b81c606e05e1fa0800000000000000
+      internalID: -5828131918884795532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_138
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 77
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4499f24a7f3d730800000000000000
+      internalID: 4022831176717255862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_139
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 71
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618a2a0f3926a2c30800000000000000
+      internalID: 4335385978834429974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_140
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 78
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c364ee9a19ddcf70800000000000000
+      internalID: 9209255521400677317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_141
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 69
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb646f49b9ccd680800000000000000
+      internalID: -8728880180012749853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_142
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 72
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5afb96791c4feee0800000000000000
+      internalID: -1229680501001029028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_143
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 0
+        width: 480
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293fa2acd6340fdd0800000000000000
+      internalID: -2454387658094611566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_144
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 77
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359faad218aa82d60800000000000000
+      internalID: 7865724220996254035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_145
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 76
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7adabfa10e22381c0800000000000000
+      internalID: -4502716856519643737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_146
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 76
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa9929d54b7f4740800000000000000
+      internalID: 5138461239779367669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_147
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 72
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb61fa3fcdedefe0800000000000000
+      internalID: -1158008054861435928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_148
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 76
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d15efdcbe3dc00e0800000000000000
+      internalID: -2302232299766394416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_149
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 72
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90eb28b371d61360800000000000000
+      internalID: 7140124554183827614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_150
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 70
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2110a4007df0a93e0800000000000000
+      internalID: -2046305664589233902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_151
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 75
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57de35686b7490990800000000000000
+      internalID: -7419320061852914315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_152
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 75
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b4dd18358181e30800000000000000
+      internalID: 4474352976732703633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_153
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 74
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513615bbea2e7b500800000000000000
+      internalID: 412047131022549781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_154
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 60
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c86f46fe17d4290800000000000000
+      internalID: -7904536497960350645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_155
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 0
+        width: 259
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe54e93314346ade0800000000000000
+      internalID: -1322295493268716049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_156
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 55
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb19ac48554f3680800000000000000
+      internalID: -8773217303548847127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_157
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 60
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5543c8fb22dbea9e0800000000000000
+      internalID: -1608140059984513963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_158
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 55
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d969f17f75711ab40800000000000000
+      internalID: 5449662690670646941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_159
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 60
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657bbc93c722736e0800000000000000
+      internalID: -1857978404326099114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_160
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 63
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df72672b814f15850800000000000000
+      internalID: 6364136135361701885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_161
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 55
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93e7fa40679b06b0800000000000000
+      internalID: -5328999294232435812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_162
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 51
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba99e4d237966ae30800000000000000
+      internalID: 4514411619887782315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_163
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 64
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed65cd6346352fc10800000000000000
+      internalID: 2085821267308205790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_164
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 60
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb548bd24f69eb950800000000000000
+      internalID: 6466772090433848766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_165
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 59
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c389008fe2e22730800000000000000
+      internalID: 3972987339567367105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_166
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 44
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfe0781cb5299ed0800000000000000
+      internalID: -2406851036058685475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_167
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 52
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8130f82d181b3cac0800000000000000
+      internalID: -3836027286448045288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_168
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 50
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e0d3c8e46bd6ad0800000000000000
+      internalID: -2707307352503284159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_169
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 50
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe49ed01f45bc2ee0800000000000000
+      internalID: -1284452442517367569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_170
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 55
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d5dbab664bfbdb0800000000000000
+      internalID: -4773898726676800188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_171
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 50
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73653cd7983f7e60800000000000000
+      internalID: 7962144891100029820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_172
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 50
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04456388dec9f6f80800000000000000
+      internalID: -8111091859864529856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_173
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 46
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57b5a0ff04048620800000000000000
+      internalID: 2775347736875480927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_174
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 43
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70d8c50acce5d380800000000000000
+      internalID: -8946984732277026693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_175
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 0
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944d63985725facf0800000000000000
+      internalID: -238881590460623799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_176
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 39
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1d4855d04c18360800000000000000
+      internalID: 7170227643298927045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_177
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 42
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f47d85760aea510800000000000000
+      internalID: 1562362486476722020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_178
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 43
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080075149960fe1c0800000000000000
+      internalID: -4472348649659629440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_179
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 40
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6867a24eb62408830800000000000000
+      internalID: 4071327094299850374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_180
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 35
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fd1a28a517dd370800000000000000
+      internalID: 8348953917767409533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_181
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 40
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59252817655052db0800000000000000
+      internalID: -4817438357573184875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_182
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 44
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7a41c16fc156ad0800000000000000
+      internalID: -2709727757434837049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_183
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 38
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2375ee806fbc43820800000000000000
+      internalID: 2897164717878302514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_184
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 43
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c492cef26eb8d6dc0800000000000000
+      internalID: -3644102702710118068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_185
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 35
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cc55091045b1da0800000000000000
+      internalID: -5973088115083588501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_186
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 32
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876a0a509c1746660800000000000000
+      internalID: 7378147197736494712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_187
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 31
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395075209b83bb080800000000000000
+      internalID: -9170673848950520429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_188
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 38
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114f1ae4b67bbd420800000000000000
+      internalID: 2655918076773659665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_189
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 27
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa2b7b15fffb14c0800000000000000
+      internalID: -4315574389711361296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_190
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 32
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d53200ce70317b0800000000000000
+      internalID: -5254847630015242954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_191
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 35
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e576cc976388660800000000000000
+      internalID: 7388215085449567876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_192
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 33
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec148ef82f5e5860800000000000000
+      internalID: 7520553057428708577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_193
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 35
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8464c05d827ba3b50800000000000000
+      internalID: 6573767992101586504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_194
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 0
+        width: 60
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50582c360d108c260800000000000000
+      internalID: 7117941205597586693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_195
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 31
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79569a96168d3140800000000000000
+      internalID: 4701061017685612925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_196
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 32
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbafeb78eb628760800000000000000
+      internalID: 7458642579134852062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_197
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 34
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120aedce97e763680800000000000000
+      internalID: -8775687761754677215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_198
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 38
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5a41fc8878a8d80800000000000000
+      internalID: -8247630745916103173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_199
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 24
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08670fe4dba23c30800000000000000
+      internalID: 4337718322142865418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_200
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 20
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462e0e4e452458020800000000000000
+      internalID: 2343352113500840548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_201
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 11
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3722972642a3c4e40800000000000000
+      internalID: 5641948361133728371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_202
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 27
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d33244fc2277ea00800000000000000
+      internalID: 785722197401547733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_203
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 0
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a87ec542a519e6e0800000000000000
+      internalID: -1807889988712499032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_204
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 22
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a9b8a45249ee980800000000000000
+      internalID: -8507699758170924501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_205
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 0
+        width: 153
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3314801f04516b420800000000000000
+      internalID: 2645325199792685363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_206
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 28
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c969686d45c9de80800000000000000
+      internalID: -8153268714122679865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_207
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 27
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884e9c46fe60d1600800000000000000
+      internalID: 440515963810079880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_208
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 27
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1959dfdb7500bc0800000000000000
+      internalID: -3818956010495307311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_209
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 28
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134de80c884dec780800000000000000
+      internalID: -8660751349575658447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_210
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 19
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2cdb32125316070800000000000000
+      internalID: 8097812021438694056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_211
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 27
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2850e7db48bb10b40800000000000000
+      internalID: 5404807206610535810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_212
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 12
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86abf848901b51d0800000000000000
+      internalID: -3361074450656418165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_213
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 22
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4dad7f4947ca78e0800000000000000
+      internalID: -1694823192071393971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_214
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 17
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3981922347f6fbe80800000000000000
+      internalID: -8160681454923605869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_215
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 27
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d1db6bc27d8abd0800000000000000
+      internalID: -2618606596271563515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_216
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 28
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0504c3c64b62e1bd0800000000000000
+      internalID: -2657644173750157232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_217
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 20
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4c17781d7b0f870800000000000000
+      internalID: 8714667389510337787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_218
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 20
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460b7c83a880579c0800000000000000
+      internalID: -3930225710059769756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_219
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 25
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14b80234ddbe7320800000000000000
+      internalID: 2557690357463168027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_220
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 49
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49575a2c1d7d0a3a0800000000000000
+      internalID: -6656082953339832940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_221
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 16
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bfe73a2804b8440800000000000000
+      internalID: 4939112346174815023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_222
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 19
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922fa685ee078c4b0800000000000000
+      internalID: -5419957982552460759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_223
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48c6e5989e374bb0800000000000000
+      internalID: -4951920440199690163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_224
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 14
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116004ec3e0df25b0800000000000000
+      internalID: -5390860552102738415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_225
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 19
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc55bf5a7ee8d6660800000000000000
+      internalID: 7380712489903412684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_226
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 14
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adf36c72501a9af0800000000000000
+      internalID: -388980471353836119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_227
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6866a64c850d6170800000000000000
+      internalID: 8173194998786189420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_228
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 8
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a448c55f01f3ac1a0800000000000000
+      internalID: -6788544146239093686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_229
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 0
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2208a3128e7f74b60800000000000000
+      internalID: 7730419861766701090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_230
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 15
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee18ff5ded68d7c0800000000000000
+      internalID: -4046363398907617556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_231
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 0
+        width: 40
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f01bc6074f48b60800000000000000
+      internalID: 7747586022681153328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_232
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 11
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d2283a4a2d77bc0800000000000000
+      internalID: -3785325357221925528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_233
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 14
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2e92be1560ec080800000000000000
+      internalID: -9165381242744872286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_234
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6f6ff32e3495090800000000000000
+      internalID: -8045324620305860946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_235
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 6
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f660c1683c36b01e0800000000000000
+      internalID: -2230579499012192657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Turuncu_Zirhli_236
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 3
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c154c37d3a4426410800000000000000
+      internalID: 1468811898957612316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Enemy_Turuncu_Zirhli_0: 2603621071176236158
+      Enemy_Turuncu_Zirhli_1: -5208782022690737078
+      Enemy_Turuncu_Zirhli_10: -2337640919973668024
+      Enemy_Turuncu_Zirhli_100: -6479231542165939455
+      Enemy_Turuncu_Zirhli_101: -633600652636142144
+      Enemy_Turuncu_Zirhli_102: -8524832515056334865
+      Enemy_Turuncu_Zirhli_103: 3365504067955576530
+      Enemy_Turuncu_Zirhli_104: 2279196959554641846
+      Enemy_Turuncu_Zirhli_105: 5611940956859879953
+      Enemy_Turuncu_Zirhli_106: 1161619207597776948
+      Enemy_Turuncu_Zirhli_107: 5814717201910772152
+      Enemy_Turuncu_Zirhli_108: 8983858237413670436
+      Enemy_Turuncu_Zirhli_109: 1738846564234343483
+      Enemy_Turuncu_Zirhli_11: 8342486474209296922
+      Enemy_Turuncu_Zirhli_110: -3441087036876085721
+      Enemy_Turuncu_Zirhli_111: 2392806999587775109
+      Enemy_Turuncu_Zirhli_112: 7711725872714123634
+      Enemy_Turuncu_Zirhli_113: -6720218248022618453
+      Enemy_Turuncu_Zirhli_114: -4165033757763651968
+      Enemy_Turuncu_Zirhli_115: 7146719970090000651
+      Enemy_Turuncu_Zirhli_116: -249089344261579191
+      Enemy_Turuncu_Zirhli_117: 2360900869388449543
+      Enemy_Turuncu_Zirhli_118: 2977701438643557805
+      Enemy_Turuncu_Zirhli_119: -3869947819881094385
+      Enemy_Turuncu_Zirhli_12: 4824125833257861293
+      Enemy_Turuncu_Zirhli_120: -853878817266228008
+      Enemy_Turuncu_Zirhli_121: 8998235551122511317
+      Enemy_Turuncu_Zirhli_122: -212590565247037676
+      Enemy_Turuncu_Zirhli_123: -1815010485982512939
+      Enemy_Turuncu_Zirhli_124: -6785288498175759863
+      Enemy_Turuncu_Zirhli_125: -4088921727023969116
+      Enemy_Turuncu_Zirhli_126: -2459895093573262525
+      Enemy_Turuncu_Zirhli_127: -4390612689441246580
+      Enemy_Turuncu_Zirhli_128: 5044875779803529820
+      Enemy_Turuncu_Zirhli_129: 3149141308578272543
+      Enemy_Turuncu_Zirhli_13: 6439854409472707014
+      Enemy_Turuncu_Zirhli_130: 4936032253856855285
+      Enemy_Turuncu_Zirhli_131: -5369901025858676271
+      Enemy_Turuncu_Zirhli_132: 7887200493304491367
+      Enemy_Turuncu_Zirhli_133: -3858891583264371515
+      Enemy_Turuncu_Zirhli_134: 1820098676742418364
+      Enemy_Turuncu_Zirhli_135: 6595464436643932703
+      Enemy_Turuncu_Zirhli_136: 1866441787046038547
+      Enemy_Turuncu_Zirhli_137: -5828131918884795532
+      Enemy_Turuncu_Zirhli_138: 4022831176717255862
+      Enemy_Turuncu_Zirhli_139: 4335385978834429974
+      Enemy_Turuncu_Zirhli_14: 654466643254943593
+      Enemy_Turuncu_Zirhli_140: 9209255521400677317
+      Enemy_Turuncu_Zirhli_141: -8728880180012749853
+      Enemy_Turuncu_Zirhli_142: -1229680501001029028
+      Enemy_Turuncu_Zirhli_143: -2454387658094611566
+      Enemy_Turuncu_Zirhli_144: 7865724220996254035
+      Enemy_Turuncu_Zirhli_145: -4502716856519643737
+      Enemy_Turuncu_Zirhli_146: 5138461239779367669
+      Enemy_Turuncu_Zirhli_147: -1158008054861435928
+      Enemy_Turuncu_Zirhli_148: -2302232299766394416
+      Enemy_Turuncu_Zirhli_149: 7140124554183827614
+      Enemy_Turuncu_Zirhli_15: 8933283244843015351
+      Enemy_Turuncu_Zirhli_150: -2046305664589233902
+      Enemy_Turuncu_Zirhli_151: -7419320061852914315
+      Enemy_Turuncu_Zirhli_152: 4474352976732703633
+      Enemy_Turuncu_Zirhli_153: 412047131022549781
+      Enemy_Turuncu_Zirhli_154: -7904536497960350645
+      Enemy_Turuncu_Zirhli_155: -1322295493268716049
+      Enemy_Turuncu_Zirhli_156: -8773217303548847127
+      Enemy_Turuncu_Zirhli_157: -1608140059984513963
+      Enemy_Turuncu_Zirhli_158: 5449662690670646941
+      Enemy_Turuncu_Zirhli_159: -1857978404326099114
+      Enemy_Turuncu_Zirhli_16: 1777228129311593865
+      Enemy_Turuncu_Zirhli_160: 6364136135361701885
+      Enemy_Turuncu_Zirhli_161: -5328999294232435812
+      Enemy_Turuncu_Zirhli_162: 4514411619887782315
+      Enemy_Turuncu_Zirhli_163: 2085821267308205790
+      Enemy_Turuncu_Zirhli_164: 6466772090433848766
+      Enemy_Turuncu_Zirhli_165: 3972987339567367105
+      Enemy_Turuncu_Zirhli_166: -2406851036058685475
+      Enemy_Turuncu_Zirhli_167: -3836027286448045288
+      Enemy_Turuncu_Zirhli_168: -2707307352503284159
+      Enemy_Turuncu_Zirhli_169: -1284452442517367569
+      Enemy_Turuncu_Zirhli_17: -5799893435884722892
+      Enemy_Turuncu_Zirhli_170: -4773898726676800188
+      Enemy_Turuncu_Zirhli_171: 7962144891100029820
+      Enemy_Turuncu_Zirhli_172: -8111091859864529856
+      Enemy_Turuncu_Zirhli_173: 2775347736875480927
+      Enemy_Turuncu_Zirhli_174: -8946984732277026693
+      Enemy_Turuncu_Zirhli_175: -238881590460623799
+      Enemy_Turuncu_Zirhli_176: 7170227643298927045
+      Enemy_Turuncu_Zirhli_177: 1562362486476722020
+      Enemy_Turuncu_Zirhli_178: -4472348649659629440
+      Enemy_Turuncu_Zirhli_179: 4071327094299850374
+      Enemy_Turuncu_Zirhli_18: 3381912811965667413
+      Enemy_Turuncu_Zirhli_180: 8348953917767409533
+      Enemy_Turuncu_Zirhli_181: -4817438357573184875
+      Enemy_Turuncu_Zirhli_182: -2709727757434837049
+      Enemy_Turuncu_Zirhli_183: 2897164717878302514
+      Enemy_Turuncu_Zirhli_184: -3644102702710118068
+      Enemy_Turuncu_Zirhli_185: -5973088115083588501
+      Enemy_Turuncu_Zirhli_186: 7378147197736494712
+      Enemy_Turuncu_Zirhli_187: -9170673848950520429
+      Enemy_Turuncu_Zirhli_188: 2655918076773659665
+      Enemy_Turuncu_Zirhli_189: -4315574389711361296
+      Enemy_Turuncu_Zirhli_19: 8013697905200837685
+      Enemy_Turuncu_Zirhli_190: -5254847630015242954
+      Enemy_Turuncu_Zirhli_191: 7388215085449567876
+      Enemy_Turuncu_Zirhli_192: 7520553057428708577
+      Enemy_Turuncu_Zirhli_193: 6573767992101586504
+      Enemy_Turuncu_Zirhli_194: 7117941205597586693
+      Enemy_Turuncu_Zirhli_195: 4701061017685612925
+      Enemy_Turuncu_Zirhli_196: 7458642579134852062
+      Enemy_Turuncu_Zirhli_197: -8775687761754677215
+      Enemy_Turuncu_Zirhli_198: -8247630745916103173
+      Enemy_Turuncu_Zirhli_199: 4337718322142865418
+      Enemy_Turuncu_Zirhli_2: -2206643749663604946
+      Enemy_Turuncu_Zirhli_20: -6394114003388114563
+      Enemy_Turuncu_Zirhli_200: 2343352113500840548
+      Enemy_Turuncu_Zirhli_201: 5641948361133728371
+      Enemy_Turuncu_Zirhli_202: 785722197401547733
+      Enemy_Turuncu_Zirhli_203: -1807889988712499032
+      Enemy_Turuncu_Zirhli_204: -8507699758170924501
+      Enemy_Turuncu_Zirhli_205: 2645325199792685363
+      Enemy_Turuncu_Zirhli_206: -8153268714122679865
+      Enemy_Turuncu_Zirhli_207: 440515963810079880
+      Enemy_Turuncu_Zirhli_208: -3818956010495307311
+      Enemy_Turuncu_Zirhli_209: -8660751349575658447
+      Enemy_Turuncu_Zirhli_21: -6670034282964306149
+      Enemy_Turuncu_Zirhli_210: 8097812021438694056
+      Enemy_Turuncu_Zirhli_211: 5404807206610535810
+      Enemy_Turuncu_Zirhli_212: -3361074450656418165
+      Enemy_Turuncu_Zirhli_213: -1694823192071393971
+      Enemy_Turuncu_Zirhli_214: -8160681454923605869
+      Enemy_Turuncu_Zirhli_215: -2618606596271563515
+      Enemy_Turuncu_Zirhli_216: -2657644173750157232
+      Enemy_Turuncu_Zirhli_217: 8714667389510337787
+      Enemy_Turuncu_Zirhli_218: -3930225710059769756
+      Enemy_Turuncu_Zirhli_219: 2557690357463168027
+      Enemy_Turuncu_Zirhli_22: -7300637962983521896
+      Enemy_Turuncu_Zirhli_220: -6656082953339832940
+      Enemy_Turuncu_Zirhli_221: 4939112346174815023
+      Enemy_Turuncu_Zirhli_222: -5419957982552460759
+      Enemy_Turuncu_Zirhli_223: -4951920440199690163
+      Enemy_Turuncu_Zirhli_224: -5390860552102738415
+      Enemy_Turuncu_Zirhli_225: 7380712489903412684
+      Enemy_Turuncu_Zirhli_226: -388980471353836119
+      Enemy_Turuncu_Zirhli_227: 8173194998786189420
+      Enemy_Turuncu_Zirhli_228: -6788544146239093686
+      Enemy_Turuncu_Zirhli_229: 7730419861766701090
+      Enemy_Turuncu_Zirhli_23: 2175737166233326068
+      Enemy_Turuncu_Zirhli_230: -4046363398907617556
+      Enemy_Turuncu_Zirhli_231: 7747586022681153328
+      Enemy_Turuncu_Zirhli_232: -3785325357221925528
+      Enemy_Turuncu_Zirhli_233: -9165381242744872286
+      Enemy_Turuncu_Zirhli_234: -8045324620305860946
+      Enemy_Turuncu_Zirhli_235: -2230579499012192657
+      Enemy_Turuncu_Zirhli_236: 1468811898957612316
+      Enemy_Turuncu_Zirhli_24: 8699828793301568014
+      Enemy_Turuncu_Zirhli_25: 6534987340237767745
+      Enemy_Turuncu_Zirhli_26: 5009982241206142184
+      Enemy_Turuncu_Zirhli_27: -3845356449521962757
+      Enemy_Turuncu_Zirhli_28: -2436381592578957376
+      Enemy_Turuncu_Zirhli_29: 1303939911423933302
+      Enemy_Turuncu_Zirhli_3: 7283743557162594245
+      Enemy_Turuncu_Zirhli_30: -4107929059591536380
+      Enemy_Turuncu_Zirhli_31: 5105698202453515699
+      Enemy_Turuncu_Zirhli_32: -6867287069102989083
+      Enemy_Turuncu_Zirhli_33: -5528474600539666886
+      Enemy_Turuncu_Zirhli_34: 1225583197438595898
+      Enemy_Turuncu_Zirhli_35: -7711193616073988371
+      Enemy_Turuncu_Zirhli_36: 2173393002800497339
+      Enemy_Turuncu_Zirhli_37: -859864976301376884
+      Enemy_Turuncu_Zirhli_38: 2924336806176607872
+      Enemy_Turuncu_Zirhli_39: 5616573960701346556
+      Enemy_Turuncu_Zirhli_4: -4180781267666624920
+      Enemy_Turuncu_Zirhli_40: 162463163927273867
+      Enemy_Turuncu_Zirhli_41: -5225661641514034754
+      Enemy_Turuncu_Zirhli_42: 1190653112127718665
+      Enemy_Turuncu_Zirhli_43: -7963712112441862120
+      Enemy_Turuncu_Zirhli_44: 4614538596687730042
+      Enemy_Turuncu_Zirhli_45: 4595366135979402028
+      Enemy_Turuncu_Zirhli_46: 3746560279724546089
+      Enemy_Turuncu_Zirhli_47: 3836001187948974604
+      Enemy_Turuncu_Zirhli_48: 73285946782433017
+      Enemy_Turuncu_Zirhli_49: 3793855297521807462
+      Enemy_Turuncu_Zirhli_5: -8865639598399419009
+      Enemy_Turuncu_Zirhli_50: 4771056948291825709
+      Enemy_Turuncu_Zirhli_51: -8677292157838021968
+      Enemy_Turuncu_Zirhli_52: -3227200279321058483
+      Enemy_Turuncu_Zirhli_53: 2939339802045295569
+      Enemy_Turuncu_Zirhli_54: -3917180519272879460
+      Enemy_Turuncu_Zirhli_55: -2617394129204000527
+      Enemy_Turuncu_Zirhli_56: -7064325230437356258
+      Enemy_Turuncu_Zirhli_57: -3165254544594780390
+      Enemy_Turuncu_Zirhli_58: -8697753838227844859
+      Enemy_Turuncu_Zirhli_59: -5331842712257744647
+      Enemy_Turuncu_Zirhli_6: 7300408020252233714
+      Enemy_Turuncu_Zirhli_60: -5039299543102778389
+      Enemy_Turuncu_Zirhli_61: 8515626167188023921
+      Enemy_Turuncu_Zirhli_62: -4749045746290714066
+      Enemy_Turuncu_Zirhli_63: -4339735001689618669
+      Enemy_Turuncu_Zirhli_64: -8755424168734522239
+      Enemy_Turuncu_Zirhli_65: -1393379848078147725
+      Enemy_Turuncu_Zirhli_66: 384917293092686525
+      Enemy_Turuncu_Zirhli_67: 5553004562104233393
+      Enemy_Turuncu_Zirhli_68: -2187003246195074791
+      Enemy_Turuncu_Zirhli_69: 8823315589483773692
+      Enemy_Turuncu_Zirhli_7: 5944653373177295278
+      Enemy_Turuncu_Zirhli_70: -4753762370945985703
+      Enemy_Turuncu_Zirhli_71: -2134334804948532598
+      Enemy_Turuncu_Zirhli_72: 232131234884169493
+      Enemy_Turuncu_Zirhli_73: -227007304930164858
+      Enemy_Turuncu_Zirhli_74: -6164226862896215556
+      Enemy_Turuncu_Zirhli_75: -4266512938528326757
+      Enemy_Turuncu_Zirhli_76: 1224496345512804585
+      Enemy_Turuncu_Zirhli_77: 6561821120150048606
+      Enemy_Turuncu_Zirhli_78: 8942620632416105333
+      Enemy_Turuncu_Zirhli_79: -210776297605976578
+      Enemy_Turuncu_Zirhli_8: 6895865610241241103
+      Enemy_Turuncu_Zirhli_80: -3253355315086834741
+      Enemy_Turuncu_Zirhli_81: 991819257930166803
+      Enemy_Turuncu_Zirhli_82: 5143837113761226870
+      Enemy_Turuncu_Zirhli_83: 1905272166166401969
+      Enemy_Turuncu_Zirhli_84: 9187191543365040338
+      Enemy_Turuncu_Zirhli_85: 264575640407132413
+      Enemy_Turuncu_Zirhli_86: 6535376042603371670
+      Enemy_Turuncu_Zirhli_87: 7754345799206035003
+      Enemy_Turuncu_Zirhli_88: 255308855321036966
+      Enemy_Turuncu_Zirhli_89: 2886090944450805825
+      Enemy_Turuncu_Zirhli_9: 1392780579722560894
+      Enemy_Turuncu_Zirhli_90: 3270888680099554374
+      Enemy_Turuncu_Zirhli_91: -2859311694350901812
+      Enemy_Turuncu_Zirhli_92: 3757823514056871010
+      Enemy_Turuncu_Zirhli_93: 4699127909108338081
+      Enemy_Turuncu_Zirhli_94: 5508500852408963998
+      Enemy_Turuncu_Zirhli_95: -1317311142500665656
+      Enemy_Turuncu_Zirhli_96: 398689857760411772
+      Enemy_Turuncu_Zirhli_97: 3708484699449047134
+      Enemy_Turuncu_Zirhli_98: -3161039683663934790
+      Enemy_Turuncu_Zirhli_99: 4063655270911196762
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

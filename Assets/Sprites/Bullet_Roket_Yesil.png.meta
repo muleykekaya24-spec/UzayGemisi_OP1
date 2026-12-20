@@ -1,0 +1,4812 @@
+fileFormatVersion: 2
+guid: 5bd1e2826b4b80d44a2a66d9c71f19e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7264055403139265454
+    second: Bullet_Roket_Yesil_0
+  - first:
+      213: 685074040481320867
+    second: Bullet_Roket_Yesil_1
+  - first:
+      213: -6211334213899872667
+    second: Bullet_Roket_Yesil_2
+  - first:
+      213: -4948289013104269446
+    second: Bullet_Roket_Yesil_3
+  - first:
+      213: 8667422272807806799
+    second: Bullet_Roket_Yesil_4
+  - first:
+      213: 7599925164777779739
+    second: Bullet_Roket_Yesil_5
+  - first:
+      213: -4222213809918178274
+    second: Bullet_Roket_Yesil_6
+  - first:
+      213: -580372009834630124
+    second: Bullet_Roket_Yesil_7
+  - first:
+      213: -9028041620997737842
+    second: Bullet_Roket_Yesil_8
+  - first:
+      213: 2061221364028593951
+    second: Bullet_Roket_Yesil_9
+  - first:
+      213: -8180660610698925468
+    second: Bullet_Roket_Yesil_10
+  - first:
+      213: -1816481065300407538
+    second: Bullet_Roket_Yesil_11
+  - first:
+      213: -1768940389527199086
+    second: Bullet_Roket_Yesil_12
+  - first:
+      213: 686280414837873743
+    second: Bullet_Roket_Yesil_13
+  - first:
+      213: -5113579164909140045
+    second: Bullet_Roket_Yesil_14
+  - first:
+      213: -5090036655974506647
+    second: Bullet_Roket_Yesil_15
+  - first:
+      213: 9055010937683695670
+    second: Bullet_Roket_Yesil_16
+  - first:
+      213: 8360138009743583898
+    second: Bullet_Roket_Yesil_17
+  - first:
+      213: -440236473170166363
+    second: Bullet_Roket_Yesil_18
+  - first:
+      213: 7275936723971830407
+    second: Bullet_Roket_Yesil_19
+  - first:
+      213: 2272929838953863811
+    second: Bullet_Roket_Yesil_20
+  - first:
+      213: 4125086284141116327
+    second: Bullet_Roket_Yesil_21
+  - first:
+      213: 6694135270748981734
+    second: Bullet_Roket_Yesil_22
+  - first:
+      213: -6405191240107582797
+    second: Bullet_Roket_Yesil_23
+  - first:
+      213: -6643632961904388505
+    second: Bullet_Roket_Yesil_24
+  - first:
+      213: -6135361198971272062
+    second: Bullet_Roket_Yesil_25
+  - first:
+      213: 8323336986081916528
+    second: Bullet_Roket_Yesil_26
+  - first:
+      213: 2851648638004687362
+    second: Bullet_Roket_Yesil_27
+  - first:
+      213: -46340868406324160
+    second: Bullet_Roket_Yesil_28
+  - first:
+      213: 7481507370592347275
+    second: Bullet_Roket_Yesil_29
+  - first:
+      213: 5053934761945302601
+    second: Bullet_Roket_Yesil_30
+  - first:
+      213: -8656399856348016217
+    second: Bullet_Roket_Yesil_31
+  - first:
+      213: 672314085295745091
+    second: Bullet_Roket_Yesil_32
+  - first:
+      213: -5962490073001329374
+    second: Bullet_Roket_Yesil_33
+  - first:
+      213: -9002877702118498760
+    second: Bullet_Roket_Yesil_34
+  - first:
+      213: 4915834009219936687
+    second: Bullet_Roket_Yesil_35
+  - first:
+      213: -655878073211725755
+    second: Bullet_Roket_Yesil_36
+  - first:
+      213: 2069480292109988572
+    second: Bullet_Roket_Yesil_37
+  - first:
+      213: 7309016915949418648
+    second: Bullet_Roket_Yesil_38
+  - first:
+      213: 6997125850962870008
+    second: Bullet_Roket_Yesil_39
+  - first:
+      213: -5631720634375082410
+    second: Bullet_Roket_Yesil_40
+  - first:
+      213: 1374400186816718449
+    second: Bullet_Roket_Yesil_41
+  - first:
+      213: -6660129424675528122
+    second: Bullet_Roket_Yesil_42
+  - first:
+      213: 7610629397490890325
+    second: Bullet_Roket_Yesil_43
+  - first:
+      213: 7255584168982384730
+    second: Bullet_Roket_Yesil_44
+  - first:
+      213: 5987655338733235915
+    second: Bullet_Roket_Yesil_45
+  - first:
+      213: 5601891821793101633
+    second: Bullet_Roket_Yesil_46
+  - first:
+      213: -2748053254137554936
+    second: Bullet_Roket_Yesil_47
+  - first:
+      213: 9158256924538645626
+    second: Bullet_Roket_Yesil_48
+  - first:
+      213: 7613379643468596232
+    second: Bullet_Roket_Yesil_49
+  - first:
+      213: 2652539987070589369
+    second: Bullet_Roket_Yesil_50
+  - first:
+      213: -931269746474524771
+    second: Bullet_Roket_Yesil_51
+  - first:
+      213: 238444072511420606
+    second: Bullet_Roket_Yesil_52
+  - first:
+      213: -4331398146612353881
+    second: Bullet_Roket_Yesil_53
+  - first:
+      213: 4463705229942889391
+    second: Bullet_Roket_Yesil_54
+  - first:
+      213: 4617775074366452505
+    second: Bullet_Roket_Yesil_55
+  - first:
+      213: -6101065595404342368
+    second: Bullet_Roket_Yesil_56
+  - first:
+      213: -2352096688078971985
+    second: Bullet_Roket_Yesil_57
+  - first:
+      213: -926785066899676097
+    second: Bullet_Roket_Yesil_58
+  - first:
+      213: -3649750548342186817
+    second: Bullet_Roket_Yesil_59
+  - first:
+      213: 6195608682261552285
+    second: Bullet_Roket_Yesil_60
+  - first:
+      213: 8366978794441223016
+    second: Bullet_Roket_Yesil_61
+  - first:
+      213: 8048473645084085753
+    second: Bullet_Roket_Yesil_62
+  - first:
+      213: 2675434663349664073
+    second: Bullet_Roket_Yesil_63
+  - first:
+      213: 8265022570322710674
+    second: Bullet_Roket_Yesil_64
+  - first:
+      213: 1563639142085566148
+    second: Bullet_Roket_Yesil_65
+  - first:
+      213: 7365791027390484484
+    second: Bullet_Roket_Yesil_66
+  - first:
+      213: -2455351511825063287
+    second: Bullet_Roket_Yesil_67
+  - first:
+      213: -8958900611206086270
+    second: Bullet_Roket_Yesil_68
+  - first:
+      213: 2081714375505776336
+    second: Bullet_Roket_Yesil_69
+  - first:
+      213: -8557957269816139215
+    second: Bullet_Roket_Yesil_70
+  - first:
+      213: -7788298651412944807
+    second: Bullet_Roket_Yesil_71
+  - first:
+      213: 6326301941908040470
+    second: Bullet_Roket_Yesil_72
+  - first:
+      213: -5819190104254652478
+    second: Bullet_Roket_Yesil_73
+  - first:
+      213: -3333349745898547556
+    second: Bullet_Roket_Yesil_74
+  - first:
+      213: 9178071210201547637
+    second: Bullet_Roket_Yesil_75
+  - first:
+      213: -1687150673157391242
+    second: Bullet_Roket_Yesil_76
+  - first:
+      213: -6698022615131353421
+    second: Bullet_Roket_Yesil_77
+  - first:
+      213: 6938727046627287452
+    second: Bullet_Roket_Yesil_78
+  - first:
+      213: 7386475886236933049
+    second: Bullet_Roket_Yesil_79
+  - first:
+      213: -5153548027400632774
+    second: Bullet_Roket_Yesil_80
+  - first:
+      213: 2297850252844281879
+    second: Bullet_Roket_Yesil_81
+  - first:
+      213: 4372233386467990507
+    second: Bullet_Roket_Yesil_82
+  - first:
+      213: 5706868005292453606
+    second: Bullet_Roket_Yesil_83
+  - first:
+      213: -4060647370139393466
+    second: Bullet_Roket_Yesil_84
+  - first:
+      213: 1830225113126847052
+    second: Bullet_Roket_Yesil_85
+  - first:
+      213: 3804172503005842590
+    second: Bullet_Roket_Yesil_86
+  - first:
+      213: 2158350780476673628
+    second: Bullet_Roket_Yesil_87
+  - first:
+      213: -9028425113044423021
+    second: Bullet_Roket_Yesil_88
+  - first:
+      213: -6597915839040707372
+    second: Bullet_Roket_Yesil_89
+  - first:
+      213: 3082271805592219668
+    second: Bullet_Roket_Yesil_90
+  - first:
+      213: 8923476648977505052
+    second: Bullet_Roket_Yesil_91
+  - first:
+      213: -7096485412048288554
+    second: Bullet_Roket_Yesil_92
+  - first:
+      213: -7096965516255407654
+    second: Bullet_Roket_Yesil_93
+  - first:
+      213: -3686546968985201102
+    second: Bullet_Roket_Yesil_94
+  - first:
+      213: 4358191401439186799
+    second: Bullet_Roket_Yesil_95
+  - first:
+      213: -7154084961114114745
+    second: Bullet_Roket_Yesil_96
+  - first:
+      213: 4597408218240352809
+    second: Bullet_Roket_Yesil_97
+  - first:
+      213: -1866167040759728399
+    second: Bullet_Roket_Yesil_98
+  - first:
+      213: -4665988514542881370
+    second: Bullet_Roket_Yesil_99
+  - first:
+      213: 8102608129163246103
+    second: Bullet_Roket_Yesil_100
+  - first:
+      213: -2014925765544247002
+    second: Bullet_Roket_Yesil_101
+  - first:
+      213: 3087367936288394949
+    second: Bullet_Roket_Yesil_102
+  - first:
+      213: 9031479843521026616
+    second: Bullet_Roket_Yesil_103
+  - first:
+      213: -7039692138955387779
+    second: Bullet_Roket_Yesil_104
+  - first:
+      213: 5301892355941539004
+    second: Bullet_Roket_Yesil_105
+  - first:
+      213: -8315463668800410490
+    second: Bullet_Roket_Yesil_106
+  - first:
+      213: -2643938135459609989
+    second: Bullet_Roket_Yesil_107
+  - first:
+      213: -6425394868826786754
+    second: Bullet_Roket_Yesil_108
+  - first:
+      213: -2333245487757573771
+    second: Bullet_Roket_Yesil_109
+  - first:
+      213: 3018910272502996519
+    second: Bullet_Roket_Yesil_110
+  - first:
+      213: -8308095021878438599
+    second: Bullet_Roket_Yesil_111
+  - first:
+      213: -5272236991274499391
+    second: Bullet_Roket_Yesil_112
+  - first:
+      213: 609413671220803513
+    second: Bullet_Roket_Yesil_113
+  - first:
+      213: -4253093583714200218
+    second: Bullet_Roket_Yesil_114
+  - first:
+      213: -3214273832130807880
+    second: Bullet_Roket_Yesil_115
+  - first:
+      213: -652980042562125497
+    second: Bullet_Roket_Yesil_116
+  - first:
+      213: -6106217589109465972
+    second: Bullet_Roket_Yesil_117
+  - first:
+      213: -3325606818068825387
+    second: Bullet_Roket_Yesil_118
+  - first:
+      213: -468438276819695641
+    second: Bullet_Roket_Yesil_119
+  - first:
+      213: -7535434675444157332
+    second: Bullet_Roket_Yesil_120
+  - first:
+      213: -6932816484869425618
+    second: Bullet_Roket_Yesil_121
+  - first:
+      213: 1774847121250874498
+    second: Bullet_Roket_Yesil_122
+  - first:
+      213: 6566068269988008568
+    second: Bullet_Roket_Yesil_123
+  - first:
+      213: -5578830257059003799
+    second: Bullet_Roket_Yesil_124
+  - first:
+      213: -7953419522273918097
+    second: Bullet_Roket_Yesil_125
+  - first:
+      213: 7905813797238686404
+    second: Bullet_Roket_Yesil_126
+  - first:
+      213: -4984481560337773204
+    second: Bullet_Roket_Yesil_127
+  - first:
+      213: -1859119948302463422
+    second: Bullet_Roket_Yesil_128
+  - first:
+      213: 4370285709099922068
+    second: Bullet_Roket_Yesil_129
+  - first:
+      213: 4031835085268353507
+    second: Bullet_Roket_Yesil_130
+  - first:
+      213: -436013052862559865
+    second: Bullet_Roket_Yesil_131
+  - first:
+      213: -7176990111215396838
+    second: Bullet_Roket_Yesil_132
+  - first:
+      213: 9061200678404228000
+    second: Bullet_Roket_Yesil_133
+  - first:
+      213: 7558389578951565091
+    second: Bullet_Roket_Yesil_134
+  - first:
+      213: 5375149065582306362
+    second: Bullet_Roket_Yesil_135
+  - first:
+      213: 3628316712661978548
+    second: Bullet_Roket_Yesil_136
+  - first:
+      213: 5301565845564977414
+    second: Bullet_Roket_Yesil_137
+  - first:
+      213: -3621912998484250309
+    second: Bullet_Roket_Yesil_138
+  - first:
+      213: -8224232210561986399
+    second: Bullet_Roket_Yesil_139
+  - first:
+      213: -5476623825118894225
+    second: Bullet_Roket_Yesil_140
+  - first:
+      213: 8548216303126037719
+    second: Bullet_Roket_Yesil_141
+  - first:
+      213: 9087655078781722567
+    second: Bullet_Roket_Yesil_142
+  - first:
+      213: 1795828682290201571
+    second: Bullet_Roket_Yesil_143
+  - first:
+      213: -741237010379817267
+    second: Bullet_Roket_Yesil_144
+  - first:
+      213: 4036720789432375365
+    second: Bullet_Roket_Yesil_145
+  - first:
+      213: -5534311159565188674
+    second: Bullet_Roket_Yesil_146
+  - first:
+      213: -2381989950724980742
+    second: Bullet_Roket_Yesil_147
+  - first:
+      213: -8183462626449302417
+    second: Bullet_Roket_Yesil_148
+  - first:
+      213: 4553702917888928725
+    second: Bullet_Roket_Yesil_149
+  - first:
+      213: 8551469373189554449
+    second: Bullet_Roket_Yesil_150
+  - first:
+      213: 5751507704672621791
+    second: Bullet_Roket_Yesil_151
+  - first:
+      213: -3155354972199548172
+    second: Bullet_Roket_Yesil_152
+  - first:
+      213: -3520520066149076606
+    second: Bullet_Roket_Yesil_153
+  - first:
+      213: -910433916557843394
+    second: Bullet_Roket_Yesil_154
+  - first:
+      213: 2972353267579817141
+    second: Bullet_Roket_Yesil_155
+  - first:
+      213: 2190000044659080332
+    second: Bullet_Roket_Yesil_156
+  - first:
+      213: -8392035162288992666
+    second: Bullet_Roket_Yesil_157
+  - first:
+      213: 8293570084954418596
+    second: Bullet_Roket_Yesil_158
+  - first:
+      213: 5234354456074619300
+    second: Bullet_Roket_Yesil_159
+  - first:
+      213: -1587204182183378510
+    second: Bullet_Roket_Yesil_160
+  - first:
+      213: -6263248007934786139
+    second: Bullet_Roket_Yesil_161
+  - first:
+      213: 6586913768523397280
+    second: Bullet_Roket_Yesil_162
+  - first:
+      213: -6491508791959304534
+    second: Bullet_Roket_Yesil_163
+  - first:
+      213: 2087560845518922426
+    second: Bullet_Roket_Yesil_164
+  - first:
+      213: -5754699884823581697
+    second: Bullet_Roket_Yesil_165
+  - first:
+      213: -6704685297194976323
+    second: Bullet_Roket_Yesil_166
+  - first:
+      213: 5737453401884914401
+    second: Bullet_Roket_Yesil_167
+  - first:
+      213: -6088583903998590066
+    second: Bullet_Roket_Yesil_168
+  - first:
+      213: -1059977756515398050
+    second: Bullet_Roket_Yesil_169
+  - first:
+      213: 2481166253719462602
+    second: Bullet_Roket_Yesil_170
+  - first:
+      213: 126775605800765166
+    second: Bullet_Roket_Yesil_171
+  - first:
+      213: 2421177632308517411
+    second: Bullet_Roket_Yesil_172
+  - first:
+      213: 4870705979242922691
+    second: Bullet_Roket_Yesil_173
+  - first:
+      213: -6662529681284238866
+    second: Bullet_Roket_Yesil_174
+  - first:
+      213: 8303474543475094978
+    second: Bullet_Roket_Yesil_175
+  - first:
+      213: -2416411228512982245
+    second: Bullet_Roket_Yesil_176
+  - first:
+      213: 2179341506537893738
+    second: Bullet_Roket_Yesil_177
+  - first:
+      213: -3766320730461332207
+    second: Bullet_Roket_Yesil_178
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 3000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1945
+        width: 43
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c8023f814e03b90800000000000000
+      internalID: -7264055403139265454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 410
+        height: 1944
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af0bbbc53fd18900800000000000000
+      internalID: 685074040481320867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_2
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1968
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56694470178ecc9a0800000000000000
+      internalID: -6211334213899872667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_3
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1935
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77a3f71c55245bb0800000000000000
+      internalID: -4948289013104269446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_4
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1989
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47a40992aed84870800000000000000
+      internalID: 8667422272807806799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_5
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1891
+        width: 176
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12b126dbab587960800000000000000
+      internalID: 7599925164777779739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_6
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 0
+        width: 1203
+        height: 1958
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c041ef8eea765c0800000000000000
+      internalID: -4222213809918178274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_7
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 1960
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4143a346bba12f7f0800000000000000
+      internalID: -580372009834630124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_8
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1974
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82fcf27af3f5b280800000000000000
+      internalID: -9028041620997737842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_9
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1984
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17de56e8edea9c10800000000000000
+      internalID: 2061221364028593951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_10
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1995
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46aa24f7484787e80800000000000000
+      internalID: -8180660610698925468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_11
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1973
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0bcb8168109ac6e0800000000000000
+      internalID: -1816481065300407538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_12
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1979
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292e36586167377e0800000000000000
+      internalID: -1768940389527199086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_13
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1939
+        width: 183
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c18b6b668268900800000000000000
+      internalID: 686280414837873743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_14
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1960
+        width: 78
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b780c8a7dae809b0800000000000000
+      internalID: -5113579164909140045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_15
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 1990
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f1cea21ae8c59b0800000000000000
+      internalID: -5090036655974506647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_16
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1958
+        width: 66
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638d9e9e87cd9ad70800000000000000
+      internalID: 9055010937683695670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_17
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 444
+        width: 618
+        height: 1556
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ae108d93d250470800000000000000
+      internalID: 8360138009743583898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_18
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 1974
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad75879247f3e9f0800000000000000
+      internalID: -440236473170166363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_19
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 1984
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7827f80a6e159f460800000000000000
+      internalID: 7275936723971830407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_20
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 1972
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a1b3265a11b8f10800000000000000
+      internalID: 2272929838953863811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_21
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 1885
+        width: 157
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab311aae104f3930800000000000000
+      internalID: 4125086284141116327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_22
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1993
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9086bcf8856ec50800000000000000
+      internalID: 6694135270748981734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_23
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 1988
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba91f6d0803c17a0800000000000000
+      internalID: -6405191240107582797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_24
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 1969
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766dc9745031dc3a0800000000000000
+      internalID: -6643632961904388505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_25
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 1966
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2844a9efe71dadaa0800000000000000
+      internalID: -6135361198971272062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_26
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1966
+        width: 75
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0767841d3ee628370800000000000000
+      internalID: 8323336986081916528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_27
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 1933
+        width: 43
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202fe7cd357139720800000000000000
+      internalID: 2851648638004687362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_28
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 1987
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044de08c93d5b5ff0800000000000000
+      internalID: -46340868406324160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_29
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 1983
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84af989057a3d760800000000000000
+      internalID: 7481507370592347275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_30
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 1992
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9468fbb93ee232640800000000000000
+      internalID: 5053934761945302601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_31
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 1984
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a152a8b13a4ed780800000000000000
+      internalID: -8656399856348016217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_32
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 1933
+        width: 26
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3486b87391a845900800000000000000
+      internalID: 672314085295745091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_33
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 1992
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d76f58edaf04da0800000000000000
+      internalID: -5962490073001329374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_34
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1669
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e11f0ed6a5f0380800000000000000
+      internalID: -9002877702118498760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_35
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1531
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1b6567cfc883440800000000000000
+      internalID: 4915834009219936687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_36
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1296
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5485f3e0e5ad5e6f0800000000000000
+      internalID: -655878073211725755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_37
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1254
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd233e07c5548bc10800000000000000
+      internalID: 2069480292109988572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_38
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1018
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8987c740928de6560800000000000000
+      internalID: 7309016915949418648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_39
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 971
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe385b93e8ca1160800000000000000
+      internalID: 6997125850962870008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_40
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 946
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ee5d1dbeb18d1b0800000000000000
+      internalID: -5631720634375082410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_41
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 930
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176e07220b9d21310800000000000000
+      internalID: 1374400186816718449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_42
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 925
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642a61c33977293a0800000000000000
+      internalID: -6660129424675528122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_43
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 916
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556f69a3d136e9960800000000000000
+      internalID: 7610629397490890325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_44
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 881
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5094262c5301b460800000000000000
+      internalID: 7255584168982384730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_45
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 853
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce6aae7ecc681350800000000000000
+      internalID: 5987655338733235915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_46
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 862
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147c42c8eeaedbd40800000000000000
+      internalID: 5601891821793101633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_47
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 853
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808564b0024fcd9d0800000000000000
+      internalID: -2748053254137554936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_48
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 841
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c23ec762aa81f70800000000000000
+      internalID: 9158256924538645626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_49
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 849
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804c225c27828a960800000000000000
+      internalID: 7613379643468596232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_50
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 845
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b99cd18017bfc420800000000000000
+      internalID: 2652539987070589369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_51
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 854
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f515389177313f0800000000000000
+      internalID: -931269746474524771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_52
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 844
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb837d0ee9f1f4300800000000000000
+      internalID: 238444072511420606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_53
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 834
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4a26a9558c3e3c0800000000000000
+      internalID: -4331398146612353881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_54
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 842
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab9cc4c14442fd30800000000000000
+      internalID: 4463705229942889391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_55
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 843
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913f340d6f1a51040800000000000000
+      internalID: 4617775074366452505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_56
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 839
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab21927a29a45ba0800000000000000
+      internalID: -6101065595404342368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_57
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 844
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab1ead268cab5fd0800000000000000
+      internalID: -2352096688078971985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_58
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 841
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34ee4854e56323f0800000000000000
+      internalID: -926785066899676097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_59
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 828
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcd647a63b795dc0800000000000000
+      internalID: -3649750548342186817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_60
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 824
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c968155493bf550800000000000000
+      internalID: 6195608682261552285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_61
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 829
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b25e522ea7d1470800000000000000
+      internalID: 8366978794441223016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_62
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 824
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd8457332ce1bf60800000000000000
+      internalID: 8048473645084085753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_63
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 825
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94939b8b6ad012520800000000000000
+      internalID: 2675434663349664073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_64
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 831
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290dbacdc3243b270800000000000000
+      internalID: 8265022570322710674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_65
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 811
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce18e4e38923b510800000000000000
+      internalID: 1563639142085566148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_66
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 822
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4009e5de9eb883660800000000000000
+      internalID: 7365791027390484484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_67
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 812
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982e2fa1fc6dcedd0800000000000000
+      internalID: -2455351511825063287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_68
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 811
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28108034c579ba380800000000000000
+      internalID: -8958900611206086270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_69
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 808
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de88d3f13cb3ec10800000000000000
+      internalID: 2081714375505776336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_70
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 812
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13223a184370c3980800000000000000
+      internalID: -8557957269816139215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_71
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 812
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958a0e504a76ae390800000000000000
+      internalID: -7788298651412944807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_72
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 811
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61bea45191a8bc750800000000000000
+      internalID: 6326301941908040470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_73
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 789
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfde6b7e651e3fa0800000000000000
+      internalID: -5819190104254652478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_74
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 792
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96149321109db1d0800000000000000
+      internalID: -3333349745898547556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_75
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 798
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5738d4f532f0f5f70800000000000000
+      internalID: 9178071210201547637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_76
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 787
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c74e3d6690698e0800000000000000
+      internalID: -1687150673157391242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_77
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 781
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be009f4be7db03a0800000000000000
+      internalID: -6698022615131353421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_78
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 783
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c916d976c7f4b4060800000000000000
+      internalID: 6938727046627287452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_79
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 765
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb142deea8028660800000000000000
+      internalID: 7386475886236933049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_80
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 769
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36ceddaf5bea78b0800000000000000
+      internalID: -5153548027400632774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_81
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 775
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71033d361aa93ef10800000000000000
+      internalID: 2297850252844281879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_82
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 768
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb1783991b4dac30800000000000000
+      internalID: 4372233386467990507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_83
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 768
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eeaf7be63ed23f40800000000000000
+      internalID: 5706868005292453606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_84
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 761
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642a7b82bbea5a7c0800000000000000
+      internalID: -4060647370139393466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_85
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 759
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42ccee1b04466910800000000000000
+      internalID: 1830225113126847052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_86
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 755
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cc8f17cb22bc430800000000000000
+      internalID: 3804172503005842590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_87
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 764
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ecff2799004fd10800000000000000
+      internalID: 2158350780476673628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_88
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 756
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e65cfb13794b280800000000000000
+      internalID: -9028425113044423021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_89
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 755
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d42e0c608e7f64a0800000000000000
+      internalID: -6597915839040707372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_90
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 749
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410b68960ed66ca20800000000000000
+      internalID: 3082271805592219668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_91
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 750
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b1ccfcbbe86db70800000000000000
+      internalID: 8923476648977505052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_92
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 725
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4ce15dd18348d90800000000000000
+      internalID: -7096485412048288554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_93
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 726
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1566cd673828d90800000000000000
+      internalID: -7096965516255407654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_94
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 729
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23618d95011c6dcc0800000000000000
+      internalID: -3686546968985201102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_95
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 737
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fc1f92df76b7c30800000000000000
+      internalID: 4358191401439186799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_96
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 719
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74534dfb1a597bc90800000000000000
+      internalID: -7154084961114114745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_97
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 719
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9228da79a664dcf30800000000000000
+      internalID: 4597408218240352809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_98
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 705
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f679fbb6fa0a16e0800000000000000
+      internalID: -1866167040759728399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_99
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 567
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a57e90ea241f3fb0800000000000000
+      internalID: -4665988514542881370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_100
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 285
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ab7fcf92f327070800000000000000
+      internalID: 8102608129163246103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_101
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 279
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62104f711bb8904e0800000000000000
+      internalID: -2014925765544247002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_102
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 277
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce866dc7c888da20800000000000000
+      internalID: 3087367936288394949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_103
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 286
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83adb2d1113465d70800000000000000
+      internalID: 9031479843521026616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_104
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 285
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c44792c4dfd4e90800000000000000
+      internalID: -7039692138955387779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 266
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc1141d10b149940800000000000000
+      internalID: 5301892355941539004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_106
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 260
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c2c76b9d9899c80800000000000000
+      internalID: -8315463668800410490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_107
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 266
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7242d32648de4bd0800000000000000
+      internalID: -2643938135459609989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_108
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 266
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3436f5f86964d6a0800000000000000
+      internalID: -6425394868826786754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_109
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 259
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5714d684795ae9fd0800000000000000
+      internalID: -2333245487757573771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_110
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 266
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e9151e5e255e920800000000000000
+      internalID: 3018910272502996519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_111
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 256
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9359eb48897b3bc80800000000000000
+      internalID: -8308095021878438599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_112
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 242
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2c863d36045d6b0800000000000000
+      internalID: -5272236991274499391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_113
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 236
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7f1625182157800800000000000000
+      internalID: 609413671220803513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_114
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 249
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665d8326be9f9f4c0800000000000000
+      internalID: -4253093583714200218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_115
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 226
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b77209cafa9463d0800000000000000
+      internalID: -3214273832130807880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_116
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 234
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7414aa56c1620f6f0800000000000000
+      internalID: -652980042562125497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_117
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 236
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c53ef647b524ba0800000000000000
+      internalID: -6106217589109465972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_118
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 222
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5daf362083219d1d0800000000000000
+      internalID: -3325606818068825387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_119
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 224
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e747fe7ed5cf79f0800000000000000
+      internalID: -468438276819695641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_120
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 234
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c647dfd4612cc6790800000000000000
+      internalID: -7535434675444157332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_121
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 222
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26b26e7320b9cf90800000000000000
+      internalID: -6932816484869425618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_122
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 221
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28478c0ad0681a810800000000000000
+      internalID: 1774847121250874498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_123
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 218
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87259939d4c5f1b50800000000000000
+      internalID: 6566068269988008568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_124
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 220
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9620cc960730492b0800000000000000
+      internalID: -5578830257059003799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_125
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 221
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63c4316517cf9190800000000000000
+      internalID: -7953419522273918097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_126
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 0
+        width: 132
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c24bc403c717bd60800000000000000
+      internalID: 7905813797238686404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_127
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 211
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d05960e6093dab0800000000000000
+      internalID: -4984481560337773204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_128
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 213
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ec69ec1441336e0800000000000000
+      internalID: -1859119948302463422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_129
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 184
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492fdd992bf56ac30800000000000000
+      internalID: 4370285709099922068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_130
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 193
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1806206a4f3f730800000000000000
+      internalID: 4031835085268353507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_131
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 180
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78981b24078f2f9f0800000000000000
+      internalID: -436013052862559865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_132
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 192
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18d388e485366c90800000000000000
+      internalID: -7176990111215396838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_133
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 188
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a300da320adfbd70800000000000000
+      internalID: 9061200678404228000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_134
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 0
+        width: 249
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f1c67a64bc4e860800000000000000
+      internalID: 7558389578951565091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_135
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 170
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a346ecca89d589a40800000000000000
+      internalID: 5375149065582306362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_136
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 172
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd84d693de5a5230800000000000000
+      internalID: 3628316712661978548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_137
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 98
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6017e323c02f29940800000000000000
+      internalID: 5301565845564977414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_138
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 105
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31f9fd41516cbdc0800000000000000
+      internalID: -3621912998484250309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_139
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 104
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0902bd068addd80800000000000000
+      internalID: -8224232210561986399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_140
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 98
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67e85fb5af1ff3b0800000000000000
+      internalID: -5476623825118894225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_141
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4c703ff6d51a670800000000000000
+      internalID: 8548216303126037719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_142
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 95
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf1f0c4526dd1e70800000000000000
+      internalID: 9087655078781722567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_143
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 55
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e38d5dfba01ce810800000000000000
+      internalID: 1795828682290201571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_144
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 73
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce30f5cdd896b5f0800000000000000
+      internalID: -741237010379817267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_145
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 66
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5481d87ab20550830800000000000000
+      internalID: 4036720789432375365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_146
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 63
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb103a9825d2233b0800000000000000
+      internalID: -5534311159565188674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_147
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 70
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affbc7892c871fed0800000000000000
+      internalID: -2381989950724980742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_148
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 66
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cddcd59108e6e80800000000000000
+      internalID: -8183462626449302417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_149
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 70
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbed616da0023f30800000000000000
+      internalID: 4553702917888928725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_150
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 118
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1118898561ceca670800000000000000
+      internalID: 8551469373189554449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_151
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 56
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd41febd8c571df40800000000000000
+      internalID: 5751507704672621791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_152
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 48
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa88cdde5de534d0800000000000000
+      internalID: -3155354972199548172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_153
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 52
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281bc8007a9942fc0800000000000000
+      internalID: -3520520066149076606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_154
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e342a143d2d7d53f0800000000000000
+      internalID: -910433916557843394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_155
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 36
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc01157c8bef3920800000000000000
+      internalID: 2972353267579817141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_156
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 33
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c7effff61746e10800000000000000
+      internalID: 2190000044659080332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_157
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 13
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e4d299b70898b80800000000000000
+      internalID: -8392035162288992666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_158
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 19
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ada3811d0ea81370800000000000000
+      internalID: 8293570084954418596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_159
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 13
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a98fce15a924a840800000000000000
+      internalID: 5234354456074619300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_160
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 24
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b102f6a43e19f9e0800000000000000
+      internalID: -1587204182183378510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_161
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 16
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5cfd2fe197419a0800000000000000
+      internalID: -6263248007934786139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_162
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 0
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a877fa6c2b696b50800000000000000
+      internalID: 6586913768523397280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_163
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 2
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6c0fea52789e5a0800000000000000
+      internalID: -6491508791959304534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_164
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 6
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab26b24578188fc10800000000000000
+      internalID: 2087560845518922426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_165
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 4
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbeb18c1f23320b0800000000000000
+      internalID: -5754699884823581697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_166
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 3
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbb8e1ce3c24f2a0800000000000000
+      internalID: -6704685297194976323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_167
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 4
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2f4be78778f9f40800000000000000
+      internalID: 5737453401884914401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_168
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83c001b231018ba0800000000000000
+      internalID: -6088583903998590066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_169
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e8511b8d33a41f0800000000000000
+      internalID: -1059977756515398050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_170
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 7
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2a2addf8fde6220800000000000000
+      internalID: 2481166253719462602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_171
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 9
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee680f5edb562c100800000000000000
+      internalID: 126775605800765166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_172
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 6
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32aded78a30c99120800000000000000
+      internalID: 2421177632308517411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_173
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 0
+        width: 15
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c245223849389340800000000000000
+      internalID: 4870705979242922691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_174
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee17e81fd80f983a0800000000000000
+      internalID: -6662529681284238866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_175
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 0
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5f4558a1edb3370800000000000000
+      internalID: 8303474543475094978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_176
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 0
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1be7355ace277ed0800000000000000
+      internalID: -2416411228512982245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_177
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 2
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fa475bd839e3e10800000000000000
+      internalID: 2179341506537893738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Roket_Yesil_178
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 0
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d99ae10475bbbc0800000000000000
+      internalID: -3766320730461332207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bullet_Roket_Yesil_0: -7264055403139265454
+      Bullet_Roket_Yesil_1: 685074040481320867
+      Bullet_Roket_Yesil_10: -8180660610698925468
+      Bullet_Roket_Yesil_100: 8102608129163246103
+      Bullet_Roket_Yesil_101: -2014925765544247002
+      Bullet_Roket_Yesil_102: 3087367936288394949
+      Bullet_Roket_Yesil_103: 9031479843521026616
+      Bullet_Roket_Yesil_104: -7039692138955387779
+      Bullet_Roket_Yesil_105: 5301892355941539004
+      Bullet_Roket_Yesil_106: -8315463668800410490
+      Bullet_Roket_Yesil_107: -2643938135459609989
+      Bullet_Roket_Yesil_108: -6425394868826786754
+      Bullet_Roket_Yesil_109: -2333245487757573771
+      Bullet_Roket_Yesil_11: -1816481065300407538
+      Bullet_Roket_Yesil_110: 3018910272502996519
+      Bullet_Roket_Yesil_111: -8308095021878438599
+      Bullet_Roket_Yesil_112: -5272236991274499391
+      Bullet_Roket_Yesil_113: 609413671220803513
+      Bullet_Roket_Yesil_114: -4253093583714200218
+      Bullet_Roket_Yesil_115: -3214273832130807880
+      Bullet_Roket_Yesil_116: -652980042562125497
+      Bullet_Roket_Yesil_117: -6106217589109465972
+      Bullet_Roket_Yesil_118: -3325606818068825387
+      Bullet_Roket_Yesil_119: -468438276819695641
+      Bullet_Roket_Yesil_12: -1768940389527199086
+      Bullet_Roket_Yesil_120: -7535434675444157332
+      Bullet_Roket_Yesil_121: -6932816484869425618
+      Bullet_Roket_Yesil_122: 1774847121250874498
+      Bullet_Roket_Yesil_123: 6566068269988008568
+      Bullet_Roket_Yesil_124: -5578830257059003799
+      Bullet_Roket_Yesil_125: -7953419522273918097
+      Bullet_Roket_Yesil_126: 7905813797238686404
+      Bullet_Roket_Yesil_127: -4984481560337773204
+      Bullet_Roket_Yesil_128: -1859119948302463422
+      Bullet_Roket_Yesil_129: 4370285709099922068
+      Bullet_Roket_Yesil_13: 686280414837873743
+      Bullet_Roket_Yesil_130: 4031835085268353507
+      Bullet_Roket_Yesil_131: -436013052862559865
+      Bullet_Roket_Yesil_132: -7176990111215396838
+      Bullet_Roket_Yesil_133: 9061200678404228000
+      Bullet_Roket_Yesil_134: 7558389578951565091
+      Bullet_Roket_Yesil_135: 5375149065582306362
+      Bullet_Roket_Yesil_136: 3628316712661978548
+      Bullet_Roket_Yesil_137: 5301565845564977414
+      Bullet_Roket_Yesil_138: -3621912998484250309
+      Bullet_Roket_Yesil_139: -8224232210561986399
+      Bullet_Roket_Yesil_14: -5113579164909140045
+      Bullet_Roket_Yesil_140: -5476623825118894225
+      Bullet_Roket_Yesil_141: 8548216303126037719
+      Bullet_Roket_Yesil_142: 9087655078781722567
+      Bullet_Roket_Yesil_143: 1795828682290201571
+      Bullet_Roket_Yesil_144: -741237010379817267
+      Bullet_Roket_Yesil_145: 4036720789432375365
+      Bullet_Roket_Yesil_146: -5534311159565188674
+      Bullet_Roket_Yesil_147: -2381989950724980742
+      Bullet_Roket_Yesil_148: -8183462626449302417
+      Bullet_Roket_Yesil_149: 4553702917888928725
+      Bullet_Roket_Yesil_15: -5090036655974506647
+      Bullet_Roket_Yesil_150: 8551469373189554449
+      Bullet_Roket_Yesil_151: 5751507704672621791
+      Bullet_Roket_Yesil_152: -3155354972199548172
+      Bullet_Roket_Yesil_153: -3520520066149076606
+      Bullet_Roket_Yesil_154: -910433916557843394
+      Bullet_Roket_Yesil_155: 2972353267579817141
+      Bullet_Roket_Yesil_156: 2190000044659080332
+      Bullet_Roket_Yesil_157: -8392035162288992666
+      Bullet_Roket_Yesil_158: 8293570084954418596
+      Bullet_Roket_Yesil_159: 5234354456074619300
+      Bullet_Roket_Yesil_16: 9055010937683695670
+      Bullet_Roket_Yesil_160: -1587204182183378510
+      Bullet_Roket_Yesil_161: -6263248007934786139
+      Bullet_Roket_Yesil_162: 6586913768523397280
+      Bullet_Roket_Yesil_163: -6491508791959304534
+      Bullet_Roket_Yesil_164: 2087560845518922426
+      Bullet_Roket_Yesil_165: -5754699884823581697
+      Bullet_Roket_Yesil_166: -6704685297194976323
+      Bullet_Roket_Yesil_167: 5737453401884914401
+      Bullet_Roket_Yesil_168: -6088583903998590066
+      Bullet_Roket_Yesil_169: -1059977756515398050
+      Bullet_Roket_Yesil_17: 8360138009743583898
+      Bullet_Roket_Yesil_170: 2481166253719462602
+      Bullet_Roket_Yesil_171: 126775605800765166
+      Bullet_Roket_Yesil_172: 2421177632308517411
+      Bullet_Roket_Yesil_173: 4870705979242922691
+      Bullet_Roket_Yesil_174: -6662529681284238866
+      Bullet_Roket_Yesil_175: 8303474543475094978
+      Bullet_Roket_Yesil_176: -2416411228512982245
+      Bullet_Roket_Yesil_177: 2179341506537893738
+      Bullet_Roket_Yesil_178: -3766320730461332207
+      Bullet_Roket_Yesil_18: -440236473170166363
+      Bullet_Roket_Yesil_19: 7275936723971830407
+      Bullet_Roket_Yesil_2: -6211334213899872667
+      Bullet_Roket_Yesil_20: 2272929838953863811
+      Bullet_Roket_Yesil_21: 4125086284141116327
+      Bullet_Roket_Yesil_22: 6694135270748981734
+      Bullet_Roket_Yesil_23: -6405191240107582797
+      Bullet_Roket_Yesil_24: -6643632961904388505
+      Bullet_Roket_Yesil_25: -6135361198971272062
+      Bullet_Roket_Yesil_26: 8323336986081916528
+      Bullet_Roket_Yesil_27: 2851648638004687362
+      Bullet_Roket_Yesil_28: -46340868406324160
+      Bullet_Roket_Yesil_29: 7481507370592347275
+      Bullet_Roket_Yesil_3: -4948289013104269446
+      Bullet_Roket_Yesil_30: 5053934761945302601
+      Bullet_Roket_Yesil_31: -8656399856348016217
+      Bullet_Roket_Yesil_32: 672314085295745091
+      Bullet_Roket_Yesil_33: -5962490073001329374
+      Bullet_Roket_Yesil_34: -9002877702118498760
+      Bullet_Roket_Yesil_35: 4915834009219936687
+      Bullet_Roket_Yesil_36: -655878073211725755
+      Bullet_Roket_Yesil_37: 2069480292109988572
+      Bullet_Roket_Yesil_38: 7309016915949418648
+      Bullet_Roket_Yesil_39: 6997125850962870008
+      Bullet_Roket_Yesil_4: 8667422272807806799
+      Bullet_Roket_Yesil_40: -5631720634375082410
+      Bullet_Roket_Yesil_41: 1374400186816718449
+      Bullet_Roket_Yesil_42: -6660129424675528122
+      Bullet_Roket_Yesil_43: 7610629397490890325
+      Bullet_Roket_Yesil_44: 7255584168982384730
+      Bullet_Roket_Yesil_45: 5987655338733235915
+      Bullet_Roket_Yesil_46: 5601891821793101633
+      Bullet_Roket_Yesil_47: -2748053254137554936
+      Bullet_Roket_Yesil_48: 9158256924538645626
+      Bullet_Roket_Yesil_49: 7613379643468596232
+      Bullet_Roket_Yesil_5: 7599925164777779739
+      Bullet_Roket_Yesil_50: 2652539987070589369
+      Bullet_Roket_Yesil_51: -931269746474524771
+      Bullet_Roket_Yesil_52: 238444072511420606
+      Bullet_Roket_Yesil_53: -4331398146612353881
+      Bullet_Roket_Yesil_54: 4463705229942889391
+      Bullet_Roket_Yesil_55: 4617775074366452505
+      Bullet_Roket_Yesil_56: -6101065595404342368
+      Bullet_Roket_Yesil_57: -2352096688078971985
+      Bullet_Roket_Yesil_58: -926785066899676097
+      Bullet_Roket_Yesil_59: -3649750548342186817
+      Bullet_Roket_Yesil_6: -4222213809918178274
+      Bullet_Roket_Yesil_60: 6195608682261552285
+      Bullet_Roket_Yesil_61: 8366978794441223016
+      Bullet_Roket_Yesil_62: 8048473645084085753
+      Bullet_Roket_Yesil_63: 2675434663349664073
+      Bullet_Roket_Yesil_64: 8265022570322710674
+      Bullet_Roket_Yesil_65: 1563639142085566148
+      Bullet_Roket_Yesil_66: 7365791027390484484
+      Bullet_Roket_Yesil_67: -2455351511825063287
+      Bullet_Roket_Yesil_68: -8958900611206086270
+      Bullet_Roket_Yesil_69: 2081714375505776336
+      Bullet_Roket_Yesil_7: -580372009834630124
+      Bullet_Roket_Yesil_70: -8557957269816139215
+      Bullet_Roket_Yesil_71: -7788298651412944807
+      Bullet_Roket_Yesil_72: 6326301941908040470
+      Bullet_Roket_Yesil_73: -5819190104254652478
+      Bullet_Roket_Yesil_74: -3333349745898547556
+      Bullet_Roket_Yesil_75: 9178071210201547637
+      Bullet_Roket_Yesil_76: -1687150673157391242
+      Bullet_Roket_Yesil_77: -6698022615131353421
+      Bullet_Roket_Yesil_78: 6938727046627287452
+      Bullet_Roket_Yesil_79: 7386475886236933049
+      Bullet_Roket_Yesil_8: -9028041620997737842
+      Bullet_Roket_Yesil_80: -5153548027400632774
+      Bullet_Roket_Yesil_81: 2297850252844281879
+      Bullet_Roket_Yesil_82: 4372233386467990507
+      Bullet_Roket_Yesil_83: 5706868005292453606
+      Bullet_Roket_Yesil_84: -4060647370139393466
+      Bullet_Roket_Yesil_85: 1830225113126847052
+      Bullet_Roket_Yesil_86: 3804172503005842590
+      Bullet_Roket_Yesil_87: 2158350780476673628
+      Bullet_Roket_Yesil_88: -9028425113044423021
+      Bullet_Roket_Yesil_89: -6597915839040707372
+      Bullet_Roket_Yesil_9: 2061221364028593951
+      Bullet_Roket_Yesil_90: 3082271805592219668
+      Bullet_Roket_Yesil_91: 8923476648977505052
+      Bullet_Roket_Yesil_92: -7096485412048288554
+      Bullet_Roket_Yesil_93: -7096965516255407654
+      Bullet_Roket_Yesil_94: -3686546968985201102
+      Bullet_Roket_Yesil_95: 4358191401439186799
+      Bullet_Roket_Yesil_96: -7154084961114114745
+      Bullet_Roket_Yesil_97: 4597408218240352809
+      Bullet_Roket_Yesil_98: -1866167040759728399
+      Bullet_Roket_Yesil_99: -4665988514542881370
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

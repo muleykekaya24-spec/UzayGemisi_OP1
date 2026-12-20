@@ -1,0 +1,5774 @@
+fileFormatVersion: 2
+guid: cfc13801d35e6d04ea02aa4ebc9acc27
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1265083793913897137
+    second: Bullet_Ates_Turuncu_0
+  - first:
+      213: -949995635698635517
+    second: Bullet_Ates_Turuncu_1
+  - first:
+      213: 8660659083970268478
+    second: Bullet_Ates_Turuncu_2
+  - first:
+      213: 4805971927531984461
+    second: Bullet_Ates_Turuncu_3
+  - first:
+      213: -7458636387281447666
+    second: Bullet_Ates_Turuncu_4
+  - first:
+      213: -7579288058106531492
+    second: Bullet_Ates_Turuncu_5
+  - first:
+      213: 3602731508918240839
+    second: Bullet_Ates_Turuncu_6
+  - first:
+      213: 6718968738630691813
+    second: Bullet_Ates_Turuncu_7
+  - first:
+      213: -4555683650740609216
+    second: Bullet_Ates_Turuncu_8
+  - first:
+      213: -4464415186985594875
+    second: Bullet_Ates_Turuncu_9
+  - first:
+      213: 4473041452767664409
+    second: Bullet_Ates_Turuncu_10
+  - first:
+      213: 3927759789986294821
+    second: Bullet_Ates_Turuncu_11
+  - first:
+      213: 8157314233003560265
+    second: Bullet_Ates_Turuncu_12
+  - first:
+      213: -8450350035757511397
+    second: Bullet_Ates_Turuncu_13
+  - first:
+      213: -5862455031773935052
+    second: Bullet_Ates_Turuncu_14
+  - first:
+      213: -1131277420909102062
+    second: Bullet_Ates_Turuncu_15
+  - first:
+      213: 8535468757779919899
+    second: Bullet_Ates_Turuncu_16
+  - first:
+      213: -8643532226998176024
+    second: Bullet_Ates_Turuncu_17
+  - first:
+      213: -4360262488294682342
+    second: Bullet_Ates_Turuncu_18
+  - first:
+      213: 8304856490339819008
+    second: Bullet_Ates_Turuncu_19
+  - first:
+      213: 8749026699551953752
+    second: Bullet_Ates_Turuncu_20
+  - first:
+      213: -2684127705816571689
+    second: Bullet_Ates_Turuncu_21
+  - first:
+      213: 3164015073385070982
+    second: Bullet_Ates_Turuncu_22
+  - first:
+      213: 3131510070096550025
+    second: Bullet_Ates_Turuncu_23
+  - first:
+      213: -2708339463142334658
+    second: Bullet_Ates_Turuncu_24
+  - first:
+      213: 2240733868339296355
+    second: Bullet_Ates_Turuncu_25
+  - first:
+      213: 3190423291929363998
+    second: Bullet_Ates_Turuncu_26
+  - first:
+      213: -8032742834575274417
+    second: Bullet_Ates_Turuncu_27
+  - first:
+      213: 1975167534645954105
+    second: Bullet_Ates_Turuncu_28
+  - first:
+      213: 3070375621394122916
+    second: Bullet_Ates_Turuncu_29
+  - first:
+      213: 7757454073459872555
+    second: Bullet_Ates_Turuncu_30
+  - first:
+      213: -2337347314370271341
+    second: Bullet_Ates_Turuncu_31
+  - first:
+      213: 6224386163489867597
+    second: Bullet_Ates_Turuncu_32
+  - first:
+      213: -8048993580510870146
+    second: Bullet_Ates_Turuncu_33
+  - first:
+      213: -9000884484816540876
+    second: Bullet_Ates_Turuncu_34
+  - first:
+      213: 5866147605122380360
+    second: Bullet_Ates_Turuncu_35
+  - first:
+      213: 1072421900043573282
+    second: Bullet_Ates_Turuncu_36
+  - first:
+      213: -4240285692402010819
+    second: Bullet_Ates_Turuncu_37
+  - first:
+      213: 8522121426571139835
+    second: Bullet_Ates_Turuncu_38
+  - first:
+      213: -608751920718408455
+    second: Bullet_Ates_Turuncu_39
+  - first:
+      213: 2242664519211591336
+    second: Bullet_Ates_Turuncu_40
+  - first:
+      213: 2412106628422884615
+    second: Bullet_Ates_Turuncu_41
+  - first:
+      213: 5183550869620408213
+    second: Bullet_Ates_Turuncu_42
+  - first:
+      213: 7123809087038698452
+    second: Bullet_Ates_Turuncu_43
+  - first:
+      213: -6696531071180131685
+    second: Bullet_Ates_Turuncu_44
+  - first:
+      213: 5884504577206582719
+    second: Bullet_Ates_Turuncu_45
+  - first:
+      213: -326618527319692772
+    second: Bullet_Ates_Turuncu_46
+  - first:
+      213: 9042175834526914077
+    second: Bullet_Ates_Turuncu_47
+  - first:
+      213: -1025128836819256347
+    second: Bullet_Ates_Turuncu_48
+  - first:
+      213: 325204877981189999
+    second: Bullet_Ates_Turuncu_49
+  - first:
+      213: -454923418899156216
+    second: Bullet_Ates_Turuncu_50
+  - first:
+      213: 2593675089239456541
+    second: Bullet_Ates_Turuncu_51
+  - first:
+      213: -1885561451175971467
+    second: Bullet_Ates_Turuncu_52
+  - first:
+      213: -7542946573337320617
+    second: Bullet_Ates_Turuncu_53
+  - first:
+      213: -3929072605943279376
+    second: Bullet_Ates_Turuncu_54
+  - first:
+      213: 3718715481247210823
+    second: Bullet_Ates_Turuncu_55
+  - first:
+      213: 5337329274914136238
+    second: Bullet_Ates_Turuncu_56
+  - first:
+      213: -5173459112124823694
+    second: Bullet_Ates_Turuncu_57
+  - first:
+      213: -5024713241810415004
+    second: Bullet_Ates_Turuncu_58
+  - first:
+      213: 5369919108716838402
+    second: Bullet_Ates_Turuncu_59
+  - first:
+      213: -4476849450736654598
+    second: Bullet_Ates_Turuncu_60
+  - first:
+      213: -3808626485401055796
+    second: Bullet_Ates_Turuncu_61
+  - first:
+      213: -3536479955458045304
+    second: Bullet_Ates_Turuncu_62
+  - first:
+      213: -4973970699104437587
+    second: Bullet_Ates_Turuncu_63
+  - first:
+      213: 9176142731712099762
+    second: Bullet_Ates_Turuncu_64
+  - first:
+      213: -9071915354568074012
+    second: Bullet_Ates_Turuncu_65
+  - first:
+      213: 7197460309062258475
+    second: Bullet_Ates_Turuncu_66
+  - first:
+      213: 680989937788689787
+    second: Bullet_Ates_Turuncu_67
+  - first:
+      213: -5283020282836798402
+    second: Bullet_Ates_Turuncu_68
+  - first:
+      213: -5515719589271454745
+    second: Bullet_Ates_Turuncu_69
+  - first:
+      213: -919532507212534083
+    second: Bullet_Ates_Turuncu_70
+  - first:
+      213: -2117590016290890521
+    second: Bullet_Ates_Turuncu_71
+  - first:
+      213: -3041211383127632671
+    second: Bullet_Ates_Turuncu_72
+  - first:
+      213: 5830352526878791542
+    second: Bullet_Ates_Turuncu_73
+  - first:
+      213: -1304644667525127561
+    second: Bullet_Ates_Turuncu_74
+  - first:
+      213: 69031851168177947
+    second: Bullet_Ates_Turuncu_75
+  - first:
+      213: 1760921504396442940
+    second: Bullet_Ates_Turuncu_76
+  - first:
+      213: 3256376059528282712
+    second: Bullet_Ates_Turuncu_77
+  - first:
+      213: 4460001407510260399
+    second: Bullet_Ates_Turuncu_78
+  - first:
+      213: -5699666232990469246
+    second: Bullet_Ates_Turuncu_79
+  - first:
+      213: -4369158306119388241
+    second: Bullet_Ates_Turuncu_80
+  - first:
+      213: -1700991309274055705
+    second: Bullet_Ates_Turuncu_81
+  - first:
+      213: -251621756432572763
+    second: Bullet_Ates_Turuncu_82
+  - first:
+      213: -8529554272229484443
+    second: Bullet_Ates_Turuncu_83
+  - first:
+      213: -87743258230936310
+    second: Bullet_Ates_Turuncu_84
+  - first:
+      213: -1413261221014349387
+    second: Bullet_Ates_Turuncu_85
+  - first:
+      213: 1200675342106682076
+    second: Bullet_Ates_Turuncu_86
+  - first:
+      213: -7744940965509188313
+    second: Bullet_Ates_Turuncu_87
+  - first:
+      213: -8437475240572696486
+    second: Bullet_Ates_Turuncu_88
+  - first:
+      213: 932455173030467885
+    second: Bullet_Ates_Turuncu_89
+  - first:
+      213: -1935992909763401969
+    second: Bullet_Ates_Turuncu_90
+  - first:
+      213: 7305416968107158087
+    second: Bullet_Ates_Turuncu_91
+  - first:
+      213: 1663378045653827690
+    second: Bullet_Ates_Turuncu_92
+  - first:
+      213: 7196875555507082525
+    second: Bullet_Ates_Turuncu_93
+  - first:
+      213: 531299191618464175
+    second: Bullet_Ates_Turuncu_94
+  - first:
+      213: -3624454099740018950
+    second: Bullet_Ates_Turuncu_95
+  - first:
+      213: 4598602242002946259
+    second: Bullet_Ates_Turuncu_96
+  - first:
+      213: 2584758406660985229
+    second: Bullet_Ates_Turuncu_97
+  - first:
+      213: -7515540249238253436
+    second: Bullet_Ates_Turuncu_98
+  - first:
+      213: -4870128014587252163
+    second: Bullet_Ates_Turuncu_99
+  - first:
+      213: 6993782131583858940
+    second: Bullet_Ates_Turuncu_100
+  - first:
+      213: 7370931595288894284
+    second: Bullet_Ates_Turuncu_101
+  - first:
+      213: 5846994658448180670
+    second: Bullet_Ates_Turuncu_102
+  - first:
+      213: 4305124219849373898
+    second: Bullet_Ates_Turuncu_103
+  - first:
+      213: 2606928706462409012
+    second: Bullet_Ates_Turuncu_104
+  - first:
+      213: -3073516080493192117
+    second: Bullet_Ates_Turuncu_105
+  - first:
+      213: 1281413927410979268
+    second: Bullet_Ates_Turuncu_106
+  - first:
+      213: 7454657122572011805
+    second: Bullet_Ates_Turuncu_107
+  - first:
+      213: 8307434030221923395
+    second: Bullet_Ates_Turuncu_108
+  - first:
+      213: -240377476830480517
+    second: Bullet_Ates_Turuncu_109
+  - first:
+      213: -3690025803163257665
+    second: Bullet_Ates_Turuncu_110
+  - first:
+      213: -5760019069802268310
+    second: Bullet_Ates_Turuncu_111
+  - first:
+      213: 1093252748495597421
+    second: Bullet_Ates_Turuncu_112
+  - first:
+      213: 7351555391036543898
+    second: Bullet_Ates_Turuncu_113
+  - first:
+      213: -6845326730657899995
+    second: Bullet_Ates_Turuncu_114
+  - first:
+      213: 5228859358984512349
+    second: Bullet_Ates_Turuncu_115
+  - first:
+      213: 6540616384227330087
+    second: Bullet_Ates_Turuncu_116
+  - first:
+      213: -6928358457918377065
+    second: Bullet_Ates_Turuncu_117
+  - first:
+      213: -8776679524538747268
+    second: Bullet_Ates_Turuncu_118
+  - first:
+      213: 875764714606894737
+    second: Bullet_Ates_Turuncu_119
+  - first:
+      213: 6559850595564760331
+    second: Bullet_Ates_Turuncu_120
+  - first:
+      213: -5622947491722238363
+    second: Bullet_Ates_Turuncu_121
+  - first:
+      213: -2604208187124471151
+    second: Bullet_Ates_Turuncu_122
+  - first:
+      213: 1049509682466597177
+    second: Bullet_Ates_Turuncu_123
+  - first:
+      213: 6688444439956002192
+    second: Bullet_Ates_Turuncu_124
+  - first:
+      213: 308431958615629364
+    second: Bullet_Ates_Turuncu_125
+  - first:
+      213: -1301695229136227923
+    second: Bullet_Ates_Turuncu_126
+  - first:
+      213: -7677576526249582042
+    second: Bullet_Ates_Turuncu_127
+  - first:
+      213: -7841267826668656841
+    second: Bullet_Ates_Turuncu_128
+  - first:
+      213: -1685844062880619428
+    second: Bullet_Ates_Turuncu_129
+  - first:
+      213: -1008061841809735918
+    second: Bullet_Ates_Turuncu_130
+  - first:
+      213: -8131581895229892402
+    second: Bullet_Ates_Turuncu_131
+  - first:
+      213: -7957426962340610546
+    second: Bullet_Ates_Turuncu_132
+  - first:
+      213: -3605428131771591481
+    second: Bullet_Ates_Turuncu_133
+  - first:
+      213: 5872267101728365542
+    second: Bullet_Ates_Turuncu_134
+  - first:
+      213: -2305897977944563399
+    second: Bullet_Ates_Turuncu_135
+  - first:
+      213: 7825793087475711374
+    second: Bullet_Ates_Turuncu_136
+  - first:
+      213: -2724791966653064393
+    second: Bullet_Ates_Turuncu_137
+  - first:
+      213: 7541472349211367359
+    second: Bullet_Ates_Turuncu_138
+  - first:
+      213: -5364053794993348758
+    second: Bullet_Ates_Turuncu_139
+  - first:
+      213: 1876488659417046628
+    second: Bullet_Ates_Turuncu_140
+  - first:
+      213: -7591258530204076693
+    second: Bullet_Ates_Turuncu_141
+  - first:
+      213: -2098103402455949680
+    second: Bullet_Ates_Turuncu_142
+  - first:
+      213: 7883409490488971890
+    second: Bullet_Ates_Turuncu_143
+  - first:
+      213: -3219105841600439228
+    second: Bullet_Ates_Turuncu_144
+  - first:
+      213: 6305171887300096020
+    second: Bullet_Ates_Turuncu_145
+  - first:
+      213: -68105349243318243
+    second: Bullet_Ates_Turuncu_146
+  - first:
+      213: 5847444735968110461
+    second: Bullet_Ates_Turuncu_147
+  - first:
+      213: 83931075537338501
+    second: Bullet_Ates_Turuncu_148
+  - first:
+      213: 3401934961016626551
+    second: Bullet_Ates_Turuncu_149
+  - first:
+      213: 630861341603456159
+    second: Bullet_Ates_Turuncu_150
+  - first:
+      213: -6356964169558916608
+    second: Bullet_Ates_Turuncu_151
+  - first:
+      213: 7882563637769754392
+    second: Bullet_Ates_Turuncu_152
+  - first:
+      213: -6048741749909219404
+    second: Bullet_Ates_Turuncu_153
+  - first:
+      213: -6827098711918259367
+    second: Bullet_Ates_Turuncu_154
+  - first:
+      213: -5313882704824259176
+    second: Bullet_Ates_Turuncu_155
+  - first:
+      213: -5745678784414626187
+    second: Bullet_Ates_Turuncu_156
+  - first:
+      213: -3239663825818265169
+    second: Bullet_Ates_Turuncu_157
+  - first:
+      213: -2226492806127873366
+    second: Bullet_Ates_Turuncu_158
+  - first:
+      213: 718018625370917855
+    second: Bullet_Ates_Turuncu_159
+  - first:
+      213: -7682250540770760210
+    second: Bullet_Ates_Turuncu_160
+  - first:
+      213: 6958558495973090601
+    second: Bullet_Ates_Turuncu_161
+  - first:
+      213: 8624799318797243145
+    second: Bullet_Ates_Turuncu_162
+  - first:
+      213: -4899109611558446744
+    second: Bullet_Ates_Turuncu_163
+  - first:
+      213: -1486475761282731419
+    second: Bullet_Ates_Turuncu_164
+  - first:
+      213: 6159328569731183805
+    second: Bullet_Ates_Turuncu_165
+  - first:
+      213: 5170278033424998316
+    second: Bullet_Ates_Turuncu_166
+  - first:
+      213: -3129855771063951308
+    second: Bullet_Ates_Turuncu_167
+  - first:
+      213: 1954576204329435883
+    second: Bullet_Ates_Turuncu_168
+  - first:
+      213: -8468501089310678976
+    second: Bullet_Ates_Turuncu_169
+  - first:
+      213: -8067847365233390165
+    second: Bullet_Ates_Turuncu_170
+  - first:
+      213: -3229586817593122779
+    second: Bullet_Ates_Turuncu_171
+  - first:
+      213: -245837607866506815
+    second: Bullet_Ates_Turuncu_172
+  - first:
+      213: 691721306059262135
+    second: Bullet_Ates_Turuncu_173
+  - first:
+      213: -435873460255392630
+    second: Bullet_Ates_Turuncu_174
+  - first:
+      213: -4542184111874023547
+    second: Bullet_Ates_Turuncu_175
+  - first:
+      213: -5931278289881260499
+    second: Bullet_Ates_Turuncu_176
+  - first:
+      213: 4214872609282878630
+    second: Bullet_Ates_Turuncu_177
+  - first:
+      213: -9085023030541492760
+    second: Bullet_Ates_Turuncu_178
+  - first:
+      213: 1788631350803103024
+    second: Bullet_Ates_Turuncu_179
+  - first:
+      213: -2043635175456533717
+    second: Bullet_Ates_Turuncu_180
+  - first:
+      213: -5880052711322988780
+    second: Bullet_Ates_Turuncu_181
+  - first:
+      213: 8628321012028498548
+    second: Bullet_Ates_Turuncu_182
+  - first:
+      213: -3415557993298936449
+    second: Bullet_Ates_Turuncu_183
+  - first:
+      213: 7356091421378880140
+    second: Bullet_Ates_Turuncu_184
+  - first:
+      213: 3339630680382136283
+    second: Bullet_Ates_Turuncu_185
+  - first:
+      213: 6547600676345775996
+    second: Bullet_Ates_Turuncu_186
+  - first:
+      213: -1023353873440768920
+    second: Bullet_Ates_Turuncu_187
+  - first:
+      213: -4554805434323543304
+    second: Bullet_Ates_Turuncu_188
+  - first:
+      213: 7906969163211556018
+    second: Bullet_Ates_Turuncu_189
+  - first:
+      213: 2405825804907776342
+    second: Bullet_Ates_Turuncu_190
+  - first:
+      213: -4120428673756112613
+    second: Bullet_Ates_Turuncu_191
+  - first:
+      213: -8301694664824420600
+    second: Bullet_Ates_Turuncu_192
+  - first:
+      213: 7562938070863275632
+    second: Bullet_Ates_Turuncu_193
+  - first:
+      213: 8441866920539230041
+    second: Bullet_Ates_Turuncu_194
+  - first:
+      213: 1138116853125196227
+    second: Bullet_Ates_Turuncu_195
+  - first:
+      213: -8748976313858409348
+    second: Bullet_Ates_Turuncu_196
+  - first:
+      213: -5835377889546951105
+    second: Bullet_Ates_Turuncu_197
+  - first:
+      213: -7247872913910859362
+    second: Bullet_Ates_Turuncu_198
+  - first:
+      213: -4677080187678294163
+    second: Bullet_Ates_Turuncu_199
+  - first:
+      213: -3475059772089289674
+    second: Bullet_Ates_Turuncu_200
+  - first:
+      213: 9017446095206220176
+    second: Bullet_Ates_Turuncu_201
+  - first:
+      213: -2190463399761566783
+    second: Bullet_Ates_Turuncu_202
+  - first:
+      213: 3529859178075380451
+    second: Bullet_Ates_Turuncu_203
+  - first:
+      213: 7089577689811659901
+    second: Bullet_Ates_Turuncu_204
+  - first:
+      213: 1885853340142350623
+    second: Bullet_Ates_Turuncu_205
+  - first:
+      213: -2326914320773171376
+    second: Bullet_Ates_Turuncu_206
+  - first:
+      213: -6198387449673092172
+    second: Bullet_Ates_Turuncu_207
+  - first:
+      213: 8732792522028973522
+    second: Bullet_Ates_Turuncu_208
+  - first:
+      213: 3415681308490033566
+    second: Bullet_Ates_Turuncu_209
+  - first:
+      213: 8887677173877942016
+    second: Bullet_Ates_Turuncu_210
+  - first:
+      213: -2715318147546750848
+    second: Bullet_Ates_Turuncu_211
+  - first:
+      213: 8345057421628714186
+    second: Bullet_Ates_Turuncu_212
+  - first:
+      213: -8068636890568824651
+    second: Bullet_Ates_Turuncu_213
+  - first:
+      213: 7008970408334640579
+    second: Bullet_Ates_Turuncu_214
+  - first:
+      213: 6734828530996352156
+    second: Bullet_Ates_Turuncu_215
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 3000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2000
+        height: 2000
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f98acfdf4817ee0800000000000000
+      internalID: -1265083793913897137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1252
+        width: 312
+        height: 748
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30de20ca000f0d2f0800000000000000
+      internalID: -949995635698635517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1650
+        width: 41
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3dceccfc87d03870800000000000000
+      internalID: 8660659083970268478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1711
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d461b05410e32b240800000000000000
+      internalID: 4805971927531984461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1649
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05594b29b99d7890800000000000000
+      internalID: -7458636387281447666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_5
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1649
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51333efaa5f0d690800000000000000
+      internalID: -7579288058106531492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_6
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1889
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746cd2228397ff130800000000000000
+      internalID: 3602731508918240839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_7
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1734
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb690b18729e3d50800000000000000
+      internalID: 6718968738630691813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1640
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f1d805bd5f6c0c0800000000000000
+      internalID: -4555683650740609216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_9
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1650
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5005dd97a063b02c0800000000000000
+      internalID: -4464415186985594875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_10
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1717
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91950d9808f631e30800000000000000
+      internalID: 4473041452767664409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_11
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1642
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c223508b4328630800000000000000
+      internalID: 3927759789986294821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1867
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d4a6b531a943170800000000000000
+      internalID: 8157314233003560265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_13
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1773
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1dc6f21a635aba80800000000000000
+      internalID: -8450350035757511397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_14
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1854
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ac96f853064aea0800000000000000
+      internalID: -5862455031773935052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_15
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1750
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21cfa40fd25ec40f0800000000000000
+      internalID: -1131277420909102062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_16
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1742
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14bae2cc93147670800000000000000
+      internalID: 8535468757779919899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_17
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1681
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6f1252c310c0880800000000000000
+      internalID: -8643532226998176024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_18
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1749
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a111cb95e5c3d73c0800000000000000
+      internalID: -4360262488294682342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_19
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1718
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e5d491af6c04370800000000000000
+      internalID: 8304856490339819008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_20
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1818
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853d33dcd69ca6970800000000000000
+      internalID: 8749026699551953752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_21
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1179
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0e40b921010cad0800000000000000
+      internalID: -2684127705816571689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_22
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 1068
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681491112f6d8eb20800000000000000
+      internalID: 3164015073385070982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_23
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 1064
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988d9aa31db557b20800000000000000
+      internalID: 3131510070096550025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_24
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1051
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f9a309b9b0a6ad0800000000000000
+      internalID: -2708339463142334658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_25
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1040
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368fc82d49fa81f10800000000000000
+      internalID: 2240733868339296355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_26
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1020
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1605969419a64c20800000000000000
+      internalID: 3190423291929363998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_27
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1022
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e831583f6f58090800000000000000
+      internalID: -8032742834575274417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_28
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 1024
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936c47a6864396b10800000000000000
+      internalID: 1975167534645954105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_29
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 976
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a847303c5a2c9a20800000000000000
+      internalID: 3070375621394122916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_30
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 977
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b239bf9016308ab60800000000000000
+      internalID: 7757454073459872555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_31
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 940
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3972f3a5003109fd0800000000000000
+      internalID: -2337347314370271341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_32
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 530
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d478babcc36716650800000000000000
+      internalID: 6224386163489867597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_33
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 526
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e750042ebfa3c4090800000000000000
+      internalID: -8048993580510870146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_34
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 508
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b6f22ff3f661380800000000000000
+      internalID: -9000884484816540876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_35
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 499
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842f35baa2eb86150800000000000000
+      internalID: 5866147605122380360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_36
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 493
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2285271490202ee00800000000000000
+      internalID: 1072421900043573282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_37
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 480
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35f436f0aa7725c0800000000000000
+      internalID: -4240285692402010819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_38
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 469
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa948b0948a44670800000000000000
+      internalID: 8522121426571139835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_39
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 468
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f41e397a574d87f0800000000000000
+      internalID: -608751920718408455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_40
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 437
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6aaf18f7b8f1f10800000000000000
+      internalID: 2242664519211591336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_41
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 207
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70dd28bd236897120800000000000000
+      internalID: 2412106628422884615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_42
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 196
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f34e26d0cafe740800000000000000
+      internalID: 5183550869620408213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_43
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 209
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d334a00f9adcd260800000000000000
+      internalID: 7123809087038698452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_44
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 216
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9231f278742113a0800000000000000
+      internalID: -6696531071180131685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_45
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 209
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbdfe8b4cb5f9a150800000000000000
+      internalID: 5884504577206582719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_46
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 209
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a6c0e0e2e977bf0800000000000000
+      internalID: -326618527319692772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_47
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 200
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16199593034c7d70800000000000000
+      internalID: 9042175834526914077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_48
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 207
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ebf06811c206c1f0800000000000000
+      internalID: -1025128836819256347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_49
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 205
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f670b4f0d1c538400800000000000000
+      internalID: 325204877981189999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_50
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 217
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80372809f89cfa9f0800000000000000
+      internalID: -454923418899156216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_51
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 211
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bb5e470c59ef320800000000000000
+      internalID: 2593675089239456541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_52
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 176
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5757c7ca9d325d5e0800000000000000
+      internalID: -1885561451175971467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_53
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 203
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753aa784e02125790800000000000000
+      internalID: -7542946573337320617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_54
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 208
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0580238412979c0800000000000000
+      internalID: -3929072605943279376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_55
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 193
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d5c7017088b9330800000000000000
+      internalID: 3718715481247210823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_56
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 199
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0ec8872b0021a40800000000000000
+      internalID: 5337329274914136238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_57
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 156
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277cac1095e2438b0800000000000000
+      internalID: -5173459112124823694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_58
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 208
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46250bbbde1a44ab0800000000000000
+      internalID: -5024713241810415004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_59
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 204
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e36a37af8c58a40800000000000000
+      internalID: 5369919108716838402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_60
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 200
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af660f7d4290fd1c0800000000000000
+      internalID: -4476849450736654598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_61
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 216
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd8687f36a052bc0800000000000000
+      internalID: -3808626485401055796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_62
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 201
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a42a3b736ebeec0800000000000000
+      internalID: -3536479955458045304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_63
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 196
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daabdac9008e8fab0800000000000000
+      internalID: -4973970699104437587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_64
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 173
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b57bfb7235385f70800000000000000
+      internalID: 9176142731712099762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_65
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 187
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ecde82dc051a1280800000000000000
+      internalID: -9071915354568074012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_66
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 175
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f01ae640482e360800000000000000
+      internalID: 7197460309062258475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_67
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 192
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d92898dbc537900800000000000000
+      internalID: 680989937788689787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_68
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 188
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34345c1b01fea6b0800000000000000
+      internalID: -5283020282836798402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_69
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 181
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebbfc0d14a3473b0800000000000000
+      internalID: -5515719589271454745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_70
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 173
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe2c2c7e0a2d33f0800000000000000
+      internalID: -919532507212534083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_71
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 162
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec5113891fcc92e0800000000000000
+      internalID: -2117590016290890521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_72
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 161
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e49dcd2c527bc5d0800000000000000
+      internalID: -3041211383127632671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_73
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 163
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67759ef8bb299e050800000000000000
+      internalID: 5830352526878791542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_74
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 156
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772ae025698f4ede0800000000000000
+      internalID: -1304644667525127561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_75
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 140
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f11175a1045f000800000000000000
+      internalID: 69031851168177947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_76
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 141
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d75ea47cc007810800000000000000
+      internalID: 1760921504396442940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_77
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 139
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852054be5c8f03d20800000000000000
+      internalID: 3256376059528282712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_78
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 145
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa246866ab15ed30800000000000000
+      internalID: 4460001407510260399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_79
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 142
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283705c52c7b6e0b0800000000000000
+      internalID: -5699666232990469246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_80
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 135
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa37e4c5ba1ad53c0800000000000000
+      internalID: -4369158306119388241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_81
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 135
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb71bc9a6dd468e0800000000000000
+      internalID: -1700991309274055705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_82
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 130
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae931e785f028cf0800000000000000
+      internalID: -251621756432572763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_83
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 130
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5689857b49fe0a980800000000000000
+      internalID: -8529554272229484443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_84
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0da5b5b8f548cef0800000000000000
+      internalID: -87743258230936310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_85
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 121
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9da924866136ce0800000000000000
+      internalID: -1413261221014349387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_86
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 93
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2e6d8bcd7a9a010800000000000000
+      internalID: 1200675342106682076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_87
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 93
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7253470f931748490800000000000000
+      internalID: -7744940965509188313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_88
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 95
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58c28ce8f018ea80800000000000000
+      internalID: -8437475240572696486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_89
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 93
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29d47d1a0fb0fc00800000000000000
+      internalID: 932455173030467885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_90
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 83
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07a0e5b4b8f125e0800000000000000
+      internalID: -1935992909763401969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_91
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 83
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a6328d60e026560800000000000000
+      internalID: 7305416968107158087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_92
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 78
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6041620581851710800000000000000
+      internalID: 1663378045653827690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_93
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 79
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1511b2ef2070e360800000000000000
+      internalID: 7196875555507082525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_94
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 76
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9eed1cccd8f5700800000000000000
+      internalID: 531299191618464175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_95
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 67
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6b940133a53bdc0800000000000000
+      internalID: -3624454099740018950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_96
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 68
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d886e9ef5481df30800000000000000
+      internalID: 4598602242002946259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_97
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 76
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d819b338318eed320800000000000000
+      internalID: 2584758406660985229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_98
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 73
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480d00d56ff63b790800000000000000
+      internalID: -7515540249238253436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_99
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 62
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3239dfaf54d96cb0800000000000000
+      internalID: -4870128014587252163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_100
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 57
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8b7854bc7ee0160800000000000000
+      internalID: 6993782131583858940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_101
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 65
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bd5e8ab3fca4660800000000000000
+      internalID: 7370931595288894284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_102
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 62
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb50964c9a2b42150800000000000000
+      internalID: 5846994658448180670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_103
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 63
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac87d0e1bafdebb30800000000000000
+      internalID: 4305124219849373898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_104
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 62
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431e57fa8dbad2420800000000000000
+      internalID: 2606928706462409012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_105
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 61
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c90c2b86da855d0800000000000000
+      internalID: -3073516080493192117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_106
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 60
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1d1918d2f78c110800000000000000
+      internalID: 1281413927410979268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_107
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 62
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d198d311823447760800000000000000
+      internalID: 7454657122572011805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_108
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 50
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3449e5e5c3fe94370800000000000000
+      internalID: 8307434030221923395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_109
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 66
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77b38955f10aacf0800000000000000
+      internalID: -240377476830480517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_110
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 64
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4bd6625156accc0800000000000000
+      internalID: -3690025803163257665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_111
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 66
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69b5f48c2d4010b0800000000000000
+      internalID: -5760019069802268310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_112
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 63
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6faccb15930c2f00800000000000000
+      internalID: 1093252748495597421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_113
+      rect:
+        serializedVersion: 2
+        x: 1917
+        y: 60
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93575d8da8f50660800000000000000
+      internalID: 7351555391036543898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_114
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 60
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a56a74b938001a0800000000000000
+      internalID: -6845326730657899995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_115
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 60
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53afb022e3a09840800000000000000
+      internalID: 5228859358984512349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_116
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 66
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72848f1a2ffe4ca50800000000000000
+      internalID: 6540616384227330087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_117
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 63
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793b337c0b689df90800000000000000
+      internalID: -6928358457918377065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_118
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 46
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c767c682978f23680800000000000000
+      internalID: -8776679524538747268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_119
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 52
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e17f03e57572c00800000000000000
+      internalID: 875764714606894737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_120
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 47
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0da5407c55490b50800000000000000
+      internalID: 6559850595564760331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_121
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 54
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566e8354c0747f1b0800000000000000
+      internalID: -5622947491722238363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_122
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 50
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a2845937efbdbd0800000000000000
+      internalID: -2604208187124471151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_123
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 49
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93921c3ee7b909e00800000000000000
+      internalID: 1049509682466597177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_124
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 54
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095938ff7c022dc50800000000000000
+      internalID: 6688444439956002192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_125
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 53
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e99a27b35c74400800000000000000
+      internalID: 308431958615629364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_126
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 51
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1b385f5137fede0800000000000000
+      internalID: -1301695229136227923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_127
+      rect:
+        serializedVersion: 2
+        x: 1911
+        y: 54
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6222401b3d4c37590800000000000000
+      internalID: -7677576526249582042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_128
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 52
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73727bad4783e2390800000000000000
+      internalID: -7841267826668656841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_129
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 53
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54ac4db1cdaa98e0800000000000000
+      internalID: -1685844062880619428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_130
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 45
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ffd478815a202f0800000000000000
+      internalID: -1008061841809735918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_131
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 52
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec813d86951d62f80800000000000000
+      internalID: -8131581895229892402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_132
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 47
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e7297865a819190800000000000000
+      internalID: -7957426962340610546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_133
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 50
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4dd8e6732f6fdc0800000000000000
+      internalID: -3605428131771591481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_134
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 42
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb5bb001db7e7150800000000000000
+      internalID: 5872267101728365542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_135
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 41
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931a258910ecfffd0800000000000000
+      internalID: -2305897977944563399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_136
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 47
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d72b8a95dca9c60800000000000000
+      internalID: 7825793087475711374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_137
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 41
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b5ec494289f2ad0800000000000000
+      internalID: -2724791966653064393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_138
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 0
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb79c2a2521b8a860800000000000000
+      internalID: 7541472349211367359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_139
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 30
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fd5515e7d0f85b0800000000000000
+      internalID: -5364053794993348758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_140
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 21
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e1a916e70aa0a10800000000000000
+      internalID: 1876488659417046628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_141
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 35
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b653805469e66a690800000000000000
+      internalID: -7591258530204076693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_142
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 36
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e139a521a02e2e0800000000000000
+      internalID: -2098103402455949680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_143
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 36
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272d98bd92f776d60800000000000000
+      internalID: 7883409490488971890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_144
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 35
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c5509ea407353d0800000000000000
+      internalID: -3219105841600439228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_145
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 36
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4103d4edc68708750800000000000000
+      internalID: 6305171887300096020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_146
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 31
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d105c03bb8a0e0ff0800000000000000
+      internalID: -68105349243318243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_147
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 36
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d776b1b910c462150800000000000000
+      internalID: 5847444735968110461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_148
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 35
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58005075ede2a2100800000000000000
+      internalID: 83931075537338501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_149
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 30
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dd064a2d9163f20800000000000000
+      internalID: 3401934961016626551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_150
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 31
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94ecc83c0541c800800000000000000
+      internalID: 630861341603456159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_151
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 36
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0020e87b4c687c7a0800000000000000
+      internalID: -6356964169558916608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_152
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8175dac6ddd746d60800000000000000
+      internalID: 7882563637769754392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_153
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b716921d6d8e0ca0800000000000000
+      internalID: -6048741749909219404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_154
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953d59d94e54141a0800000000000000
+      internalID: -6827098711918259367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_155
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89dabd885db4146b0800000000000000
+      internalID: -5313882704824259176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_156
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 24
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ec775669f3340b0800000000000000
+      internalID: -5745678784414626187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_157
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 12
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa95b663ae66a03d0800000000000000
+      internalID: -3239663825818265169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_158
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 9
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa219cbd698e911e0800000000000000
+      internalID: -2226492806127873366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_159
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 12
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb0953b22ae6f900800000000000000
+      internalID: 718018625370917855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_160
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 21
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee96ec1e5d9236590800000000000000
+      internalID: -7682250540770760210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_161
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 13
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925a0458514c19060800000000000000
+      internalID: 6958558495973090601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_162
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 20
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903d0f7c84171b770800000000000000
+      internalID: 8624799318797243145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_163
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 6
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8695b5fc3cdd20cb0800000000000000
+      internalID: -4899109611558446744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_164
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 21
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562b389bb2afe5be0800000000000000
+      internalID: -1486475761282731419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_165
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 23
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4fdbd53b45a7550800000000000000
+      internalID: 6159328569731183805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_166
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 21
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf5d446a7480c740800000000000000
+      internalID: 5170278033424998316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_167
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430e68742c48094d0800000000000000
+      internalID: -3129855771063951308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_168
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 17
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2cc79b3bc002b10800000000000000
+      internalID: 1954576204329435883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_169
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 21
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040e0a79027d97a80800000000000000
+      internalID: -8468501089310678976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_170
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 16
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad413d019f390090800000000000000
+      internalID: -8067847365233390165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_171
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 22
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520e31686e33e23d0800000000000000
+      internalID: -3229586817593122779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_172
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 22
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c16fa68ffb969cf0800000000000000
+      internalID: -245837607866506815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_173
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 0
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b84b3becdc799900800000000000000
+      internalID: 691721306059262135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_174
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cf472b56773f9f0800000000000000
+      internalID: -435873460255392630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_175
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 2
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f5353ad9be6f0c0800000000000000
+      internalID: -4542184111874023547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_176
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 14
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e14a312dddfada0800000000000000
+      internalID: -5931278289881260499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_177
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 5
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac64d98e4c3e7a30800000000000000
+      internalID: 4214872609282878630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_178
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 14
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edd45030b38be180800000000000000
+      internalID: -9085023030541492760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_179
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 15
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03dfebaacbe72d810800000000000000
+      internalID: 1788631350803103024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_180
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 17
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b239b64b2ac83a3e0800000000000000
+      internalID: -2043635175456533717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_181
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 9
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f4501863bd56ea0800000000000000
+      internalID: -5880052711322988780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_182
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 11
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4726ff1ee34fdb770800000000000000
+      internalID: 8628321012028498548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_183
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 5
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7dbbabf9108990d0800000000000000
+      internalID: -3415557993298936449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_184
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 14
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82269a6c26161660800000000000000
+      internalID: 7356091421378880140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_185
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf5c21e860c85e20800000000000000
+      internalID: 3339630680382136283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_186
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 13
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7782bcdf10cdda50800000000000000
+      internalID: 6547600676345775996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_187
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 3
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cfa06f2115cc1f0800000000000000
+      internalID: -1023353873440768920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_188
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 10
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa502207941ac0c0800000000000000
+      internalID: -4554805434323543304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_189
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 10
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4413f9f823bbd60800000000000000
+      internalID: 7906969163211556018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_190
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 11
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6590ffca2d5336120800000000000000
+      internalID: 2405825804907776342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_191
+      rect:
+        serializedVersion: 2
+        x: 1885
+        y: 0
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19de62c3fb41d6c0800000000000000
+      internalID: -4120428673756112613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_192
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 10
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8078265cfa47acc80800000000000000
+      internalID: -8301694664824420600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_193
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 14
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0766514fa14f4f860800000000000000
+      internalID: 7562938070863275632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_194
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 15
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f8cdfbc39872570800000000000000
+      internalID: 8441866920539230041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_195
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 4
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9a9677f376bcf00800000000000000
+      internalID: 1138116853125196227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_196
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 8
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7cb9288564659680800000000000000
+      internalID: -8748976313858409348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_197
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 8
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36a2630ab2940fa0800000000000000
+      internalID: -5835377889546951105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_198
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 10
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99fa255cf16a6b90800000000000000
+      internalID: -7247872913910859362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_199
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 2
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ffa6b795ca71fb0800000000000000
+      internalID: -4677080187678294163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_200
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 8
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6343e578c8b16cfc0800000000000000
+      internalID: -3475059772089289674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_201
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 2
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09100067277642d70800000000000000
+      internalID: 9017446095206220176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_202
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 8
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3a7bbb429e991e0800000000000000
+      internalID: -2190463399761566783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_203
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 8
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ead55078349cf030800000000000000
+      internalID: 3529859178075380451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_204
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 5
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c22c0c85d336260800000000000000
+      internalID: 7089577689811659901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_205
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 4
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f113ba50f95eb2a10800000000000000
+      internalID: 1885853340142350623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_206
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 5
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057bb87f0c325bfd0800000000000000
+      internalID: -2326914320773171376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_207
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 8
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3fef97477eaf9a0800000000000000
+      internalID: -6198387449673092172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_208
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 5
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd79bcc78c113970800000000000000
+      internalID: 8732792522028973522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_209
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 0
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e996d729d00f66f20800000000000000
+      internalID: 3415681308490033566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_210
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 3
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007a75bfc4f575b70800000000000000
+      internalID: 8887677173877942016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_211
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 0
+        width: 17
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080ed4bf780415ad0800000000000000
+      internalID: -2715318147546750848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_212
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 0
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accaa6ec2899fc370800000000000000
+      internalID: 8345057421628714186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_213
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 2
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8680c5f71760090800000000000000
+      internalID: -8068636890568824651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_214
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 0
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5c206837dd44160800000000000000
+      internalID: 7008970408334640579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Ates_Turuncu_215
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 0
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c941435cddae67d50800000000000000
+      internalID: 6734828530996352156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bullet_Ates_Turuncu_0: -1265083793913897137
+      Bullet_Ates_Turuncu_1: -949995635698635517
+      Bullet_Ates_Turuncu_10: 4473041452767664409
+      Bullet_Ates_Turuncu_100: 6993782131583858940
+      Bullet_Ates_Turuncu_101: 7370931595288894284
+      Bullet_Ates_Turuncu_102: 5846994658448180670
+      Bullet_Ates_Turuncu_103: 4305124219849373898
+      Bullet_Ates_Turuncu_104: 2606928706462409012
+      Bullet_Ates_Turuncu_105: -3073516080493192117
+      Bullet_Ates_Turuncu_106: 1281413927410979268
+      Bullet_Ates_Turuncu_107: 7454657122572011805
+      Bullet_Ates_Turuncu_108: 8307434030221923395
+      Bullet_Ates_Turuncu_109: -240377476830480517
+      Bullet_Ates_Turuncu_11: 3927759789986294821
+      Bullet_Ates_Turuncu_110: -3690025803163257665
+      Bullet_Ates_Turuncu_111: -5760019069802268310
+      Bullet_Ates_Turuncu_112: 1093252748495597421
+      Bullet_Ates_Turuncu_113: 7351555391036543898
+      Bullet_Ates_Turuncu_114: -6845326730657899995
+      Bullet_Ates_Turuncu_115: 5228859358984512349
+      Bullet_Ates_Turuncu_116: 6540616384227330087
+      Bullet_Ates_Turuncu_117: -6928358457918377065
+      Bullet_Ates_Turuncu_118: -8776679524538747268
+      Bullet_Ates_Turuncu_119: 875764714606894737
+      Bullet_Ates_Turuncu_12: 8157314233003560265
+      Bullet_Ates_Turuncu_120: 6559850595564760331
+      Bullet_Ates_Turuncu_121: -5622947491722238363
+      Bullet_Ates_Turuncu_122: -2604208187124471151
+      Bullet_Ates_Turuncu_123: 1049509682466597177
+      Bullet_Ates_Turuncu_124: 6688444439956002192
+      Bullet_Ates_Turuncu_125: 308431958615629364
+      Bullet_Ates_Turuncu_126: -1301695229136227923
+      Bullet_Ates_Turuncu_127: -7677576526249582042
+      Bullet_Ates_Turuncu_128: -7841267826668656841
+      Bullet_Ates_Turuncu_129: -1685844062880619428
+      Bullet_Ates_Turuncu_13: -8450350035757511397
+      Bullet_Ates_Turuncu_130: -1008061841809735918
+      Bullet_Ates_Turuncu_131: -8131581895229892402
+      Bullet_Ates_Turuncu_132: -7957426962340610546
+      Bullet_Ates_Turuncu_133: -3605428131771591481
+      Bullet_Ates_Turuncu_134: 5872267101728365542
+      Bullet_Ates_Turuncu_135: -2305897977944563399
+      Bullet_Ates_Turuncu_136: 7825793087475711374
+      Bullet_Ates_Turuncu_137: -2724791966653064393
+      Bullet_Ates_Turuncu_138: 7541472349211367359
+      Bullet_Ates_Turuncu_139: -5364053794993348758
+      Bullet_Ates_Turuncu_14: -5862455031773935052
+      Bullet_Ates_Turuncu_140: 1876488659417046628
+      Bullet_Ates_Turuncu_141: -7591258530204076693
+      Bullet_Ates_Turuncu_142: -2098103402455949680
+      Bullet_Ates_Turuncu_143: 7883409490488971890
+      Bullet_Ates_Turuncu_144: -3219105841600439228
+      Bullet_Ates_Turuncu_145: 6305171887300096020
+      Bullet_Ates_Turuncu_146: -68105349243318243
+      Bullet_Ates_Turuncu_147: 5847444735968110461
+      Bullet_Ates_Turuncu_148: 83931075537338501
+      Bullet_Ates_Turuncu_149: 3401934961016626551
+      Bullet_Ates_Turuncu_15: -1131277420909102062
+      Bullet_Ates_Turuncu_150: 630861341603456159
+      Bullet_Ates_Turuncu_151: -6356964169558916608
+      Bullet_Ates_Turuncu_152: 7882563637769754392
+      Bullet_Ates_Turuncu_153: -6048741749909219404
+      Bullet_Ates_Turuncu_154: -6827098711918259367
+      Bullet_Ates_Turuncu_155: -5313882704824259176
+      Bullet_Ates_Turuncu_156: -5745678784414626187
+      Bullet_Ates_Turuncu_157: -3239663825818265169
+      Bullet_Ates_Turuncu_158: -2226492806127873366
+      Bullet_Ates_Turuncu_159: 718018625370917855
+      Bullet_Ates_Turuncu_16: 8535468757779919899
+      Bullet_Ates_Turuncu_160: -7682250540770760210
+      Bullet_Ates_Turuncu_161: 6958558495973090601
+      Bullet_Ates_Turuncu_162: 8624799318797243145
+      Bullet_Ates_Turuncu_163: -4899109611558446744
+      Bullet_Ates_Turuncu_164: -1486475761282731419
+      Bullet_Ates_Turuncu_165: 6159328569731183805
+      Bullet_Ates_Turuncu_166: 5170278033424998316
+      Bullet_Ates_Turuncu_167: -3129855771063951308
+      Bullet_Ates_Turuncu_168: 1954576204329435883
+      Bullet_Ates_Turuncu_169: -8468501089310678976
+      Bullet_Ates_Turuncu_17: -8643532226998176024
+      Bullet_Ates_Turuncu_170: -8067847365233390165
+      Bullet_Ates_Turuncu_171: -3229586817593122779
+      Bullet_Ates_Turuncu_172: -245837607866506815
+      Bullet_Ates_Turuncu_173: 691721306059262135
+      Bullet_Ates_Turuncu_174: -435873460255392630
+      Bullet_Ates_Turuncu_175: -4542184111874023547
+      Bullet_Ates_Turuncu_176: -5931278289881260499
+      Bullet_Ates_Turuncu_177: 4214872609282878630
+      Bullet_Ates_Turuncu_178: -9085023030541492760
+      Bullet_Ates_Turuncu_179: 1788631350803103024
+      Bullet_Ates_Turuncu_18: -4360262488294682342
+      Bullet_Ates_Turuncu_180: -2043635175456533717
+      Bullet_Ates_Turuncu_181: -5880052711322988780
+      Bullet_Ates_Turuncu_182: 8628321012028498548
+      Bullet_Ates_Turuncu_183: -3415557993298936449
+      Bullet_Ates_Turuncu_184: 7356091421378880140
+      Bullet_Ates_Turuncu_185: 3339630680382136283
+      Bullet_Ates_Turuncu_186: 6547600676345775996
+      Bullet_Ates_Turuncu_187: -1023353873440768920
+      Bullet_Ates_Turuncu_188: -4554805434323543304
+      Bullet_Ates_Turuncu_189: 7906969163211556018
+      Bullet_Ates_Turuncu_19: 8304856490339819008
+      Bullet_Ates_Turuncu_190: 2405825804907776342
+      Bullet_Ates_Turuncu_191: -4120428673756112613
+      Bullet_Ates_Turuncu_192: -8301694664824420600
+      Bullet_Ates_Turuncu_193: 7562938070863275632
+      Bullet_Ates_Turuncu_194: 8441866920539230041
+      Bullet_Ates_Turuncu_195: 1138116853125196227
+      Bullet_Ates_Turuncu_196: -8748976313858409348
+      Bullet_Ates_Turuncu_197: -5835377889546951105
+      Bullet_Ates_Turuncu_198: -7247872913910859362
+      Bullet_Ates_Turuncu_199: -4677080187678294163
+      Bullet_Ates_Turuncu_2: 8660659083970268478
+      Bullet_Ates_Turuncu_20: 8749026699551953752
+      Bullet_Ates_Turuncu_200: -3475059772089289674
+      Bullet_Ates_Turuncu_201: 9017446095206220176
+      Bullet_Ates_Turuncu_202: -2190463399761566783
+      Bullet_Ates_Turuncu_203: 3529859178075380451
+      Bullet_Ates_Turuncu_204: 7089577689811659901
+      Bullet_Ates_Turuncu_205: 1885853340142350623
+      Bullet_Ates_Turuncu_206: -2326914320773171376
+      Bullet_Ates_Turuncu_207: -6198387449673092172
+      Bullet_Ates_Turuncu_208: 8732792522028973522
+      Bullet_Ates_Turuncu_209: 3415681308490033566
+      Bullet_Ates_Turuncu_21: -2684127705816571689
+      Bullet_Ates_Turuncu_210: 8887677173877942016
+      Bullet_Ates_Turuncu_211: -2715318147546750848
+      Bullet_Ates_Turuncu_212: 8345057421628714186
+      Bullet_Ates_Turuncu_213: -8068636890568824651
+      Bullet_Ates_Turuncu_214: 7008970408334640579
+      Bullet_Ates_Turuncu_215: 6734828530996352156
+      Bullet_Ates_Turuncu_22: 3164015073385070982
+      Bullet_Ates_Turuncu_23: 3131510070096550025
+      Bullet_Ates_Turuncu_24: -2708339463142334658
+      Bullet_Ates_Turuncu_25: 2240733868339296355
+      Bullet_Ates_Turuncu_26: 3190423291929363998
+      Bullet_Ates_Turuncu_27: -8032742834575274417
+      Bullet_Ates_Turuncu_28: 1975167534645954105
+      Bullet_Ates_Turuncu_29: 3070375621394122916
+      Bullet_Ates_Turuncu_3: 4805971927531984461
+      Bullet_Ates_Turuncu_30: 7757454073459872555
+      Bullet_Ates_Turuncu_31: -2337347314370271341
+      Bullet_Ates_Turuncu_32: 6224386163489867597
+      Bullet_Ates_Turuncu_33: -8048993580510870146
+      Bullet_Ates_Turuncu_34: -9000884484816540876
+      Bullet_Ates_Turuncu_35: 5866147605122380360
+      Bullet_Ates_Turuncu_36: 1072421900043573282
+      Bullet_Ates_Turuncu_37: -4240285692402010819
+      Bullet_Ates_Turuncu_38: 8522121426571139835
+      Bullet_Ates_Turuncu_39: -608751920718408455
+      Bullet_Ates_Turuncu_4: -7458636387281447666
+      Bullet_Ates_Turuncu_40: 2242664519211591336
+      Bullet_Ates_Turuncu_41: 2412106628422884615
+      Bullet_Ates_Turuncu_42: 5183550869620408213
+      Bullet_Ates_Turuncu_43: 7123809087038698452
+      Bullet_Ates_Turuncu_44: -6696531071180131685
+      Bullet_Ates_Turuncu_45: 5884504577206582719
+      Bullet_Ates_Turuncu_46: -326618527319692772
+      Bullet_Ates_Turuncu_47: 9042175834526914077
+      Bullet_Ates_Turuncu_48: -1025128836819256347
+      Bullet_Ates_Turuncu_49: 325204877981189999
+      Bullet_Ates_Turuncu_5: -7579288058106531492
+      Bullet_Ates_Turuncu_50: -454923418899156216
+      Bullet_Ates_Turuncu_51: 2593675089239456541
+      Bullet_Ates_Turuncu_52: -1885561451175971467
+      Bullet_Ates_Turuncu_53: -7542946573337320617
+      Bullet_Ates_Turuncu_54: -3929072605943279376
+      Bullet_Ates_Turuncu_55: 3718715481247210823
+      Bullet_Ates_Turuncu_56: 5337329274914136238
+      Bullet_Ates_Turuncu_57: -5173459112124823694
+      Bullet_Ates_Turuncu_58: -5024713241810415004
+      Bullet_Ates_Turuncu_59: 5369919108716838402
+      Bullet_Ates_Turuncu_6: 3602731508918240839
+      Bullet_Ates_Turuncu_60: -4476849450736654598
+      Bullet_Ates_Turuncu_61: -3808626485401055796
+      Bullet_Ates_Turuncu_62: -3536479955458045304
+      Bullet_Ates_Turuncu_63: -4973970699104437587
+      Bullet_Ates_Turuncu_64: 9176142731712099762
+      Bullet_Ates_Turuncu_65: -9071915354568074012
+      Bullet_Ates_Turuncu_66: 7197460309062258475
+      Bullet_Ates_Turuncu_67: 680989937788689787
+      Bullet_Ates_Turuncu_68: -5283020282836798402
+      Bullet_Ates_Turuncu_69: -5515719589271454745
+      Bullet_Ates_Turuncu_7: 6718968738630691813
+      Bullet_Ates_Turuncu_70: -919532507212534083
+      Bullet_Ates_Turuncu_71: -2117590016290890521
+      Bullet_Ates_Turuncu_72: -3041211383127632671
+      Bullet_Ates_Turuncu_73: 5830352526878791542
+      Bullet_Ates_Turuncu_74: -1304644667525127561
+      Bullet_Ates_Turuncu_75: 69031851168177947
+      Bullet_Ates_Turuncu_76: 1760921504396442940
+      Bullet_Ates_Turuncu_77: 3256376059528282712
+      Bullet_Ates_Turuncu_78: 4460001407510260399
+      Bullet_Ates_Turuncu_79: -5699666232990469246
+      Bullet_Ates_Turuncu_8: -4555683650740609216
+      Bullet_Ates_Turuncu_80: -4369158306119388241
+      Bullet_Ates_Turuncu_81: -1700991309274055705
+      Bullet_Ates_Turuncu_82: -251621756432572763
+      Bullet_Ates_Turuncu_83: -8529554272229484443
+      Bullet_Ates_Turuncu_84: -87743258230936310
+      Bullet_Ates_Turuncu_85: -1413261221014349387
+      Bullet_Ates_Turuncu_86: 1200675342106682076
+      Bullet_Ates_Turuncu_87: -7744940965509188313
+      Bullet_Ates_Turuncu_88: -8437475240572696486
+      Bullet_Ates_Turuncu_89: 932455173030467885
+      Bullet_Ates_Turuncu_9: -4464415186985594875
+      Bullet_Ates_Turuncu_90: -1935992909763401969
+      Bullet_Ates_Turuncu_91: 7305416968107158087
+      Bullet_Ates_Turuncu_92: 1663378045653827690
+      Bullet_Ates_Turuncu_93: 7196875555507082525
+      Bullet_Ates_Turuncu_94: 531299191618464175
+      Bullet_Ates_Turuncu_95: -3624454099740018950
+      Bullet_Ates_Turuncu_96: 4598602242002946259
+      Bullet_Ates_Turuncu_97: 2584758406660985229
+      Bullet_Ates_Turuncu_98: -7515540249238253436
+      Bullet_Ates_Turuncu_99: -4870128014587252163
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

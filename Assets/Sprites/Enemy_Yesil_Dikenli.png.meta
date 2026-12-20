@@ -1,0 +1,7646 @@
+fileFormatVersion: 2
+guid: def2632df205e914398fe61f1cbff57d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4724491254171127889
+    second: Enemy_Yesil_Dikenli_0
+  - first:
+      213: 372132692986638035
+    second: Enemy_Yesil_Dikenli_1
+  - first:
+      213: 6913583796134279652
+    second: Enemy_Yesil_Dikenli_2
+  - first:
+      213: 1254561608964754052
+    second: Enemy_Yesil_Dikenli_3
+  - first:
+      213: -5785345580443260939
+    second: Enemy_Yesil_Dikenli_4
+  - first:
+      213: -1989517711638249658
+    second: Enemy_Yesil_Dikenli_5
+  - first:
+      213: 2537242830388188687
+    second: Enemy_Yesil_Dikenli_6
+  - first:
+      213: -1634638312131304630
+    second: Enemy_Yesil_Dikenli_7
+  - first:
+      213: 7907835781010763693
+    second: Enemy_Yesil_Dikenli_8
+  - first:
+      213: 5893221084615057667
+    second: Enemy_Yesil_Dikenli_9
+  - first:
+      213: 6943202122351187656
+    second: Enemy_Yesil_Dikenli_10
+  - first:
+      213: -8065288343794567859
+    second: Enemy_Yesil_Dikenli_11
+  - first:
+      213: 9020053600436137553
+    second: Enemy_Yesil_Dikenli_12
+  - first:
+      213: 5725618880220249196
+    second: Enemy_Yesil_Dikenli_13
+  - first:
+      213: -2924827604340398734
+    second: Enemy_Yesil_Dikenli_14
+  - first:
+      213: -5073559256221484646
+    second: Enemy_Yesil_Dikenli_15
+  - first:
+      213: 8713320302968323227
+    second: Enemy_Yesil_Dikenli_16
+  - first:
+      213: -898451171715608045
+    second: Enemy_Yesil_Dikenli_17
+  - first:
+      213: -7487993695832000402
+    second: Enemy_Yesil_Dikenli_18
+  - first:
+      213: 5695075852617623114
+    second: Enemy_Yesil_Dikenli_19
+  - first:
+      213: -4099366028578682049
+    second: Enemy_Yesil_Dikenli_20
+  - first:
+      213: -8338020025410341754
+    second: Enemy_Yesil_Dikenli_21
+  - first:
+      213: 4995130108117673187
+    second: Enemy_Yesil_Dikenli_22
+  - first:
+      213: 982523581265861789
+    second: Enemy_Yesil_Dikenli_23
+  - first:
+      213: -7088614683672813675
+    second: Enemy_Yesil_Dikenli_24
+  - first:
+      213: 3749470584674694057
+    second: Enemy_Yesil_Dikenli_25
+  - first:
+      213: 8173377215832749549
+    second: Enemy_Yesil_Dikenli_26
+  - first:
+      213: -4159568381660642465
+    second: Enemy_Yesil_Dikenli_27
+  - first:
+      213: -8062399183031563170
+    second: Enemy_Yesil_Dikenli_28
+  - first:
+      213: -3833707577150603712
+    second: Enemy_Yesil_Dikenli_29
+  - first:
+      213: 3748416837536838085
+    second: Enemy_Yesil_Dikenli_30
+  - first:
+      213: 1530428249046000289
+    second: Enemy_Yesil_Dikenli_31
+  - first:
+      213: 5564500909600029936
+    second: Enemy_Yesil_Dikenli_32
+  - first:
+      213: -7592636649650521034
+    second: Enemy_Yesil_Dikenli_33
+  - first:
+      213: 1219898775152356998
+    second: Enemy_Yesil_Dikenli_34
+  - first:
+      213: -8320034256597977512
+    second: Enemy_Yesil_Dikenli_35
+  - first:
+      213: 8689698195668988917
+    second: Enemy_Yesil_Dikenli_36
+  - first:
+      213: -7057353229232857893
+    second: Enemy_Yesil_Dikenli_37
+  - first:
+      213: 3119492110911179943
+    second: Enemy_Yesil_Dikenli_38
+  - first:
+      213: 4327582595797716675
+    second: Enemy_Yesil_Dikenli_39
+  - first:
+      213: 503973588835392413
+    second: Enemy_Yesil_Dikenli_40
+  - first:
+      213: 8674786062662108229
+    second: Enemy_Yesil_Dikenli_41
+  - first:
+      213: 1102575331419498568
+    second: Enemy_Yesil_Dikenli_42
+  - first:
+      213: -5180174282792928826
+    second: Enemy_Yesil_Dikenli_43
+  - first:
+      213: 1215694270054761720
+    second: Enemy_Yesil_Dikenli_44
+  - first:
+      213: 4445308537342845563
+    second: Enemy_Yesil_Dikenli_45
+  - first:
+      213: 3587478262241320167
+    second: Enemy_Yesil_Dikenli_46
+  - first:
+      213: -1677867442404245116
+    second: Enemy_Yesil_Dikenli_47
+  - first:
+      213: -4456129450976419000
+    second: Enemy_Yesil_Dikenli_48
+  - first:
+      213: -3533513039264380543
+    second: Enemy_Yesil_Dikenli_49
+  - first:
+      213: 4629556205567915815
+    second: Enemy_Yesil_Dikenli_50
+  - first:
+      213: -8987281172721047019
+    second: Enemy_Yesil_Dikenli_51
+  - first:
+      213: 7060554165400880944
+    second: Enemy_Yesil_Dikenli_52
+  - first:
+      213: -2013873371896473768
+    second: Enemy_Yesil_Dikenli_53
+  - first:
+      213: -7169098096894690978
+    second: Enemy_Yesil_Dikenli_54
+  - first:
+      213: -7790834549753710538
+    second: Enemy_Yesil_Dikenli_55
+  - first:
+      213: -8172467571801807951
+    second: Enemy_Yesil_Dikenli_56
+  - first:
+      213: -4962902761795179329
+    second: Enemy_Yesil_Dikenli_57
+  - first:
+      213: 7371502948526152425
+    second: Enemy_Yesil_Dikenli_58
+  - first:
+      213: 1304208932023724774
+    second: Enemy_Yesil_Dikenli_59
+  - first:
+      213: -8088440382838661502
+    second: Enemy_Yesil_Dikenli_60
+  - first:
+      213: 1749372799173433728
+    second: Enemy_Yesil_Dikenli_61
+  - first:
+      213: 5432377149870789235
+    second: Enemy_Yesil_Dikenli_62
+  - first:
+      213: -3501011694821209307
+    second: Enemy_Yesil_Dikenli_63
+  - first:
+      213: -2705632703021010668
+    second: Enemy_Yesil_Dikenli_64
+  - first:
+      213: -3529735639222234108
+    second: Enemy_Yesil_Dikenli_65
+  - first:
+      213: 3213548859568930004
+    second: Enemy_Yesil_Dikenli_66
+  - first:
+      213: -5145213997767318992
+    second: Enemy_Yesil_Dikenli_67
+  - first:
+      213: 6943805992588978231
+    second: Enemy_Yesil_Dikenli_68
+  - first:
+      213: -1373088132158094419
+    second: Enemy_Yesil_Dikenli_69
+  - first:
+      213: 2005065072297369198
+    second: Enemy_Yesil_Dikenli_70
+  - first:
+      213: -5941063940018769048
+    second: Enemy_Yesil_Dikenli_71
+  - first:
+      213: -6750198397263197037
+    second: Enemy_Yesil_Dikenli_72
+  - first:
+      213: 2799478872744694764
+    second: Enemy_Yesil_Dikenli_73
+  - first:
+      213: -4757344763535939986
+    second: Enemy_Yesil_Dikenli_74
+  - first:
+      213: -9212808851363148793
+    second: Enemy_Yesil_Dikenli_75
+  - first:
+      213: -1982154109692075929
+    second: Enemy_Yesil_Dikenli_76
+  - first:
+      213: -7728543380206261199
+    second: Enemy_Yesil_Dikenli_77
+  - first:
+      213: 1168825144393125128
+    second: Enemy_Yesil_Dikenli_78
+  - first:
+      213: 7816268883305785056
+    second: Enemy_Yesil_Dikenli_79
+  - first:
+      213: 4416207059347261607
+    second: Enemy_Yesil_Dikenli_80
+  - first:
+      213: 5690274572523073298
+    second: Enemy_Yesil_Dikenli_81
+  - first:
+      213: 4679772721605775033
+    second: Enemy_Yesil_Dikenli_82
+  - first:
+      213: 5163145374501657962
+    second: Enemy_Yesil_Dikenli_83
+  - first:
+      213: -8920563861209834959
+    second: Enemy_Yesil_Dikenli_84
+  - first:
+      213: -8371741410200829093
+    second: Enemy_Yesil_Dikenli_85
+  - first:
+      213: 6206287652566210988
+    second: Enemy_Yesil_Dikenli_86
+  - first:
+      213: -9079487983859279612
+    second: Enemy_Yesil_Dikenli_87
+  - first:
+      213: -5147793546879309536
+    second: Enemy_Yesil_Dikenli_88
+  - first:
+      213: -674771815417690966
+    second: Enemy_Yesil_Dikenli_89
+  - first:
+      213: -8223530330898247957
+    second: Enemy_Yesil_Dikenli_90
+  - first:
+      213: -4328902993786437798
+    second: Enemy_Yesil_Dikenli_91
+  - first:
+      213: 930987152359368834
+    second: Enemy_Yesil_Dikenli_92
+  - first:
+      213: -693004799287862297
+    second: Enemy_Yesil_Dikenli_93
+  - first:
+      213: 8449684416606997040
+    second: Enemy_Yesil_Dikenli_94
+  - first:
+      213: -3770261833294261902
+    second: Enemy_Yesil_Dikenli_95
+  - first:
+      213: 624946893988423938
+    second: Enemy_Yesil_Dikenli_96
+  - first:
+      213: -8066442932865330351
+    second: Enemy_Yesil_Dikenli_97
+  - first:
+      213: -7893784697935931605
+    second: Enemy_Yesil_Dikenli_98
+  - first:
+      213: 5969973759293069526
+    second: Enemy_Yesil_Dikenli_99
+  - first:
+      213: -4263558413281561414
+    second: Enemy_Yesil_Dikenli_100
+  - first:
+      213: -5854994322635088909
+    second: Enemy_Yesil_Dikenli_101
+  - first:
+      213: -8950973180256284835
+    second: Enemy_Yesil_Dikenli_102
+  - first:
+      213: 6855700909749347195
+    second: Enemy_Yesil_Dikenli_103
+  - first:
+      213: 4000455112578612105
+    second: Enemy_Yesil_Dikenli_104
+  - first:
+      213: -7154973886055708235
+    second: Enemy_Yesil_Dikenli_105
+  - first:
+      213: 8454131087197199043
+    second: Enemy_Yesil_Dikenli_106
+  - first:
+      213: -2922069102219438489
+    second: Enemy_Yesil_Dikenli_107
+  - first:
+      213: 5547652973556259152
+    second: Enemy_Yesil_Dikenli_108
+  - first:
+      213: 4904941234024224823
+    second: Enemy_Yesil_Dikenli_109
+  - first:
+      213: 2709469956015759598
+    second: Enemy_Yesil_Dikenli_110
+  - first:
+      213: 2233558383102628965
+    second: Enemy_Yesil_Dikenli_111
+  - first:
+      213: 5633147550753104393
+    second: Enemy_Yesil_Dikenli_112
+  - first:
+      213: 4248800490655487107
+    second: Enemy_Yesil_Dikenli_113
+  - first:
+      213: 343818550752923257
+    second: Enemy_Yesil_Dikenli_114
+  - first:
+      213: -59194172574671001
+    second: Enemy_Yesil_Dikenli_115
+  - first:
+      213: 5251978021709490033
+    second: Enemy_Yesil_Dikenli_116
+  - first:
+      213: -8834478871222515473
+    second: Enemy_Yesil_Dikenli_117
+  - first:
+      213: 2104037300262190831
+    second: Enemy_Yesil_Dikenli_118
+  - first:
+      213: -5577398176617571158
+    second: Enemy_Yesil_Dikenli_119
+  - first:
+      213: -531473474149069309
+    second: Enemy_Yesil_Dikenli_120
+  - first:
+      213: -2577819245681843422
+    second: Enemy_Yesil_Dikenli_121
+  - first:
+      213: -2129922075194954727
+    second: Enemy_Yesil_Dikenli_122
+  - first:
+      213: -874918941555832719
+    second: Enemy_Yesil_Dikenli_123
+  - first:
+      213: -7524100406310686928
+    second: Enemy_Yesil_Dikenli_124
+  - first:
+      213: 7800216684185229132
+    second: Enemy_Yesil_Dikenli_125
+  - first:
+      213: 6568454481325662634
+    second: Enemy_Yesil_Dikenli_126
+  - first:
+      213: 3766216977139713325
+    second: Enemy_Yesil_Dikenli_127
+  - first:
+      213: -2651413507746321461
+    second: Enemy_Yesil_Dikenli_128
+  - first:
+      213: 5581081460371009196
+    second: Enemy_Yesil_Dikenli_129
+  - first:
+      213: -2163294616252681839
+    second: Enemy_Yesil_Dikenli_130
+  - first:
+      213: -6014314976610750136
+    second: Enemy_Yesil_Dikenli_131
+  - first:
+      213: -1191484114200589875
+    second: Enemy_Yesil_Dikenli_132
+  - first:
+      213: -1250509195921026977
+    second: Enemy_Yesil_Dikenli_133
+  - first:
+      213: -6429391309503468718
+    second: Enemy_Yesil_Dikenli_134
+  - first:
+      213: 2242151388620999953
+    second: Enemy_Yesil_Dikenli_135
+  - first:
+      213: -4932512622768856495
+    second: Enemy_Yesil_Dikenli_136
+  - first:
+      213: -5168804878100289270
+    second: Enemy_Yesil_Dikenli_137
+  - first:
+      213: -3210545751565452536
+    second: Enemy_Yesil_Dikenli_138
+  - first:
+      213: -4069685622662172146
+    second: Enemy_Yesil_Dikenli_139
+  - first:
+      213: -5601566285182920154
+    second: Enemy_Yesil_Dikenli_140
+  - first:
+      213: 5814620338571126364
+    second: Enemy_Yesil_Dikenli_141
+  - first:
+      213: -3927270722314219858
+    second: Enemy_Yesil_Dikenli_142
+  - first:
+      213: -4056772517513691819
+    second: Enemy_Yesil_Dikenli_143
+  - first:
+      213: -8558481234205165214
+    second: Enemy_Yesil_Dikenli_144
+  - first:
+      213: 5341840284622247899
+    second: Enemy_Yesil_Dikenli_145
+  - first:
+      213: 7348098012262706941
+    second: Enemy_Yesil_Dikenli_146
+  - first:
+      213: -7676938208069708772
+    second: Enemy_Yesil_Dikenli_147
+  - first:
+      213: 3006103400931945793
+    second: Enemy_Yesil_Dikenli_148
+  - first:
+      213: -1762379834696348848
+    second: Enemy_Yesil_Dikenli_149
+  - first:
+      213: -3205914019568417150
+    second: Enemy_Yesil_Dikenli_150
+  - first:
+      213: -7144511190077772576
+    second: Enemy_Yesil_Dikenli_151
+  - first:
+      213: 1726608719665546508
+    second: Enemy_Yesil_Dikenli_152
+  - first:
+      213: 243096045702231339
+    second: Enemy_Yesil_Dikenli_153
+  - first:
+      213: 6398361655410524036
+    second: Enemy_Yesil_Dikenli_154
+  - first:
+      213: 5289256126398771868
+    second: Enemy_Yesil_Dikenli_155
+  - first:
+      213: -8938216062744713114
+    second: Enemy_Yesil_Dikenli_156
+  - first:
+      213: -5312439264235790144
+    second: Enemy_Yesil_Dikenli_157
+  - first:
+      213: 5835239245904192922
+    second: Enemy_Yesil_Dikenli_158
+  - first:
+      213: 7120309930693160807
+    second: Enemy_Yesil_Dikenli_159
+  - first:
+      213: -5611500248813433949
+    second: Enemy_Yesil_Dikenli_160
+  - first:
+      213: 2289684396925035166
+    second: Enemy_Yesil_Dikenli_161
+  - first:
+      213: 7661376168090233032
+    second: Enemy_Yesil_Dikenli_162
+  - first:
+      213: -5620379367048696122
+    second: Enemy_Yesil_Dikenli_163
+  - first:
+      213: -1446433874731587943
+    second: Enemy_Yesil_Dikenli_164
+  - first:
+      213: -783457708371181262
+    second: Enemy_Yesil_Dikenli_165
+  - first:
+      213: 7737659126331628289
+    second: Enemy_Yesil_Dikenli_166
+  - first:
+      213: 3668820860176020714
+    second: Enemy_Yesil_Dikenli_167
+  - first:
+      213: 1957013281806246931
+    second: Enemy_Yesil_Dikenli_168
+  - first:
+      213: -6439071784082418653
+    second: Enemy_Yesil_Dikenli_169
+  - first:
+      213: -7493132653144684807
+    second: Enemy_Yesil_Dikenli_170
+  - first:
+      213: 3010361080502012863
+    second: Enemy_Yesil_Dikenli_171
+  - first:
+      213: -5088153525700956951
+    second: Enemy_Yesil_Dikenli_172
+  - first:
+      213: -6217987078642824057
+    second: Enemy_Yesil_Dikenli_173
+  - first:
+      213: 6535846310008463030
+    second: Enemy_Yesil_Dikenli_174
+  - first:
+      213: 1354038495580397415
+    second: Enemy_Yesil_Dikenli_175
+  - first:
+      213: 5246847825835462793
+    second: Enemy_Yesil_Dikenli_176
+  - first:
+      213: -4488070529556125691
+    second: Enemy_Yesil_Dikenli_177
+  - first:
+      213: 8899156176534463568
+    second: Enemy_Yesil_Dikenli_178
+  - first:
+      213: -5653860348690468853
+    second: Enemy_Yesil_Dikenli_179
+  - first:
+      213: -822823331734095748
+    second: Enemy_Yesil_Dikenli_180
+  - first:
+      213: -4902315179997794572
+    second: Enemy_Yesil_Dikenli_181
+  - first:
+      213: -5611129847714299789
+    second: Enemy_Yesil_Dikenli_182
+  - first:
+      213: 3681808780634908836
+    second: Enemy_Yesil_Dikenli_183
+  - first:
+      213: -2509495984998303640
+    second: Enemy_Yesil_Dikenli_184
+  - first:
+      213: 170464077560223527
+    second: Enemy_Yesil_Dikenli_185
+  - first:
+      213: -7056075103216182650
+    second: Enemy_Yesil_Dikenli_186
+  - first:
+      213: 8468797861752882013
+    second: Enemy_Yesil_Dikenli_187
+  - first:
+      213: 6314198893481992674
+    second: Enemy_Yesil_Dikenli_188
+  - first:
+      213: -5999716659648036714
+    second: Enemy_Yesil_Dikenli_189
+  - first:
+      213: -3408220562968058641
+    second: Enemy_Yesil_Dikenli_190
+  - first:
+      213: -3765147887954540592
+    second: Enemy_Yesil_Dikenli_191
+  - first:
+      213: -3530677309165657827
+    second: Enemy_Yesil_Dikenli_192
+  - first:
+      213: 1913193574150710928
+    second: Enemy_Yesil_Dikenli_193
+  - first:
+      213: 5228374075184935475
+    second: Enemy_Yesil_Dikenli_194
+  - first:
+      213: -8152815591242124143
+    second: Enemy_Yesil_Dikenli_195
+  - first:
+      213: 6854736203290658811
+    second: Enemy_Yesil_Dikenli_196
+  - first:
+      213: -6924154040805545079
+    second: Enemy_Yesil_Dikenli_197
+  - first:
+      213: 6416714899784227780
+    second: Enemy_Yesil_Dikenli_198
+  - first:
+      213: 956349002632638549
+    second: Enemy_Yesil_Dikenli_199
+  - first:
+      213: -1873427720112118277
+    second: Enemy_Yesil_Dikenli_200
+  - first:
+      213: 3601388601750570809
+    second: Enemy_Yesil_Dikenli_201
+  - first:
+      213: 7919628964613306294
+    second: Enemy_Yesil_Dikenli_202
+  - first:
+      213: -4440489223422186733
+    second: Enemy_Yesil_Dikenli_203
+  - first:
+      213: -6816371834856640163
+    second: Enemy_Yesil_Dikenli_204
+  - first:
+      213: -3392877359606308720
+    second: Enemy_Yesil_Dikenli_205
+  - first:
+      213: 1063640163639645836
+    second: Enemy_Yesil_Dikenli_206
+  - first:
+      213: -4128464061613829507
+    second: Enemy_Yesil_Dikenli_207
+  - first:
+      213: -2133620830572132163
+    second: Enemy_Yesil_Dikenli_208
+  - first:
+      213: -6877000152914414619
+    second: Enemy_Yesil_Dikenli_209
+  - first:
+      213: 2423008057849794469
+    second: Enemy_Yesil_Dikenli_210
+  - first:
+      213: -4104168597443295553
+    second: Enemy_Yesil_Dikenli_211
+  - first:
+      213: 4382158308012529701
+    second: Enemy_Yesil_Dikenli_212
+  - first:
+      213: -9066234886801893181
+    second: Enemy_Yesil_Dikenli_213
+  - first:
+      213: 5925496980100131740
+    second: Enemy_Yesil_Dikenli_214
+  - first:
+      213: 5890503622995548706
+    second: Enemy_Yesil_Dikenli_215
+  - first:
+      213: -4039956889920306790
+    second: Enemy_Yesil_Dikenli_216
+  - first:
+      213: 6477386967278931326
+    second: Enemy_Yesil_Dikenli_217
+  - first:
+      213: -7382742583763848699
+    second: Enemy_Yesil_Dikenli_218
+  - first:
+      213: 8291189413327630301
+    second: Enemy_Yesil_Dikenli_219
+  - first:
+      213: 8449275399978610477
+    second: Enemy_Yesil_Dikenli_220
+  - first:
+      213: -3022793969736137829
+    second: Enemy_Yesil_Dikenli_221
+  - first:
+      213: 536700663857364931
+    second: Enemy_Yesil_Dikenli_222
+  - first:
+      213: -4082811167159059485
+    second: Enemy_Yesil_Dikenli_223
+  - first:
+      213: 7895958086461199405
+    second: Enemy_Yesil_Dikenli_224
+  - first:
+      213: -8472493726862632985
+    second: Enemy_Yesil_Dikenli_225
+  - first:
+      213: -1003897053258186019
+    second: Enemy_Yesil_Dikenli_226
+  - first:
+      213: -8044738895481238639
+    second: Enemy_Yesil_Dikenli_227
+  - first:
+      213: -2632473047885842260
+    second: Enemy_Yesil_Dikenli_228
+  - first:
+      213: -8842615646977940172
+    second: Enemy_Yesil_Dikenli_229
+  - first:
+      213: 7337690381680639243
+    second: Enemy_Yesil_Dikenli_230
+  - first:
+      213: 3321615340757559428
+    second: Enemy_Yesil_Dikenli_231
+  - first:
+      213: 6069030261033220020
+    second: Enemy_Yesil_Dikenli_232
+  - first:
+      213: -987283244129832112
+    second: Enemy_Yesil_Dikenli_233
+  - first:
+      213: 5834163563304192133
+    second: Enemy_Yesil_Dikenli_234
+  - first:
+      213: 8465159788158978186
+    second: Enemy_Yesil_Dikenli_235
+  - first:
+      213: -7216614792396707508
+    second: Enemy_Yesil_Dikenli_236
+  - first:
+      213: -8634173387750439880
+    second: Enemy_Yesil_Dikenli_237
+  - first:
+      213: 1177659331317891374
+    second: Enemy_Yesil_Dikenli_238
+  - first:
+      213: 1297390544681190194
+    second: Enemy_Yesil_Dikenli_239
+  - first:
+      213: 2695399749725004101
+    second: Enemy_Yesil_Dikenli_240
+  - first:
+      213: -9122492974168776193
+    second: Enemy_Yesil_Dikenli_241
+  - first:
+      213: 5672204211472157430
+    second: Enemy_Yesil_Dikenli_242
+  - first:
+      213: -5367306099234170182
+    second: Enemy_Yesil_Dikenli_243
+  - first:
+      213: 3698007526118756203
+    second: Enemy_Yesil_Dikenli_244
+  - first:
+      213: 1506758430097187648
+    second: Enemy_Yesil_Dikenli_245
+  - first:
+      213: -5252145611149705649
+    second: Enemy_Yesil_Dikenli_246
+  - first:
+      213: 4622106349073291070
+    second: Enemy_Yesil_Dikenli_247
+  - first:
+      213: 6685586200391283072
+    second: Enemy_Yesil_Dikenli_248
+  - first:
+      213: 6061645875514796729
+    second: Enemy_Yesil_Dikenli_249
+  - first:
+      213: -6406835754224818544
+    second: Enemy_Yesil_Dikenli_250
+  - first:
+      213: 781887145979176595
+    second: Enemy_Yesil_Dikenli_251
+  - first:
+      213: 6655047151850508425
+    second: Enemy_Yesil_Dikenli_252
+  - first:
+      213: 2201758230590037285
+    second: Enemy_Yesil_Dikenli_253
+  - first:
+      213: -6760684949628322713
+    second: Enemy_Yesil_Dikenli_254
+  - first:
+      213: -9005078830397909114
+    second: Enemy_Yesil_Dikenli_255
+  - first:
+      213: -4188451506762195294
+    second: Enemy_Yesil_Dikenli_256
+  - first:
+      213: -7645526176322082568
+    second: Enemy_Yesil_Dikenli_257
+  - first:
+      213: -9044749397846537939
+    second: Enemy_Yesil_Dikenli_258
+  - first:
+      213: -7859846588430767559
+    second: Enemy_Yesil_Dikenli_259
+  - first:
+      213: -5800761396551538021
+    second: Enemy_Yesil_Dikenli_260
+  - first:
+      213: -4983233508009097268
+    second: Enemy_Yesil_Dikenli_261
+  - first:
+      213: -5253178141129742074
+    second: Enemy_Yesil_Dikenli_262
+  - first:
+      213: 1298041136234209597
+    second: Enemy_Yesil_Dikenli_263
+  - first:
+      213: -3256793403566779234
+    second: Enemy_Yesil_Dikenli_264
+  - first:
+      213: -1332811479568835112
+    second: Enemy_Yesil_Dikenli_265
+  - first:
+      213: -5743656591500133900
+    second: Enemy_Yesil_Dikenli_266
+  - first:
+      213: -4035840675325543340
+    second: Enemy_Yesil_Dikenli_267
+  - first:
+      213: -4885209140807440284
+    second: Enemy_Yesil_Dikenli_268
+  - first:
+      213: -6794843802909420321
+    second: Enemy_Yesil_Dikenli_269
+  - first:
+      213: 3515854120327109228
+    second: Enemy_Yesil_Dikenli_270
+  - first:
+      213: 3463866799239481543
+    second: Enemy_Yesil_Dikenli_271
+  - first:
+      213: -4299874471145815852
+    second: Enemy_Yesil_Dikenli_272
+  - first:
+      213: 1401263256527152936
+    second: Enemy_Yesil_Dikenli_273
+  - first:
+      213: -6399066730963235776
+    second: Enemy_Yesil_Dikenli_274
+  - first:
+      213: 1607708129239022925
+    second: Enemy_Yesil_Dikenli_275
+  - first:
+      213: 1284200466904070699
+    second: Enemy_Yesil_Dikenli_276
+  - first:
+      213: 7306745158134126553
+    second: Enemy_Yesil_Dikenli_277
+  - first:
+      213: 8641538884717102476
+    second: Enemy_Yesil_Dikenli_278
+  - first:
+      213: 1768238818116215413
+    second: Enemy_Yesil_Dikenli_279
+  - first:
+      213: -617705216791792071
+    second: Enemy_Yesil_Dikenli_280
+  - first:
+      213: -1149078390196999420
+    second: Enemy_Yesil_Dikenli_281
+  - first:
+      213: -311019353862223269
+    second: Enemy_Yesil_Dikenli_282
+  - first:
+      213: -8880110043114658400
+    second: Enemy_Yesil_Dikenli_283
+  - first:
+      213: -6801772198718052331
+    second: Enemy_Yesil_Dikenli_284
+  - first:
+      213: 3474883701688029861
+    second: Enemy_Yesil_Dikenli_285
+  - first:
+      213: 8021440700770026838
+    second: Enemy_Yesil_Dikenli_286
+  - first:
+      213: -7363048521219688015
+    second: Enemy_Yesil_Dikenli_287
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1890
+        height: 1333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1505f45a3c3c09140800000000000000
+      internalID: 4724491254171127889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1251
+        width: 29
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de27ce66b41a2500800000000000000
+      internalID: 372132692986638035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1056
+        width: 118
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9fa7535dbf1ff50800000000000000
+      internalID: 6913583796134279652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_3
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1320
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48acf2be229196110800000000000000
+      internalID: 1254561608964754052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_4
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1319
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7adceb8d256bfa0800000000000000
+      internalID: -5785345580443260939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_5
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 1309
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f3473ae20d364e0800000000000000
+      internalID: -1989517711638249658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_6
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1304
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06d13e49e8163320800000000000000
+      internalID: 2537242830388188687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_7
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1326
+        width: 69
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a436b25ad199059e0800000000000000
+      internalID: -1634638312131304630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_8
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1309
+        width: 95
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf254dceb64ebd60800000000000000
+      internalID: 7907835781010763693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_9
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 1309
+        width: 157
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301a2535a5de8c150800000000000000
+      internalID: 5893221084615057667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_10
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 1321
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c61b7a2b853b5060800000000000000
+      internalID: 6943202122351187656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_11
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 1319
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45b609abf6521090800000000000000
+      internalID: -8065288343794567859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_12
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 1328
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15eaaf495faad2d70800000000000000
+      internalID: 9020053600436137553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_13
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 1327
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c3cc2390c757f40800000000000000
+      internalID: 5725618880220249196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_14
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 1320
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275a80e4acce867d0800000000000000
+      internalID: -2924827604340398734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_15
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 1325
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99f502ccb81799b0800000000000000
+      internalID: -5073559256221484646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_16
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 1318
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c30a086aeebe870800000000000000
+      internalID: 8713320302968323227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_17
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 1310
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3129bd56b6f0883f0800000000000000
+      internalID: -898451171715608045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_18
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1327
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68b19f186d451890800000000000000
+      internalID: -7487993695832000402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_19
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 1320
+        width: 39
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46ad2c6059f80f40800000000000000
+      internalID: 5695075852617623114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_20
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 144
+        width: 110
+        height: 1189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b834ef0502c17c0800000000000000
+      internalID: -4099366028578682049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_21
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1292
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684b25fa6f6694c80800000000000000
+      internalID: -8338020025410341754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_22
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1305
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e466353e54425540800000000000000
+      internalID: 4995130108117673187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_23
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1316
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cdbc4ddff92ad00800000000000000
+      internalID: 982523581265861789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_24
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1318
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f5016908e20ad90800000000000000
+      internalID: -7088614683672813675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_25
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 1312
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3bf4791abc80430800000000000000
+      internalID: 3749470584674694057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_26
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 1312
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de57bfcf54bad6170800000000000000
+      internalID: 8173377215832749549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_27
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1317
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53cb20689e3646c0800000000000000
+      internalID: -4159568381660642465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_28
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1305
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c0102d8aa9c1090800000000000000
+      internalID: -8062399183031563170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_29
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 1311
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ef63b354febcac0800000000000000
+      internalID: -3833707577150603712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_30
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 1306
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1f977f04d050430800000000000000
+      internalID: 3748416837536838085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_31
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 1301
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a22c9a426c2d3510800000000000000
+      internalID: 1530428249046000289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_32
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 1291
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc3c056814193d40800000000000000
+      internalID: 5564500909600029936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_33
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 1294
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63cf7f4d13981a690800000000000000
+      internalID: -7592636649650521034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_34
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 1294
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ee3e20973fde010800000000000000
+      internalID: 1219898775152356998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_35
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 1283
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8567560dcec498c80800000000000000
+      internalID: -8320034256597977512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_36
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 1291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3f33e0872089870800000000000000
+      internalID: 8689698195668988917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_37
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 1275
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc9e1521ae3f0e90800000000000000
+      internalID: -7057353229232857893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_38
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 1285
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac8e7e0c89aa4b20800000000000000
+      internalID: 3119492110911179943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_39
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 1280
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce8fae3179ae0c30800000000000000
+      internalID: 4327582595797716675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_40
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 1282
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b56b21f497ef600800000000000000
+      internalID: 503973588835392413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_41
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 1280
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5440c7786f7036870800000000000000
+      internalID: 8674786062662108229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_42
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 1224
+        width: 30
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8482e571c622d4f00800000000000000
+      internalID: 1102575331419498568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_43
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 1277
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9738f7fe25c18b0800000000000000
+      internalID: -5180174282792928826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_44
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 1244
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f487126f730fd010800000000000000
+      internalID: 1215694270054761720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_45
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 1271
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72e45dff88e0bd30800000000000000
+      internalID: 4445308537342845563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_46
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 1252
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec5454e87849c130800000000000000
+      internalID: 3587478262241320167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_47
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 1180
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4814d4b637407b8e0800000000000000
+      internalID: -1677867442404245116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_48
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 1059
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843e469bfd5a822c0800000000000000
+      internalID: -4456129450976419000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_49
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 1049
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1898f65bc9076fec0800000000000000
+      internalID: -3533513039264380543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 898
+        width: 86
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727b49c27dc7f3040800000000000000
+      internalID: 4629556205567915815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_51
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 456
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ae76bd363c64380800000000000000
+      internalID: -8987281172721047019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_52
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 370
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037cf12ea902cf160800000000000000
+      internalID: 7060554165400880944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_53
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 359
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8571e7596d84d04e0800000000000000
+      internalID: -2013873371896473768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_54
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 332
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59b9aea34f328c90800000000000000
+      internalID: -7169098096894690978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_55
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 325
+        width: 5
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638f61e214561e390800000000000000
+      internalID: -7790834549753710538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_56
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 321
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3aa540b00959e80800000000000000
+      internalID: -8172467571801807951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_57
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 317
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbca4649b3a302bb0800000000000000
+      internalID: -4962902761795179329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_58
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 311
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea55a330e6dc4660800000000000000
+      internalID: 7371502948526152425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_59
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 307
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea6a2a1d1b791210800000000000000
+      internalID: 1304208932023724774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_60
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 306
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e1af1835610cf80800000000000000
+      internalID: -8088440382838661502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_61
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 230
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0899672da45074810800000000000000
+      internalID: 1749372799173433728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_62
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 223
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3725fff5c3ea36b40800000000000000
+      internalID: 5432377149870789235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_63
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 245
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b81b7a968e96fc0800000000000000
+      internalID: -3501011694821209307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_64
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 220
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411b0c34469a37ad0800000000000000
+      internalID: -2705632703021010668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_65
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 178
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4045f11332cd30fc0800000000000000
+      internalID: -3529735639222234108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_66
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 179
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dcb7f269a1d89c20800000000000000
+      internalID: 3213548859568930004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_67
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 153
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03226b921278898b0800000000000000
+      internalID: -5145213997767318992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_68
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 159
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738ae79a2ca5d5060800000000000000
+      internalID: 6943805992588978231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_69
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 153
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da389656e9fc1fce0800000000000000
+      internalID: -1373088132158094419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_70
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 0
+        width: 230
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ed3d95f0c63db10800000000000000
+      internalID: 2005065072297369198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_71
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 139
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8637c4bd2d91d8da0800000000000000
+      internalID: -5941063940018769048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_72
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 144
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c47bf525a7252a0800000000000000
+      internalID: -6750198397263197037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_73
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 114
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce39826d33fb9d620800000000000000
+      internalID: 2799478872744694764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_74
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 119
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66206f94248afdb0800000000000000
+      internalID: -4757344763535939986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_75
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 122
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ccce64927852080800000000000000
+      internalID: -9212808851363148793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_76
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 113
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76029b1d659fd74e0800000000000000
+      internalID: -1982154109692075929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_77
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 124
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ceb974eb2beb490800000000000000
+      internalID: -7728543380206261199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_78
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 104
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dc810b640883010800000000000000
+      internalID: 1168825144393125128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_79
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 99
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e661621327f87c60800000000000000
+      internalID: 7816268883305785056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_80
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 99
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a847f22ce4894d30800000000000000
+      internalID: 4416207059347261607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_81
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 104
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21feca9439ae7fe40800000000000000
+      internalID: 5690274572523073298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_82
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 101
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be00ecee74e1f040800000000000000
+      internalID: 4679772721605775033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_83
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 76
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d5fd2dc5d27a740800000000000000
+      internalID: 5163145374501657962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_84
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 72
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a96607e6ac33480800000000000000
+      internalID: -8920563861209834959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_85
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 70
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b534d85fa8991db80800000000000000
+      internalID: -8371741410200829093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_86
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 77
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca91a19dcb9212650800000000000000
+      internalID: 6206287652566210988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_87
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 78
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409d3aba8cd2ff180800000000000000
+      internalID: -9079487983859279612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_88
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 76
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029e5351b0d5f88b0800000000000000
+      internalID: -5147793546879309536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_89
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 73
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa44595eb9ab2a6f0800000000000000
+      internalID: -674771815417690966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_90
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 71
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beec823fbb620ed80800000000000000
+      internalID: -8223530330898247957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_91
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 72
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ffb34a9a5ace3c0800000000000000
+      internalID: -4328902993786437798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_92
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 62
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28825dae1e78bec00800000000000000
+      internalID: 930987152359368834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_93
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 59
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb5ec68ec3f166f0800000000000000
+      internalID: -693004799287862297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_94
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 67
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a8304653f434570800000000000000
+      internalID: 8449684416606997040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_95
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 57
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271584c96d65dabc0800000000000000
+      internalID: -3770261833294261902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_96
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 57
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209e9a393e14ca800800000000000000
+      internalID: 624946893988423938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_97
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 64
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1531a91f3ec3e0090800000000000000
+      internalID: -8066442932865330351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_98
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 60
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b275d1ae3a4a37290800000000000000
+      internalID: -7893784697935931605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_99
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 60
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d81119f08b99d250800000000000000
+      internalID: 5969973759293069526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_100
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 60
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab47931663cc4d4c0800000000000000
+      internalID: -4263558413281561414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_101
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 52
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb18654fa1eebea0800000000000000
+      internalID: -5854994322635088909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_102
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 55
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f86cc1151c7c380800000000000000
+      internalID: -8950973180256284835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_103
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 53
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73aee387a7542f50800000000000000
+      internalID: 6855700909749347195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_104
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 55
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98bb425cab8748730800000000000000
+      internalID: 4000455112578612105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_105
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b90478c82d64bc90800000000000000
+      internalID: -7154973886055708235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_106
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 52
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cad9f09e6b135570800000000000000
+      internalID: 8454131087197199043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_107
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 50
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766d01122a9b277d0800000000000000
+      internalID: -2922069102219438489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_108
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 57
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059d5f99cf83dfc40800000000000000
+      internalID: 5547652973556259152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_109
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 51
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7381e2a901ad11440800000000000000
+      internalID: 4904941234024224823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_110
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 51
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0a9e1d198f99520800000000000000
+      internalID: 2709469956015759598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_111
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 48
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5649de9f3813ffe10800000000000000
+      internalID: 2233558383102628965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_112
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 54
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902200a0ad5fc2e40800000000000000
+      internalID: 5633147550753104393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_113
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 49
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384960ff885c6fa30800000000000000
+      internalID: 4248800490655487107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_114
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 54
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e41d8762d75c400800000000000000
+      internalID: 343818550752923257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_115
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 51
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fd9e2b633bd2ff0800000000000000
+      internalID: -59194172574671001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_116
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 54
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17727204f26c2e840800000000000000
+      internalID: 5251978021709490033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_117
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 55
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe886111640a56580800000000000000
+      internalID: -8834478871222515473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_118
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 55
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feebc44e6ca033d10800000000000000
+      internalID: 2104037300262190831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_119
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 45
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac5ccf98e91992b0800000000000000
+      internalID: -5577398176617571158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_120
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 54
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e4dcde0b3df98f0800000000000000
+      internalID: -531473474149069309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_121
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 50
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223e7fdcd0fb93cd0800000000000000
+      internalID: -2577819245681843422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_122
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 48
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cedbc482ff072e0800000000000000
+      internalID: -2129922075194954727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_123
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 48
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178cd41bbd9abd3f0800000000000000
+      internalID: -874918941555832719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_124
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 51
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03faa7b7b86059790800000000000000
+      internalID: -7524100406310686928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_125
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 53
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c479fe73fbfef3c60800000000000000
+      internalID: 7800216684185229132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_126
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 50
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa12db2bc86d72b50800000000000000
+      internalID: 6568454481325662634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_127
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 59
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25457de26a444430800000000000000
+      internalID: 3766216977139713325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_128
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 51
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcbab166679443bd0800000000000000
+      internalID: -2651413507746321461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_129
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 59
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caeaee3b40cf37d40800000000000000
+      internalID: 5581081460371009196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_130
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 51
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1917eb5120f6af1e0800000000000000
+      internalID: -2163294616252681839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_131
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 54
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841fdcbd46cd88ca0800000000000000
+      internalID: -6014314976610750136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_132
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 44
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc98d89c28ff67fe0800000000000000
+      internalID: -1191484114200589875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_133
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 49
+        width: 37
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5094c4038c45aee0800000000000000
+      internalID: -1250509195921026977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_134
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 59
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25bef0b1ba636c6a0800000000000000
+      internalID: -6429391309503468718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_135
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 54
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d476bfec8bd1f10800000000000000
+      internalID: 2242151388620999953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_136
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 47
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1526bb537e13c8bb0800000000000000
+      internalID: -4932512622768856495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_137
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09a68f4957b448b0800000000000000
+      internalID: -5168804878100289270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_138
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 54
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b3dce26a9d173d0800000000000000
+      internalID: -3210545751565452536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_139
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 48
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02f4b10d729587c0800000000000000
+      internalID: -4069685622662172146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_140
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 55
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a1ed9542d3342b0800000000000000
+      internalID: -5601566285182920154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_141
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 51
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c562b48046ea1b050800000000000000
+      internalID: 5814620338571126364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_142
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 50
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae4babe5188f79c0800000000000000
+      internalID: -3927270722314219858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_143
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 93
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d770793e273b7c0800000000000000
+      internalID: -4056772517513691819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_144
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 50
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269ba5a89aa2a3980800000000000000
+      internalID: -8558481234205165214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_145
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 43
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7d7c3cf67022a40800000000000000
+      internalID: 5341840284622247899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_146
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 49
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe2ca3d530b9f560800000000000000
+      internalID: 7348098012262706941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_147
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 45
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c149169bf59067590800000000000000
+      internalID: -7676938208069708772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_148
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 44
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d64aabd13d7b920800000000000000
+      internalID: 3006103400931945793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_149
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 42
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05bcc99b0e4ca87e0800000000000000
+      internalID: -1762379834696348848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_150
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 45
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2860e235f2e4283d0800000000000000
+      internalID: -3205914019568417150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_151
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 43
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec6c950de899dc90800000000000000
+      internalID: -7144511190077772576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_152
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 50
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05c1c98b7526f710800000000000000
+      internalID: 1726608719665546508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_153
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 50
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25326ac096af5300800000000000000
+      internalID: 243096045702231339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_154
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 40
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f793f860c8bc850800000000000000
+      internalID: 6398361655410524036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_155
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 44
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92be0c5c66376940800000000000000
+      internalID: 5289256126398771868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_156
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 46
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668296ef8d315f380800000000000000
+      internalID: -8938216062744713114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_157
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 48
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0636cb2ac6646b0800000000000000
+      internalID: -5312439264235790144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_158
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 44
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95a98f7d2feaf050800000000000000
+      internalID: 5835239245904192922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_159
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 40
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fe6ad282c60d260800000000000000
+      internalID: 7120309930693160807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_160
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 38
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab85743142ff12b0800000000000000
+      internalID: -5611500248813433949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_161
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 0
+        width: 327
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92a876e3d796cf10800000000000000
+      internalID: 2289684396925035166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_162
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 47
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c869ad780da25a60800000000000000
+      internalID: 7661376168090233032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_163
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 46
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cea0246eb66002b0800000000000000
+      internalID: -5620379367048696122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_164
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 48
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9962881fd0c3debe0800000000000000
+      internalID: -1446433874731587943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_165
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 46
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2318efb7d599025f0800000000000000
+      internalID: -783457708371181262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_166
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 47
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b5e02caffa16b60800000000000000
+      internalID: 7737659126331628289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_167
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 18
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4b55352254ae230800000000000000
+      internalID: 3668820860176020714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_168
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 28
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31468ca0635b82b10800000000000000
+      internalID: 1957013281806246931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_169
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 36
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324d68af352d3a6a0800000000000000
+      internalID: -6439071784082418653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_170
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 24
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f64e626d8b030890800000000000000
+      internalID: -7493132653144684807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_171
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 35
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbcbf00473f6c920800000000000000
+      internalID: 3010361080502012863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_172
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 25
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec61f9935f3369b0800000000000000
+      internalID: -5088153525700956951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_173
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 0
+        width: 103
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c868f32b545b9a0800000000000000
+      internalID: -6217987078642824057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_174
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 27
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be1a9e279df3ba50800000000000000
+      internalID: 6535846310008463030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_175
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 36
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f164576d28ac210800000000000000
+      internalID: 1354038495580397415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_176
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 24
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98014717c4c80d840800000000000000
+      internalID: 5246847825835462793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_177
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 39
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50868e6d1ab27b1c0800000000000000
+      internalID: -4488070529556125691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_178
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 34
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0546f0f8467208b70800000000000000
+      internalID: 8899156176534463568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_179
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 28
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0073a2e7f37981b0800000000000000
+      internalID: -5653860348690468853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_180
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 18
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78f51f0a8eb494f0800000000000000
+      internalID: -822823331734095748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_181
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 35
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fee93f315a77fbb0800000000000000
+      internalID: -4902315179997794572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_182
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 36
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370c56ee1234122b0800000000000000
+      internalID: -5611129847714299789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_183
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 36
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a868a43499681330800000000000000
+      internalID: 3681808780634908836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_184
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 27
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86838e092ba7c2dd0800000000000000
+      internalID: -2509495984998303640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_185
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 40
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72711f5ec2c9d5200800000000000000
+      internalID: 170464077560223527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_186
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 29
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a525c0419c31e90800000000000000
+      internalID: -7056075103216182650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_187
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 38
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d534e5029c6378570800000000000000
+      internalID: 8468797861752882013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_188
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 27
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1a827807a80a750800000000000000
+      internalID: 6314198893481992674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_189
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 27
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6908fa46c79bcbca0800000000000000
+      internalID: -5999716659648036714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_190
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 36
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe46b1c947193b0d0800000000000000
+      internalID: -3408220562968058641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_191
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 28
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d748abc1f18fbbc0800000000000000
+      internalID: -3765147887954540592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_192
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 39
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1126a291b3800fc0800000000000000
+      internalID: -3530677309165657827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_193
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 38
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09620dd4b670d8a10800000000000000
+      internalID: 1913193574150710928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_194
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 25
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3327240358aee8840800000000000000
+      internalID: 5228374075184935475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_195
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 36
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1943fbc4a616bde80800000000000000
+      internalID: -8152815591242124143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_196
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 34
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7462a424ae02f50800000000000000
+      internalID: 6854736203290658811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_197
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 27
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b23bbe59678ef90800000000000000
+      internalID: -6924154040805545079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_198
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 23
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb58924430cc0950800000000000000
+      internalID: 6416714899784227780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_199
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 23
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550b737d952a54d00800000000000000
+      internalID: 956349002632638549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_200
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 29
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5e8561a6f3006e0800000000000000
+      internalID: -1873427720112118277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_201
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 27
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937cb713ad3baf130800000000000000
+      internalID: 3601388601750570809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_202
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 24
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7bba4559c28ed60800000000000000
+      internalID: 7919628964613306294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_203
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 21
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b68f8f3963062c0800000000000000
+      internalID: -4440489223422186733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_204
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 24
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51746e4ee16761a0800000000000000
+      internalID: -6816371834856640163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_205
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 19
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090633684041ae0d0800000000000000
+      internalID: -3392877359606308720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_206
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 24
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86549ae71fc2ce00800000000000000
+      internalID: 1063640163639645836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_207
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 25
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d729a8b3fcfb4b6c0800000000000000
+      internalID: -4128464061613829507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_208
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 24
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8cf54b82bd362e0800000000000000
+      internalID: -2133620830572132163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_209
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 24
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3ba3dfbccff80a0800000000000000
+      internalID: -6877000152914414619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_210
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 15
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afcb00bdf040a120800000000000000
+      internalID: 2423008057849794469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_211
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 28
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6441bc7601b07c0800000000000000
+      internalID: -4104168597443295553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_212
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 26
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5281d9273cd80dc30800000000000000
+      internalID: 4382158308012529701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_213
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 24
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c85be9c7634e2280800000000000000
+      internalID: -9066234886801893181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_214
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 21
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ba488db189b3250800000000000000
+      internalID: 5925496980100131740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_215
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 16
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a1dccf5d54fb150800000000000000
+      internalID: 5890503622995548706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_216
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 16
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91886cfc903fe7c0800000000000000
+      internalID: -4039956889920306790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_217
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 14
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7dc769c02d44e950800000000000000
+      internalID: 6477386967278931326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_218
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 20
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5023b9a4cba3b8990800000000000000
+      internalID: -7382742583763848699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_219
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 13
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf6fd2c7d8301370800000000000000
+      internalID: 8291189413327630301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_220
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 19
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2feb29c53bd14570800000000000000
+      internalID: 8449275399978610477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_221
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 0
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b934fa466e0ec06d0800000000000000
+      internalID: -3022793969736137829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_222
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 16
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf3fe3096eb27700800000000000000
+      internalID: 536700663857364931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_223
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 0
+        width: 61
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb7c7800e0f657c0800000000000000
+      internalID: -4082811167159059485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_224
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 19
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2494e88b04149d60800000000000000
+      internalID: 7895958086461199405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_225
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 0
+        width: 107
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e790a838d7ab6a80800000000000000
+      internalID: -8472493726862632985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_226
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 22
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd20c7de2f07112f0800000000000000
+      internalID: -1003897053258186019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_227
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 20
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b8210f8985b5090800000000000000
+      internalID: -8044738895481238639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_228
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 18
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca879fbd5b3977bd0800000000000000
+      internalID: -2632473047885842260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_229
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 18
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435a1945be7b84580800000000000000
+      internalID: -8842615646977940172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_230
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 18
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0dffdf7686b4d560800000000000000
+      internalID: 7337690381680639243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_231
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 0
+        width: 75
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488a752cd8fb81e20800000000000000
+      internalID: 3321615340757559428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_232
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 18
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b73bf70ed6893450800000000000000
+      internalID: 6069030261033220020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_233
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 19
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05332fcce177c42f0800000000000000
+      internalID: -987283244129832112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_234
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 18
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5880640a9dc17f050800000000000000
+      internalID: 5834163563304192133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_235
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 14
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88032c1af94a7570800000000000000
+      internalID: 8465159788158978186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_236
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 3
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c496d52e41f69db90800000000000000
+      internalID: -7216614792396707508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_237
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 4
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8340106bc014d2880800000000000000
+      internalID: -8634173387750439880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_238
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 0
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2180ad1ce2e75010800000000000000
+      internalID: 1177659331317891374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_239
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 9
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2334ca693d1410210800000000000000
+      internalID: 1297390544681190194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_240
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 4
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5412902aacbf76520800000000000000
+      internalID: 2695399749725004101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_241
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 7
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff16ca819f4666180800000000000000
+      internalID: -9122492974168776193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_242
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 4
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fac54e7da7b7be40800000000000000
+      internalID: 5672204211472157430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_243
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba1c5a3a8f7385b0800000000000000
+      internalID: -5367306099234170182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_244
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f870b8046f15330800000000000000
+      internalID: 3698007526118756203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_245
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 0
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043a44c1fc419e410800000000000000
+      internalID: 1506758430097187648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_246
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 14
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e7bcac461ac17b0800000000000000
+      internalID: -5252145611149705649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_247
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 3
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37579a4c35052040800000000000000
+      internalID: 4622106349073291070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_248
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 12
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081739d3a39f7cc50800000000000000
+      internalID: 6685586200391283072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_249
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 0
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba654cceca4f1450800000000000000
+      internalID: 6061645875514796729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_250
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 0
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096682f83d85617a0800000000000000
+      internalID: -6406835754224818544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_251
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 11
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39668867732d9da00800000000000000
+      internalID: 781887145979176595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_252
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 11
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9805689ef1a7b5c50800000000000000
+      internalID: 6655047151850508425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_253
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 0
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d9c9ff1773e8e10800000000000000
+      internalID: 2201758230590037285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_254
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 4
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76cf213abd83d22a0800000000000000
+      internalID: -6760684949628322713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_255
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 12
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6871eb3c388870380800000000000000
+      internalID: -9005078830397909114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_256
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 8
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae5d74cb81afd5c0800000000000000
+      internalID: -4188451506762195294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_257
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 3
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f82f5b4372a5e590800000000000000
+      internalID: -7645526176322082568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_258
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 7
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29cde208589a7280800000000000000
+      internalID: -9044749397846537939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_259
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 0
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93aa48bcb273ce290800000000000000
+      internalID: -7859846588430767559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_260
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 7
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a2fbb5e3e8f7fa0800000000000000
+      internalID: -5800761396551538021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_261
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 11
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc74b4ad68ff7dab0800000000000000
+      internalID: -4983233508009097268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_262
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 0
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6096d1c2056f817b0800000000000000
+      internalID: -5253178141129742074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_263
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 14
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31a51d3981930210800000000000000
+      internalID: 1298041136234209597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_264
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 7
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94119997ab8dc2d0800000000000000
+      internalID: -3256793403566779234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_265
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 0
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd9cb75507e08de0800000000000000
+      internalID: -1332811479568835112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_266
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 0
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9bdcfd2ce6a40b0800000000000000
+      internalID: -5743656591500133900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_267
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 0
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45cf521e940ddf7c0800000000000000
+      internalID: -4035840675325543340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_268
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 4
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4686eac5b20443cb0800000000000000
+      internalID: -4885209140807440284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_269
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 0
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4d157df8dd3b1a0800000000000000
+      internalID: -6794843802909420321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_270
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 4
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ad034d1b2dac030800000000000000
+      internalID: 3515854120327109228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_271
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 3
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c840f56080221030800000000000000
+      internalID: 3463866799239481543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_272
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 0
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0459043f6c354c0800000000000000
+      internalID: -4299874471145815852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_273
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827ab12f189427310800000000000000
+      internalID: 1401263256527152936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_274
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 0
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c8aee36b2f137a0800000000000000
+      internalID: -6399066730963235776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_275
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4dbcc9860abf4610800000000000000
+      internalID: 1607708129239022925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_276
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 3
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a353a458562d110800000000000000
+      internalID: 1284200466904070699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_277
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7d3ee2206c66560800000000000000
+      internalID: 7306745158134126553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_278
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85c940b4d9ece770800000000000000
+      internalID: 8641538884717102476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_279
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 4
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572afd726db0a8810800000000000000
+      internalID: 1768238818116215413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_280
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 4
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9363839c0687d67f0800000000000000
+      internalID: -617705216791792071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_281
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 5
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bea3dca47ad00f0800000000000000
+      internalID: -1149078390196999420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_282
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 3
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a45c6ab890fabf0800000000000000
+      internalID: -311019353862223269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_283
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5a5c1f6f283c480800000000000000
+      internalID: -8880110043114658400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_284
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 0
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518684cf8304b91a0800000000000000
+      internalID: -6801772198718052331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_285
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 0
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2d8e2e054493030800000000000000
+      internalID: 3474883701688029861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_286
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655024461d1e15f60800000000000000
+      internalID: 8021440700770026838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Yesil_Dikenli_287
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b93cbc816231d990800000000000000
+      internalID: -7363048521219688015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Enemy_Yesil_Dikenli_0: 4724491254171127889
+      Enemy_Yesil_Dikenli_1: 372132692986638035
+      Enemy_Yesil_Dikenli_10: 6943202122351187656
+      Enemy_Yesil_Dikenli_100: -4263558413281561414
+      Enemy_Yesil_Dikenli_101: -5854994322635088909
+      Enemy_Yesil_Dikenli_102: -8950973180256284835
+      Enemy_Yesil_Dikenli_103: 6855700909749347195
+      Enemy_Yesil_Dikenli_104: 4000455112578612105
+      Enemy_Yesil_Dikenli_105: -7154973886055708235
+      Enemy_Yesil_Dikenli_106: 8454131087197199043
+      Enemy_Yesil_Dikenli_107: -2922069102219438489
+      Enemy_Yesil_Dikenli_108: 5547652973556259152
+      Enemy_Yesil_Dikenli_109: 4904941234024224823
+      Enemy_Yesil_Dikenli_11: -8065288343794567859
+      Enemy_Yesil_Dikenli_110: 2709469956015759598
+      Enemy_Yesil_Dikenli_111: 2233558383102628965
+      Enemy_Yesil_Dikenli_112: 5633147550753104393
+      Enemy_Yesil_Dikenli_113: 4248800490655487107
+      Enemy_Yesil_Dikenli_114: 343818550752923257
+      Enemy_Yesil_Dikenli_115: -59194172574671001
+      Enemy_Yesil_Dikenli_116: 5251978021709490033
+      Enemy_Yesil_Dikenli_117: -8834478871222515473
+      Enemy_Yesil_Dikenli_118: 2104037300262190831
+      Enemy_Yesil_Dikenli_119: -5577398176617571158
+      Enemy_Yesil_Dikenli_12: 9020053600436137553
+      Enemy_Yesil_Dikenli_120: -531473474149069309
+      Enemy_Yesil_Dikenli_121: -2577819245681843422
+      Enemy_Yesil_Dikenli_122: -2129922075194954727
+      Enemy_Yesil_Dikenli_123: -874918941555832719
+      Enemy_Yesil_Dikenli_124: -7524100406310686928
+      Enemy_Yesil_Dikenli_125: 7800216684185229132
+      Enemy_Yesil_Dikenli_126: 6568454481325662634
+      Enemy_Yesil_Dikenli_127: 3766216977139713325
+      Enemy_Yesil_Dikenli_128: -2651413507746321461
+      Enemy_Yesil_Dikenli_129: 5581081460371009196
+      Enemy_Yesil_Dikenli_13: 5725618880220249196
+      Enemy_Yesil_Dikenli_130: -2163294616252681839
+      Enemy_Yesil_Dikenli_131: -6014314976610750136
+      Enemy_Yesil_Dikenli_132: -1191484114200589875
+      Enemy_Yesil_Dikenli_133: -1250509195921026977
+      Enemy_Yesil_Dikenli_134: -6429391309503468718
+      Enemy_Yesil_Dikenli_135: 2242151388620999953
+      Enemy_Yesil_Dikenli_136: -4932512622768856495
+      Enemy_Yesil_Dikenli_137: -5168804878100289270
+      Enemy_Yesil_Dikenli_138: -3210545751565452536
+      Enemy_Yesil_Dikenli_139: -4069685622662172146
+      Enemy_Yesil_Dikenli_14: -2924827604340398734
+      Enemy_Yesil_Dikenli_140: -5601566285182920154
+      Enemy_Yesil_Dikenli_141: 5814620338571126364
+      Enemy_Yesil_Dikenli_142: -3927270722314219858
+      Enemy_Yesil_Dikenli_143: -4056772517513691819
+      Enemy_Yesil_Dikenli_144: -8558481234205165214
+      Enemy_Yesil_Dikenli_145: 5341840284622247899
+      Enemy_Yesil_Dikenli_146: 7348098012262706941
+      Enemy_Yesil_Dikenli_147: -7676938208069708772
+      Enemy_Yesil_Dikenli_148: 3006103400931945793
+      Enemy_Yesil_Dikenli_149: -1762379834696348848
+      Enemy_Yesil_Dikenli_15: -5073559256221484646
+      Enemy_Yesil_Dikenli_150: -3205914019568417150
+      Enemy_Yesil_Dikenli_151: -7144511190077772576
+      Enemy_Yesil_Dikenli_152: 1726608719665546508
+      Enemy_Yesil_Dikenli_153: 243096045702231339
+      Enemy_Yesil_Dikenli_154: 6398361655410524036
+      Enemy_Yesil_Dikenli_155: 5289256126398771868
+      Enemy_Yesil_Dikenli_156: -8938216062744713114
+      Enemy_Yesil_Dikenli_157: -5312439264235790144
+      Enemy_Yesil_Dikenli_158: 5835239245904192922
+      Enemy_Yesil_Dikenli_159: 7120309930693160807
+      Enemy_Yesil_Dikenli_16: 8713320302968323227
+      Enemy_Yesil_Dikenli_160: -5611500248813433949
+      Enemy_Yesil_Dikenli_161: 2289684396925035166
+      Enemy_Yesil_Dikenli_162: 7661376168090233032
+      Enemy_Yesil_Dikenli_163: -5620379367048696122
+      Enemy_Yesil_Dikenli_164: -1446433874731587943
+      Enemy_Yesil_Dikenli_165: -783457708371181262
+      Enemy_Yesil_Dikenli_166: 7737659126331628289
+      Enemy_Yesil_Dikenli_167: 3668820860176020714
+      Enemy_Yesil_Dikenli_168: 1957013281806246931
+      Enemy_Yesil_Dikenli_169: -6439071784082418653
+      Enemy_Yesil_Dikenli_17: -898451171715608045
+      Enemy_Yesil_Dikenli_170: -7493132653144684807
+      Enemy_Yesil_Dikenli_171: 3010361080502012863
+      Enemy_Yesil_Dikenli_172: -5088153525700956951
+      Enemy_Yesil_Dikenli_173: -6217987078642824057
+      Enemy_Yesil_Dikenli_174: 6535846310008463030
+      Enemy_Yesil_Dikenli_175: 1354038495580397415
+      Enemy_Yesil_Dikenli_176: 5246847825835462793
+      Enemy_Yesil_Dikenli_177: -4488070529556125691
+      Enemy_Yesil_Dikenli_178: 8899156176534463568
+      Enemy_Yesil_Dikenli_179: -5653860348690468853
+      Enemy_Yesil_Dikenli_18: -7487993695832000402
+      Enemy_Yesil_Dikenli_180: -822823331734095748
+      Enemy_Yesil_Dikenli_181: -4902315179997794572
+      Enemy_Yesil_Dikenli_182: -5611129847714299789
+      Enemy_Yesil_Dikenli_183: 3681808780634908836
+      Enemy_Yesil_Dikenli_184: -2509495984998303640
+      Enemy_Yesil_Dikenli_185: 170464077560223527
+      Enemy_Yesil_Dikenli_186: -7056075103216182650
+      Enemy_Yesil_Dikenli_187: 8468797861752882013
+      Enemy_Yesil_Dikenli_188: 6314198893481992674
+      Enemy_Yesil_Dikenli_189: -5999716659648036714
+      Enemy_Yesil_Dikenli_19: 5695075852617623114
+      Enemy_Yesil_Dikenli_190: -3408220562968058641
+      Enemy_Yesil_Dikenli_191: -3765147887954540592
+      Enemy_Yesil_Dikenli_192: -3530677309165657827
+      Enemy_Yesil_Dikenli_193: 1913193574150710928
+      Enemy_Yesil_Dikenli_194: 5228374075184935475
+      Enemy_Yesil_Dikenli_195: -8152815591242124143
+      Enemy_Yesil_Dikenli_196: 6854736203290658811
+      Enemy_Yesil_Dikenli_197: -6924154040805545079
+      Enemy_Yesil_Dikenli_198: 6416714899784227780
+      Enemy_Yesil_Dikenli_199: 956349002632638549
+      Enemy_Yesil_Dikenli_2: 6913583796134279652
+      Enemy_Yesil_Dikenli_20: -4099366028578682049
+      Enemy_Yesil_Dikenli_200: -1873427720112118277
+      Enemy_Yesil_Dikenli_201: 3601388601750570809
+      Enemy_Yesil_Dikenli_202: 7919628964613306294
+      Enemy_Yesil_Dikenli_203: -4440489223422186733
+      Enemy_Yesil_Dikenli_204: -6816371834856640163
+      Enemy_Yesil_Dikenli_205: -3392877359606308720
+      Enemy_Yesil_Dikenli_206: 1063640163639645836
+      Enemy_Yesil_Dikenli_207: -4128464061613829507
+      Enemy_Yesil_Dikenli_208: -2133620830572132163
+      Enemy_Yesil_Dikenli_209: -6877000152914414619
+      Enemy_Yesil_Dikenli_21: -8338020025410341754
+      Enemy_Yesil_Dikenli_210: 2423008057849794469
+      Enemy_Yesil_Dikenli_211: -4104168597443295553
+      Enemy_Yesil_Dikenli_212: 4382158308012529701
+      Enemy_Yesil_Dikenli_213: -9066234886801893181
+      Enemy_Yesil_Dikenli_214: 5925496980100131740
+      Enemy_Yesil_Dikenli_215: 5890503622995548706
+      Enemy_Yesil_Dikenli_216: -4039956889920306790
+      Enemy_Yesil_Dikenli_217: 6477386967278931326
+      Enemy_Yesil_Dikenli_218: -7382742583763848699
+      Enemy_Yesil_Dikenli_219: 8291189413327630301
+      Enemy_Yesil_Dikenli_22: 4995130108117673187
+      Enemy_Yesil_Dikenli_220: 8449275399978610477
+      Enemy_Yesil_Dikenli_221: -3022793969736137829
+      Enemy_Yesil_Dikenli_222: 536700663857364931
+      Enemy_Yesil_Dikenli_223: -4082811167159059485
+      Enemy_Yesil_Dikenli_224: 7895958086461199405
+      Enemy_Yesil_Dikenli_225: -8472493726862632985
+      Enemy_Yesil_Dikenli_226: -1003897053258186019
+      Enemy_Yesil_Dikenli_227: -8044738895481238639
+      Enemy_Yesil_Dikenli_228: -2632473047885842260
+      Enemy_Yesil_Dikenli_229: -8842615646977940172
+      Enemy_Yesil_Dikenli_23: 982523581265861789
+      Enemy_Yesil_Dikenli_230: 7337690381680639243
+      Enemy_Yesil_Dikenli_231: 3321615340757559428
+      Enemy_Yesil_Dikenli_232: 6069030261033220020
+      Enemy_Yesil_Dikenli_233: -987283244129832112
+      Enemy_Yesil_Dikenli_234: 5834163563304192133
+      Enemy_Yesil_Dikenli_235: 8465159788158978186
+      Enemy_Yesil_Dikenli_236: -7216614792396707508
+      Enemy_Yesil_Dikenli_237: -8634173387750439880
+      Enemy_Yesil_Dikenli_238: 1177659331317891374
+      Enemy_Yesil_Dikenli_239: 1297390544681190194
+      Enemy_Yesil_Dikenli_24: -7088614683672813675
+      Enemy_Yesil_Dikenli_240: 2695399749725004101
+      Enemy_Yesil_Dikenli_241: -9122492974168776193
+      Enemy_Yesil_Dikenli_242: 5672204211472157430
+      Enemy_Yesil_Dikenli_243: -5367306099234170182
+      Enemy_Yesil_Dikenli_244: 3698007526118756203
+      Enemy_Yesil_Dikenli_245: 1506758430097187648
+      Enemy_Yesil_Dikenli_246: -5252145611149705649
+      Enemy_Yesil_Dikenli_247: 4622106349073291070
+      Enemy_Yesil_Dikenli_248: 6685586200391283072
+      Enemy_Yesil_Dikenli_249: 6061645875514796729
+      Enemy_Yesil_Dikenli_25: 3749470584674694057
+      Enemy_Yesil_Dikenli_250: -6406835754224818544
+      Enemy_Yesil_Dikenli_251: 781887145979176595
+      Enemy_Yesil_Dikenli_252: 6655047151850508425
+      Enemy_Yesil_Dikenli_253: 2201758230590037285
+      Enemy_Yesil_Dikenli_254: -6760684949628322713
+      Enemy_Yesil_Dikenli_255: -9005078830397909114
+      Enemy_Yesil_Dikenli_256: -4188451506762195294
+      Enemy_Yesil_Dikenli_257: -7645526176322082568
+      Enemy_Yesil_Dikenli_258: -9044749397846537939
+      Enemy_Yesil_Dikenli_259: -7859846588430767559
+      Enemy_Yesil_Dikenli_26: 8173377215832749549
+      Enemy_Yesil_Dikenli_260: -5800761396551538021
+      Enemy_Yesil_Dikenli_261: -4983233508009097268
+      Enemy_Yesil_Dikenli_262: -5253178141129742074
+      Enemy_Yesil_Dikenli_263: 1298041136234209597
+      Enemy_Yesil_Dikenli_264: -3256793403566779234
+      Enemy_Yesil_Dikenli_265: -1332811479568835112
+      Enemy_Yesil_Dikenli_266: -5743656591500133900
+      Enemy_Yesil_Dikenli_267: -4035840675325543340
+      Enemy_Yesil_Dikenli_268: -4885209140807440284
+      Enemy_Yesil_Dikenli_269: -6794843802909420321
+      Enemy_Yesil_Dikenli_27: -4159568381660642465
+      Enemy_Yesil_Dikenli_270: 3515854120327109228
+      Enemy_Yesil_Dikenli_271: 3463866799239481543
+      Enemy_Yesil_Dikenli_272: -4299874471145815852
+      Enemy_Yesil_Dikenli_273: 1401263256527152936
+      Enemy_Yesil_Dikenli_274: -6399066730963235776
+      Enemy_Yesil_Dikenli_275: 1607708129239022925
+      Enemy_Yesil_Dikenli_276: 1284200466904070699
+      Enemy_Yesil_Dikenli_277: 7306745158134126553
+      Enemy_Yesil_Dikenli_278: 8641538884717102476
+      Enemy_Yesil_Dikenli_279: 1768238818116215413
+      Enemy_Yesil_Dikenli_28: -8062399183031563170
+      Enemy_Yesil_Dikenli_280: -617705216791792071
+      Enemy_Yesil_Dikenli_281: -1149078390196999420
+      Enemy_Yesil_Dikenli_282: -311019353862223269
+      Enemy_Yesil_Dikenli_283: -8880110043114658400
+      Enemy_Yesil_Dikenli_284: -6801772198718052331
+      Enemy_Yesil_Dikenli_285: 3474883701688029861
+      Enemy_Yesil_Dikenli_286: 8021440700770026838
+      Enemy_Yesil_Dikenli_287: -7363048521219688015
+      Enemy_Yesil_Dikenli_29: -3833707577150603712
+      Enemy_Yesil_Dikenli_3: 1254561608964754052
+      Enemy_Yesil_Dikenli_30: 3748416837536838085
+      Enemy_Yesil_Dikenli_31: 1530428249046000289
+      Enemy_Yesil_Dikenli_32: 5564500909600029936
+      Enemy_Yesil_Dikenli_33: -7592636649650521034
+      Enemy_Yesil_Dikenli_34: 1219898775152356998
+      Enemy_Yesil_Dikenli_35: -8320034256597977512
+      Enemy_Yesil_Dikenli_36: 8689698195668988917
+      Enemy_Yesil_Dikenli_37: -7057353229232857893
+      Enemy_Yesil_Dikenli_38: 3119492110911179943
+      Enemy_Yesil_Dikenli_39: 4327582595797716675
+      Enemy_Yesil_Dikenli_4: -5785345580443260939
+      Enemy_Yesil_Dikenli_40: 503973588835392413
+      Enemy_Yesil_Dikenli_41: 8674786062662108229
+      Enemy_Yesil_Dikenli_42: 1102575331419498568
+      Enemy_Yesil_Dikenli_43: -5180174282792928826
+      Enemy_Yesil_Dikenli_44: 1215694270054761720
+      Enemy_Yesil_Dikenli_45: 4445308537342845563
+      Enemy_Yesil_Dikenli_46: 3587478262241320167
+      Enemy_Yesil_Dikenli_47: -1677867442404245116
+      Enemy_Yesil_Dikenli_48: -4456129450976419000
+      Enemy_Yesil_Dikenli_49: -3533513039264380543
+      Enemy_Yesil_Dikenli_5: -1989517711638249658
+      Enemy_Yesil_Dikenli_50: 4629556205567915815
+      Enemy_Yesil_Dikenli_51: -8987281172721047019
+      Enemy_Yesil_Dikenli_52: 7060554165400880944
+      Enemy_Yesil_Dikenli_53: -2013873371896473768
+      Enemy_Yesil_Dikenli_54: -7169098096894690978
+      Enemy_Yesil_Dikenli_55: -7790834549753710538
+      Enemy_Yesil_Dikenli_56: -8172467571801807951
+      Enemy_Yesil_Dikenli_57: -4962902761795179329
+      Enemy_Yesil_Dikenli_58: 7371502948526152425
+      Enemy_Yesil_Dikenli_59: 1304208932023724774
+      Enemy_Yesil_Dikenli_6: 2537242830388188687
+      Enemy_Yesil_Dikenli_60: -8088440382838661502
+      Enemy_Yesil_Dikenli_61: 1749372799173433728
+      Enemy_Yesil_Dikenli_62: 5432377149870789235
+      Enemy_Yesil_Dikenli_63: -3501011694821209307
+      Enemy_Yesil_Dikenli_64: -2705632703021010668
+      Enemy_Yesil_Dikenli_65: -3529735639222234108
+      Enemy_Yesil_Dikenli_66: 3213548859568930004
+      Enemy_Yesil_Dikenli_67: -5145213997767318992
+      Enemy_Yesil_Dikenli_68: 6943805992588978231
+      Enemy_Yesil_Dikenli_69: -1373088132158094419
+      Enemy_Yesil_Dikenli_7: -1634638312131304630
+      Enemy_Yesil_Dikenli_70: 2005065072297369198
+      Enemy_Yesil_Dikenli_71: -5941063940018769048
+      Enemy_Yesil_Dikenli_72: -6750198397263197037
+      Enemy_Yesil_Dikenli_73: 2799478872744694764
+      Enemy_Yesil_Dikenli_74: -4757344763535939986
+      Enemy_Yesil_Dikenli_75: -9212808851363148793
+      Enemy_Yesil_Dikenli_76: -1982154109692075929
+      Enemy_Yesil_Dikenli_77: -7728543380206261199
+      Enemy_Yesil_Dikenli_78: 1168825144393125128
+      Enemy_Yesil_Dikenli_79: 7816268883305785056
+      Enemy_Yesil_Dikenli_8: 7907835781010763693
+      Enemy_Yesil_Dikenli_80: 4416207059347261607
+      Enemy_Yesil_Dikenli_81: 5690274572523073298
+      Enemy_Yesil_Dikenli_82: 4679772721605775033
+      Enemy_Yesil_Dikenli_83: 5163145374501657962
+      Enemy_Yesil_Dikenli_84: -8920563861209834959
+      Enemy_Yesil_Dikenli_85: -8371741410200829093
+      Enemy_Yesil_Dikenli_86: 6206287652566210988
+      Enemy_Yesil_Dikenli_87: -9079487983859279612
+      Enemy_Yesil_Dikenli_88: -5147793546879309536
+      Enemy_Yesil_Dikenli_89: -674771815417690966
+      Enemy_Yesil_Dikenli_9: 5893221084615057667
+      Enemy_Yesil_Dikenli_90: -8223530330898247957
+      Enemy_Yesil_Dikenli_91: -4328902993786437798
+      Enemy_Yesil_Dikenli_92: 930987152359368834
+      Enemy_Yesil_Dikenli_93: -693004799287862297
+      Enemy_Yesil_Dikenli_94: 8449684416606997040
+      Enemy_Yesil_Dikenli_95: -3770261833294261902
+      Enemy_Yesil_Dikenli_96: 624946893988423938
+      Enemy_Yesil_Dikenli_97: -8066442932865330351
+      Enemy_Yesil_Dikenli_98: -7893784697935931605
+      Enemy_Yesil_Dikenli_99: 5969973759293069526
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

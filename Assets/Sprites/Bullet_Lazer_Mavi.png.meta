@@ -1,0 +1,4942 @@
+fileFormatVersion: 2
+guid: 93b0ad71499f1074e921004b8480cacb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8491522827715490654
+    second: Bullet_Lazer_Mavi_0
+  - first:
+      213: 1463224497445854715
+    second: Bullet_Lazer_Mavi_1
+  - first:
+      213: -1749514939541938890
+    second: Bullet_Lazer_Mavi_2
+  - first:
+      213: -5808780604940543444
+    second: Bullet_Lazer_Mavi_3
+  - first:
+      213: 4987122673765731158
+    second: Bullet_Lazer_Mavi_4
+  - first:
+      213: -6809492725526006996
+    second: Bullet_Lazer_Mavi_5
+  - first:
+      213: -8113861792994816467
+    second: Bullet_Lazer_Mavi_6
+  - first:
+      213: 3655477581096806865
+    second: Bullet_Lazer_Mavi_7
+  - first:
+      213: -8091207430029058661
+    second: Bullet_Lazer_Mavi_8
+  - first:
+      213: -6570881888763456589
+    second: Bullet_Lazer_Mavi_9
+  - first:
+      213: -4189341125735854888
+    second: Bullet_Lazer_Mavi_10
+  - first:
+      213: 5210417472798090262
+    second: Bullet_Lazer_Mavi_11
+  - first:
+      213: 1282026372237772564
+    second: Bullet_Lazer_Mavi_12
+  - first:
+      213: 2119440927747477039
+    second: Bullet_Lazer_Mavi_13
+  - first:
+      213: 4795528177773875587
+    second: Bullet_Lazer_Mavi_14
+  - first:
+      213: 8526118544768335519
+    second: Bullet_Lazer_Mavi_15
+  - first:
+      213: -1900888742057438662
+    second: Bullet_Lazer_Mavi_16
+  - first:
+      213: 120174461201721658
+    second: Bullet_Lazer_Mavi_17
+  - first:
+      213: -7313979948937070202
+    second: Bullet_Lazer_Mavi_18
+  - first:
+      213: 4300184058660617015
+    second: Bullet_Lazer_Mavi_19
+  - first:
+      213: -4413254468342132856
+    second: Bullet_Lazer_Mavi_20
+  - first:
+      213: 1156638856823764988
+    second: Bullet_Lazer_Mavi_21
+  - first:
+      213: -6047429976010550249
+    second: Bullet_Lazer_Mavi_22
+  - first:
+      213: 6873385089933872295
+    second: Bullet_Lazer_Mavi_23
+  - first:
+      213: 432926917050831255
+    second: Bullet_Lazer_Mavi_24
+  - first:
+      213: -8348357554048248388
+    second: Bullet_Lazer_Mavi_25
+  - first:
+      213: 5353989286138612681
+    second: Bullet_Lazer_Mavi_26
+  - first:
+      213: 4279838789565560863
+    second: Bullet_Lazer_Mavi_27
+  - first:
+      213: -1049575688415319669
+    second: Bullet_Lazer_Mavi_28
+  - first:
+      213: 8665578497954757215
+    second: Bullet_Lazer_Mavi_29
+  - first:
+      213: 5364540691623040989
+    second: Bullet_Lazer_Mavi_30
+  - first:
+      213: 3665265098949570902
+    second: Bullet_Lazer_Mavi_31
+  - first:
+      213: 5474828636255037694
+    second: Bullet_Lazer_Mavi_32
+  - first:
+      213: -6898563615412085494
+    second: Bullet_Lazer_Mavi_33
+  - first:
+      213: 3257771051127627279
+    second: Bullet_Lazer_Mavi_34
+  - first:
+      213: 6512551652486477255
+    second: Bullet_Lazer_Mavi_35
+  - first:
+      213: 1583983193496802887
+    second: Bullet_Lazer_Mavi_36
+  - first:
+      213: 3960538427326819546
+    second: Bullet_Lazer_Mavi_37
+  - first:
+      213: -2696985546298623599
+    second: Bullet_Lazer_Mavi_38
+  - first:
+      213: 5794507863738182493
+    second: Bullet_Lazer_Mavi_39
+  - first:
+      213: -4950855168485039098
+    second: Bullet_Lazer_Mavi_40
+  - first:
+      213: 3040260527591567193
+    second: Bullet_Lazer_Mavi_41
+  - first:
+      213: 6188271045718213472
+    second: Bullet_Lazer_Mavi_42
+  - first:
+      213: 6325063974393358093
+    second: Bullet_Lazer_Mavi_43
+  - first:
+      213: -4532287529799328954
+    second: Bullet_Lazer_Mavi_44
+  - first:
+      213: -3663764624883045679
+    second: Bullet_Lazer_Mavi_45
+  - first:
+      213: 5177088212565441099
+    second: Bullet_Lazer_Mavi_46
+  - first:
+      213: 6490773603792428827
+    second: Bullet_Lazer_Mavi_47
+  - first:
+      213: -9020716284800517293
+    second: Bullet_Lazer_Mavi_48
+  - first:
+      213: 3727644336599492531
+    second: Bullet_Lazer_Mavi_49
+  - first:
+      213: 8856659410355438864
+    second: Bullet_Lazer_Mavi_50
+  - first:
+      213: -3468290203258917913
+    second: Bullet_Lazer_Mavi_51
+  - first:
+      213: -7288943101920638878
+    second: Bullet_Lazer_Mavi_52
+  - first:
+      213: 4092491970700263988
+    second: Bullet_Lazer_Mavi_53
+  - first:
+      213: -1374882666692932924
+    second: Bullet_Lazer_Mavi_54
+  - first:
+      213: 4163056465296547092
+    second: Bullet_Lazer_Mavi_55
+  - first:
+      213: -2867561310570184394
+    second: Bullet_Lazer_Mavi_56
+  - first:
+      213: -892256492901649414
+    second: Bullet_Lazer_Mavi_57
+  - first:
+      213: -3117068827174527364
+    second: Bullet_Lazer_Mavi_58
+  - first:
+      213: 7463347144123630211
+    second: Bullet_Lazer_Mavi_59
+  - first:
+      213: -4505603417254210942
+    second: Bullet_Lazer_Mavi_60
+  - first:
+      213: 1348530710392857509
+    second: Bullet_Lazer_Mavi_61
+  - first:
+      213: -6956537583558007324
+    second: Bullet_Lazer_Mavi_62
+  - first:
+      213: -5839671607282107341
+    second: Bullet_Lazer_Mavi_63
+  - first:
+      213: 5208770342739667444
+    second: Bullet_Lazer_Mavi_64
+  - first:
+      213: 7496120501626821018
+    second: Bullet_Lazer_Mavi_65
+  - first:
+      213: -8141399420576484695
+    second: Bullet_Lazer_Mavi_66
+  - first:
+      213: 8866271635308139626
+    second: Bullet_Lazer_Mavi_67
+  - first:
+      213: -6468925848320537019
+    second: Bullet_Lazer_Mavi_68
+  - first:
+      213: -1327762093309396056
+    second: Bullet_Lazer_Mavi_69
+  - first:
+      213: 4622473755923799733
+    second: Bullet_Lazer_Mavi_70
+  - first:
+      213: -2172599609951992091
+    second: Bullet_Lazer_Mavi_71
+  - first:
+      213: 1668313645171959506
+    second: Bullet_Lazer_Mavi_72
+  - first:
+      213: 6410538984629353237
+    second: Bullet_Lazer_Mavi_73
+  - first:
+      213: -6037382332979846465
+    second: Bullet_Lazer_Mavi_74
+  - first:
+      213: 472205120774857978
+    second: Bullet_Lazer_Mavi_75
+  - first:
+      213: 101364308555434441
+    second: Bullet_Lazer_Mavi_76
+  - first:
+      213: 7759202175021158841
+    second: Bullet_Lazer_Mavi_77
+  - first:
+      213: -7497062749999182299
+    second: Bullet_Lazer_Mavi_78
+  - first:
+      213: 128474905070459547
+    second: Bullet_Lazer_Mavi_79
+  - first:
+      213: 4431716508383748711
+    second: Bullet_Lazer_Mavi_80
+  - first:
+      213: -8227946582334363687
+    second: Bullet_Lazer_Mavi_81
+  - first:
+      213: 6670702568066421295
+    second: Bullet_Lazer_Mavi_82
+  - first:
+      213: -1507447187011245634
+    second: Bullet_Lazer_Mavi_83
+  - first:
+      213: 8975716851693418725
+    second: Bullet_Lazer_Mavi_84
+  - first:
+      213: -218717723852119170
+    second: Bullet_Lazer_Mavi_85
+  - first:
+      213: 602421547593985415
+    second: Bullet_Lazer_Mavi_86
+  - first:
+      213: -8970867216044153035
+    second: Bullet_Lazer_Mavi_87
+  - first:
+      213: -1589760477490403176
+    second: Bullet_Lazer_Mavi_88
+  - first:
+      213: 8148729542236856732
+    second: Bullet_Lazer_Mavi_89
+  - first:
+      213: -8778649473587556932
+    second: Bullet_Lazer_Mavi_90
+  - first:
+      213: -5182792622750348405
+    second: Bullet_Lazer_Mavi_91
+  - first:
+      213: 344553642978783262
+    second: Bullet_Lazer_Mavi_92
+  - first:
+      213: -1864860315409966653
+    second: Bullet_Lazer_Mavi_93
+  - first:
+      213: -8842879974820769453
+    second: Bullet_Lazer_Mavi_94
+  - first:
+      213: -6751260641259869459
+    second: Bullet_Lazer_Mavi_95
+  - first:
+      213: -2679600877472834615
+    second: Bullet_Lazer_Mavi_96
+  - first:
+      213: 3064081651704625403
+    second: Bullet_Lazer_Mavi_97
+  - first:
+      213: 6126856246220553517
+    second: Bullet_Lazer_Mavi_98
+  - first:
+      213: 4806835456234158918
+    second: Bullet_Lazer_Mavi_99
+  - first:
+      213: -3197510310405840287
+    second: Bullet_Lazer_Mavi_100
+  - first:
+      213: 5955224396763801022
+    second: Bullet_Lazer_Mavi_101
+  - first:
+      213: -3622057266285806617
+    second: Bullet_Lazer_Mavi_102
+  - first:
+      213: -8726600458323420247
+    second: Bullet_Lazer_Mavi_103
+  - first:
+      213: -3210165830498163859
+    second: Bullet_Lazer_Mavi_104
+  - first:
+      213: -3737817280845173942
+    second: Bullet_Lazer_Mavi_105
+  - first:
+      213: -8484763721538755957
+    second: Bullet_Lazer_Mavi_106
+  - first:
+      213: -3264852172785707019
+    second: Bullet_Lazer_Mavi_107
+  - first:
+      213: -6360071367788013883
+    second: Bullet_Lazer_Mavi_108
+  - first:
+      213: -1461937013027753202
+    second: Bullet_Lazer_Mavi_109
+  - first:
+      213: -5244038668885510324
+    second: Bullet_Lazer_Mavi_110
+  - first:
+      213: 4035531038577576676
+    second: Bullet_Lazer_Mavi_111
+  - first:
+      213: 2129848002629661086
+    second: Bullet_Lazer_Mavi_112
+  - first:
+      213: -8750959820466002721
+    second: Bullet_Lazer_Mavi_113
+  - first:
+      213: 5789954056280490373
+    second: Bullet_Lazer_Mavi_114
+  - first:
+      213: -8941373173911656931
+    second: Bullet_Lazer_Mavi_115
+  - first:
+      213: -2145567829373393690
+    second: Bullet_Lazer_Mavi_116
+  - first:
+      213: 405205477682178706
+    second: Bullet_Lazer_Mavi_117
+  - first:
+      213: -7616901269550135464
+    second: Bullet_Lazer_Mavi_118
+  - first:
+      213: 4034103003549041116
+    second: Bullet_Lazer_Mavi_119
+  - first:
+      213: 7669352750472824767
+    second: Bullet_Lazer_Mavi_120
+  - first:
+      213: -8825285677539677937
+    second: Bullet_Lazer_Mavi_121
+  - first:
+      213: 2456937966323276399
+    second: Bullet_Lazer_Mavi_122
+  - first:
+      213: 2596900491582276049
+    second: Bullet_Lazer_Mavi_123
+  - first:
+      213: -8999548618223802257
+    second: Bullet_Lazer_Mavi_124
+  - first:
+      213: 3901571377619626577
+    second: Bullet_Lazer_Mavi_125
+  - first:
+      213: -7703438649362845161
+    second: Bullet_Lazer_Mavi_126
+  - first:
+      213: 5586347460452557061
+    second: Bullet_Lazer_Mavi_127
+  - first:
+      213: 842533674588147061
+    second: Bullet_Lazer_Mavi_128
+  - first:
+      213: 5676882327962222978
+    second: Bullet_Lazer_Mavi_129
+  - first:
+      213: -441720147925315163
+    second: Bullet_Lazer_Mavi_130
+  - first:
+      213: 5137109717309342744
+    second: Bullet_Lazer_Mavi_131
+  - first:
+      213: -5150705362670618603
+    second: Bullet_Lazer_Mavi_132
+  - first:
+      213: 2513119022709190467
+    second: Bullet_Lazer_Mavi_133
+  - first:
+      213: -4959325747822266090
+    second: Bullet_Lazer_Mavi_134
+  - first:
+      213: 5998726033746302473
+    second: Bullet_Lazer_Mavi_135
+  - first:
+      213: 8857443762481960382
+    second: Bullet_Lazer_Mavi_136
+  - first:
+      213: -2936481943381052446
+    second: Bullet_Lazer_Mavi_137
+  - first:
+      213: -6010174760372616648
+    second: Bullet_Lazer_Mavi_138
+  - first:
+      213: -9004971582382544442
+    second: Bullet_Lazer_Mavi_139
+  - first:
+      213: 2703221353273277407
+    second: Bullet_Lazer_Mavi_140
+  - first:
+      213: -4683274565419133280
+    second: Bullet_Lazer_Mavi_141
+  - first:
+      213: 4801523389607930169
+    second: Bullet_Lazer_Mavi_142
+  - first:
+      213: 5968554215270020748
+    second: Bullet_Lazer_Mavi_143
+  - first:
+      213: -5464168150406148930
+    second: Bullet_Lazer_Mavi_144
+  - first:
+      213: 2611521184785219735
+    second: Bullet_Lazer_Mavi_145
+  - first:
+      213: -7257416406170774640
+    second: Bullet_Lazer_Mavi_146
+  - first:
+      213: 4672157659906200461
+    second: Bullet_Lazer_Mavi_147
+  - first:
+      213: 7732605715689778993
+    second: Bullet_Lazer_Mavi_148
+  - first:
+      213: -4347626035918749018
+    second: Bullet_Lazer_Mavi_149
+  - first:
+      213: 3779361234913698235
+    second: Bullet_Lazer_Mavi_150
+  - first:
+      213: -5308851217556322279
+    second: Bullet_Lazer_Mavi_151
+  - first:
+      213: -856974822148535334
+    second: Bullet_Lazer_Mavi_152
+  - first:
+      213: 1537320880083218633
+    second: Bullet_Lazer_Mavi_153
+  - first:
+      213: -2116809769211391776
+    second: Bullet_Lazer_Mavi_154
+  - first:
+      213: 5036377680559556847
+    second: Bullet_Lazer_Mavi_155
+  - first:
+      213: 3279609945347090461
+    second: Bullet_Lazer_Mavi_156
+  - first:
+      213: -3928302676013482294
+    second: Bullet_Lazer_Mavi_157
+  - first:
+      213: 271116644146296554
+    second: Bullet_Lazer_Mavi_158
+  - first:
+      213: -1736932642330137865
+    second: Bullet_Lazer_Mavi_159
+  - first:
+      213: -8250381174668748474
+    second: Bullet_Lazer_Mavi_160
+  - first:
+      213: 7667348334672008200
+    second: Bullet_Lazer_Mavi_161
+  - first:
+      213: 3611301115950325806
+    second: Bullet_Lazer_Mavi_162
+  - first:
+      213: 7960447709249911796
+    second: Bullet_Lazer_Mavi_163
+  - first:
+      213: -5303417937184295181
+    second: Bullet_Lazer_Mavi_164
+  - first:
+      213: -2092922761949292557
+    second: Bullet_Lazer_Mavi_165
+  - first:
+      213: 7677501533092017431
+    second: Bullet_Lazer_Mavi_166
+  - first:
+      213: -2335997480623803526
+    second: Bullet_Lazer_Mavi_167
+  - first:
+      213: 7902051123075636544
+    second: Bullet_Lazer_Mavi_168
+  - first:
+      213: 8306602042418259772
+    second: Bullet_Lazer_Mavi_169
+  - first:
+      213: 5297489086440902497
+    second: Bullet_Lazer_Mavi_170
+  - first:
+      213: -8617763516468086236
+    second: Bullet_Lazer_Mavi_171
+  - first:
+      213: 1939354587742589228
+    second: Bullet_Lazer_Mavi_172
+  - first:
+      213: -2534087291082023519
+    second: Bullet_Lazer_Mavi_173
+  - first:
+      213: 8985915378780443136
+    second: Bullet_Lazer_Mavi_174
+  - first:
+      213: 7023944588178653725
+    second: Bullet_Lazer_Mavi_175
+  - first:
+      213: -2646102410008136426
+    second: Bullet_Lazer_Mavi_176
+  - first:
+      213: 3001743943319975086
+    second: Bullet_Lazer_Mavi_177
+  - first:
+      213: 4540365075555747713
+    second: Bullet_Lazer_Mavi_178
+  - first:
+      213: -6685904430957348663
+    second: Bullet_Lazer_Mavi_179
+  - first:
+      213: -9089768632067361677
+    second: Bullet_Lazer_Mavi_180
+  - first:
+      213: 5416635991781811564
+    second: Bullet_Lazer_Mavi_181
+  - first:
+      213: 4031112013651394602
+    second: Bullet_Lazer_Mavi_182
+  - first:
+      213: -4924996947242095071
+    second: Bullet_Lazer_Mavi_183
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 3000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1992
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e533a149503f7d570800000000000000
+      internalID: 8491522827715490654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_1
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1969
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfdd8ec8dea6e4410800000000000000
+      internalID: 1463224497445854715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_2
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1992
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d1d5b8e6978b7e0800000000000000
+      internalID: -1749514939541938890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_3
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1939
+        width: 412
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a1758e0d0136fa0800000000000000
+      internalID: -5808780604940543444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_4
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1986
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b4a1d16a1d53540800000000000000
+      internalID: 4987122673765731158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_5
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 0
+        width: 1336
+        height: 2000
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c237a62c172df71a0800000000000000
+      internalID: -6809492725526006996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_6
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1995
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e0ee730b5c56f80800000000000000
+      internalID: -8113861792994816467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_7
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 1970
+        width: 45
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9eda11e7ddab230800000000000000
+      internalID: 3655477581096806865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_8
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 732
+        width: 503
+        height: 1268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ddd1126b146bf80800000000000000
+      internalID: -8091207430029058661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_9
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 1848
+        width: 121
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3d4377cb98fc4a0800000000000000
+      internalID: -6570881888763456589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1968
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc449531787cd5c0800000000000000
+      internalID: -4189341125735854888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_11
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1981
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6146e95e51f1f4840800000000000000
+      internalID: 5210417472798090262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_12
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1976
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4174aed613caac110800000000000000
+      internalID: 1282026372237772564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_13
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 1984
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e00d46b44c96d10800000000000000
+      internalID: 2119440927747477039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_14
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 1982
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381969a48732d8240800000000000000
+      internalID: 4795528177773875587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_15
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1968
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e79c5a4abd25670800000000000000
+      internalID: 8526118544768335519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_16
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 1969
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32902ca2cfae95e0800000000000000
+      internalID: -1900888742057438662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_17
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1972
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39a0072902faa100800000000000000
+      internalID: 120174461201721658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_18
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1969
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689b641dcf58f7a90800000000000000
+      internalID: -7313979948937070202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_19
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1967
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b73453e925dab30800000000000000
+      internalID: 4300184058660617015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_20
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 1966
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fcf078178f0c2c0800000000000000
+      internalID: -4413254468342132856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_21
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1958
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7f46289e43d0010800000000000000
+      internalID: 1156638856823764988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_22
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 1958
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71497db3a76331ca0800000000000000
+      internalID: -6047429976010550249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_23
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1959
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac89f1925b236f50800000000000000
+      internalID: 6873385089933872295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_24
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 1954
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7911580ccb0120600800000000000000
+      internalID: 432926917050831255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_25
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1963
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5510d390da42c80800000000000000
+      internalID: -8348357554048248388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_26
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 1964
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb0a8b93e03d4a40800000000000000
+      internalID: 5353989286138612681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_27
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 1963
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f183efb14ba056b30800000000000000
+      internalID: 4279838789565560863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_28
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 1959
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b896e17e8782f61f0800000000000000
+      internalID: -1049575688415319669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_29
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 1962
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a3bdf4bb1524870800000000000000
+      internalID: 8665578497954757215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_30
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1961
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7d153265da27a40800000000000000
+      internalID: 5364540691623040989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_31
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 1954
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651b6862033add230800000000000000
+      internalID: 3665265098949570902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_32
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 1905
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef82e1643af7afb40800000000000000
+      internalID: 5474828636255037694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 366
+        height: 1852
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d9de221f06340a0800000000000000
+      internalID: -6898563615412085494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1759
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e5306b28de53d20800000000000000
+      internalID: 3257771051127627279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1730
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5f6d3193b316a50800000000000000
+      internalID: 6512551652486477255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1724
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746d09a72507bf510800000000000000
+      internalID: 1583983193496802887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1648
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc691047b8a6f630800000000000000
+      internalID: 3960538427326819546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1634
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199f1845fe1629ad0800000000000000
+      internalID: -2696985546298623599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1609
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b6252933a3a6050800000000000000
+      internalID: 5794507863738182493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 323
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604ea0c74770b4bb0800000000000000
+      internalID: -4950855168485039098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 299
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95facb387dc213a20800000000000000
+      internalID: 3040260527591567193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 280
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0638eddaab721e550800000000000000
+      internalID: 6188271045718213472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 155
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07265f4c2427c750800000000000000
+      internalID: 6325063974393358093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 133
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bd06631841a11c0800000000000000
+      internalID: -4532287529799328954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 125
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da24313c71b72dc0800000000000000
+      internalID: -3663764624883045679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 93
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a33d8cc46b8d740800000000000000
+      internalID: 5177088212565441099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_47
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 137
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f978bf33cd31a50800000000000000
+      internalID: 6490773603792428827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_48
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 122
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b32e0355affc280800000000000000
+      internalID: -9020716284800517293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_49
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 473
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7620436c04bb330800000000000000
+      internalID: 3727644336599492531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_50
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1734
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0154bd22fcc29ea70800000000000000
+      internalID: 8856659410355438864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_51
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1724
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebe8c89f682edfc0800000000000000
+      internalID: -3468290203258917913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_52
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1717
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2688cf50ed878da90800000000000000
+      internalID: -7288943101920638878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_53
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1665
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4324abfa3c37bc830800000000000000
+      internalID: 4092491970700263988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_54
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1655
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca0de3cf7f6bece0800000000000000
+      internalID: -1374882666692932924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_55
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 233
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41dd4e16cc526c930800000000000000
+      internalID: 4163056465296547092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_56
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 219
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6318fc75e206438d0800000000000000
+      internalID: -2867561310570184394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_57
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 161
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3bf0472711e93f0800000000000000
+      internalID: -892256492901649414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_58
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1643
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e91d7aa62fdb4d0800000000000000
+      internalID: -3117068827174527364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_59
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 271
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3824ae06fa2239760800000000000000
+      internalID: 7463347144123630211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_60
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 155
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282d6cf4091e871c0800000000000000
+      internalID: -4505603417254210942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_61
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1705
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3eba94981f6b210800000000000000
+      internalID: 1348530710392857509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_62
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 295
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5ee51dce9657f90800000000000000
+      internalID: -6956537583558007324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_63
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1203
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33cf303fc9155fea0800000000000000
+      internalID: -5839671607282107341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_64
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 138
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9669b8705494840800000000000000
+      internalID: 5208770342739667444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_65
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 246
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a995dfc41e1970860800000000000000
+      internalID: 7496120501626821018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_66
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 234
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2b7f9ac50f30f80800000000000000
+      internalID: -8141399420576484695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_67
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 175
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64d9a8a3135b0b70800000000000000
+      internalID: 8866271635308139626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_68
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 334
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e038cf632c936a0800000000000000
+      internalID: -6468925848320537019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_69
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 148
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab70123967d29de0800000000000000
+      internalID: -1327762093309396056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_70
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 141
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be576dd363562040800000000000000
+      internalID: 4622473755923799733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_71
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 267
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6c8a96a2069d1e0800000000000000
+      internalID: -2172599609951992091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_72
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 222
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d66962db6a072710800000000000000
+      internalID: 1668313645171959506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_73
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1723
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b30a5fd3fc6f850800000000000000
+      internalID: 6410538984629353237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_74
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1620
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2648d61c8e63ca0800000000000000
+      internalID: -6037382332979846465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_75
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 354
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4e7e43e0c9d8600800000000000000
+      internalID: 472205120774857978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_76
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 264
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c989543d4e186100800000000000000
+      internalID: 101364308555434441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_77
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 136
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b11396a4493eab60800000000000000
+      internalID: 7759202175021158841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_78
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 310
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e4c77662515f790800000000000000
+      internalID: -7497062749999182299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_79
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 142
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ad647de3f68c100800000000000000
+      internalID: 128474905070459547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_80
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 334
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762a2732fae908d30800000000000000
+      internalID: 4431716508383748711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_81
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1650
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d722194d2670dd80800000000000000
+      internalID: -8227946582334363687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_82
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 161
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2292eb84a8139c50800000000000000
+      internalID: 6670702568066421295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_83
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1713
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9688c25c8741be0800000000000000
+      internalID: -1507447187011245634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_84
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1707
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e87ca5dbe6209c70800000000000000
+      internalID: 8975716851693418725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_85
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 263
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7366b39365f6fcf0800000000000000
+      internalID: -218717723852119170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_86
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 253
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d616da43b3c5800800000000000000
+      internalID: 602421547593985415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_87
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1748
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537ad74fbc3118380800000000000000
+      internalID: -8970867216044153035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_88
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 375
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898aa35c44900f9e0800000000000000
+      internalID: -1589760477490403176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_89
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 318
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9162c7485a161170800000000000000
+      internalID: 8148729542236856732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_90
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 242
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbdc427a0d8fb2680800000000000000
+      internalID: -8778649473587556932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_91
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 156
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b4378b1950318b0800000000000000
+      internalID: -5182792622750348405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_92
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 138
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1031d776b918c400800000000000000
+      internalID: 344553642978783262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_93
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1442
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c914407c6fae16e0800000000000000
+      internalID: -1864860315409966653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_94
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 258
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3519465b387c74580800000000000000
+      internalID: -8842879974820769453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_95
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 324
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea21ab6734be42a0800000000000000
+      internalID: -6751260641259869459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_96
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 304
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb1866f23520dad0800000000000000
+      internalID: -2679600877472834615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_97
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 226
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf875ac270ec58a20800000000000000
+      internalID: 3064081651704625403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_98
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 145
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dfbd16b47f60550800000000000000
+      internalID: 6126856246220553517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_99
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1718
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bf696316f45b240800000000000000
+      internalID: 4806835456234158918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_100
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1719
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1626c96505920a3d0800000000000000
+      internalID: -3197510310405840287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_101
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 230
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5a8d6690535a250800000000000000
+      internalID: 5955224396763801022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_102
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 124
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb79e65b1edbbdc0800000000000000
+      internalID: -3622057266285806617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_103
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1735
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab1fd06e13e4e680800000000000000
+      internalID: -8726600458323420247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_104
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1735
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d636f037f233373d0800000000000000
+      internalID: -3210165830498163859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_105
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 99
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b28e3acfa902cc0800000000000000
+      internalID: -3737817280845173942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_106
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 56
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82af867950104a80800000000000000
+      internalID: -8484763721538755957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_107
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f712fc2f3ae0b2d0800000000000000
+      internalID: -3264852172785707019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_108
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 0
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6dcd0c9cc7cb7a0800000000000000
+      internalID: -6360071367788013883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_109
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 8
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e033c76480826bbe0800000000000000
+      internalID: -1461937013027753202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_110
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 23
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47baa06d9e6937b0800000000000000
+      internalID: -5244038668885510324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_111
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eaca723916110830800000000000000
+      internalID: 4035531038577576676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_112
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 5
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91f056597dbe8d10800000000000000
+      internalID: 2129848002629661086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_113
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 12
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4686968685e8680800000000000000
+      internalID: -8750959820466002721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_114
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 8
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5814e66a98c0a5050800000000000000
+      internalID: 5789954056280490373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_115
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 0
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16e9c4c87cd9e380800000000000000
+      internalID: -8941373173911656931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_116
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 15
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e461b84d696932e0800000000000000
+      internalID: -2145567829373393690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_117
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 18
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ae94e2c349f9500800000000000000
+      internalID: 405205477682178706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_118
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 62
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8570e33c6a45b4690800000000000000
+      internalID: -7616901269550135464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_119
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 1347
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd180e1ee430cf730800000000000000
+      internalID: 4034103003549041116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_120
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7091d41b30f6a60800000000000000
+      internalID: 7669352750472824767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_121
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 33
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09a7e44f69468580800000000000000
+      internalID: -8825285677539677937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_122
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 37
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a9edd101cc81220800000000000000
+      internalID: 2456937966323276399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_123
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 40
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d18cc5fc3b0a0420800000000000000
+      internalID: 2596900491582276049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_124
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 33
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68a9ef963e2b1380800000000000000
+      internalID: -8999548618223802257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_125
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 33
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a69dc1f7a252630800000000000000
+      internalID: 3901571377619626577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_126
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71276bbec53e71590800000000000000
+      internalID: -7703438649362845161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_127
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 12
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5012e24ea61b68d40800000000000000
+      internalID: 5586347460452557061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_128
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 23
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d8121c9e741bb00800000000000000
+      internalID: 842533674588147061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_129
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 15
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28181ed566658ce40800000000000000
+      internalID: 5676882327962222978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_130
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 38
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a157c4add1bed9f0800000000000000
+      internalID: -441720147925315163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_131
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 32
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8144e60021eaa4740800000000000000
+      internalID: 5137109717309342744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_132
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 4
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518715323c40588b0800000000000000
+      internalID: -5150705362670618603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_133
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 29
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fabd2af6460e220800000000000000
+      internalID: 2513119022709190467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_134
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 5
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619fa9b028fec2bb0800000000000000
+      internalID: -4959325747822266090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_135
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906165a8b81cf3350800000000000000
+      internalID: 5998726033746302473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_136
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 33
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb59cb85c26fbea70800000000000000
+      internalID: 8857443762481960382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_137
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 33
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e37c6b0b358f37d0800000000000000
+      internalID: -2936481943381052446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_138
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 12
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832c8f116e1979ca0800000000000000
+      internalID: -6010174760372616648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_139
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 17
+        width: 40
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9e9936e0ae70380800000000000000
+      internalID: -9004971582382544442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_140
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 42
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbba1f9f75c38520800000000000000
+      internalID: 2703221353273277407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_141
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 6
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a61296889aa10fb0800000000000000
+      internalID: -4683274565419133280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_142
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 9
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9396f42551072a240800000000000000
+      internalID: 4801523389607930169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_143
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 15
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8674df9f6094d250800000000000000
+      internalID: 5968554215270020748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_144
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 0
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebcc90284006b24b0800000000000000
+      internalID: -5464168150406148930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_145
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 37
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790c78e5eacfd3420800000000000000
+      internalID: 2611521184785219735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_146
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 14
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0935913ea3a784b90800000000000000
+      internalID: -7257416406170774640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_147
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 44
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83545533a6d6d040800000000000000
+      internalID: 4672157659906200461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_148
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 32
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f28d7edebbf4b60800000000000000
+      internalID: 7732605715689778993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_149
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 5
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2c2d0b7212aa3c0800000000000000
+      internalID: -4347626035918749018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_150
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 35
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1a9ece40df27430800000000000000
+      internalID: 3779361234913698235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_151
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 17
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918c724f1fb2356b0800000000000000
+      internalID: -5308851217556322279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_152
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 22
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb026090f96b14f0800000000000000
+      internalID: -856974822148535334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_153
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 14
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0b6230239a55510800000000000000
+      internalID: 1537320880083218633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_154
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 11
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e01411fab49f92e0800000000000000
+      internalID: -2116809769211391776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_155
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 19
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8457c01dec4e540800000000000000
+      internalID: 5036377680559556847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_156
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 33
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1860428ed3838d20800000000000000
+      internalID: 3279609945347090461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_157
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 41
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acefff9778ddb79c0800000000000000
+      internalID: -3928302676013482294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_158
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 845
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae63903c62333c300800000000000000
+      internalID: 271116644146296554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_159
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 1350
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7faa127e6fc25e7e0800000000000000
+      internalID: -1736932642330137865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_160
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 814
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6499c46b802c08d80800000000000000
+      internalID: -8250381174668748474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_161
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 714
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804de41efa4e76a60800000000000000
+      internalID: 7667348334672008200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_162
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 783
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20e0314b3bed1230800000000000000
+      internalID: 3611301115950325806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_163
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 779
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbb9eae301397e60800000000000000
+      internalID: 7960447709249911796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_164
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 679
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6f1be1c797666b0800000000000000
+      internalID: -5303417937184295181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_165
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 901
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7dea736d174f2e0800000000000000
+      internalID: -2092922761949292557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_166
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 848
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715777a97f6fb8a60800000000000000
+      internalID: 7677501533092017431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_167
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 1146
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73f5330baed49fd0800000000000000
+      internalID: -2335997480623803526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_168
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 847
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d56eb21a9b9ad60800000000000000
+      internalID: 7902051123075636544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_169
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 817
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37efdc1c8af64370800000000000000
+      internalID: 8306602042418259772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_170
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 0
+        width: 231
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f81deb146748940800000000000000
+      internalID: 5297489086440902497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_171
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 2
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a399a9dbd876880800000000000000
+      internalID: -8617763516468086236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_172
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 33
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21dbefe8b8f9ea10800000000000000
+      internalID: 1939354587742589228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_173
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 17
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad5931f80d15dcd0800000000000000
+      internalID: -2534087291082023519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_174
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 4
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0029de57d6264bc70800000000000000
+      internalID: 8985915378780443136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_175
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 0
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d128a6473601a7160800000000000000
+      internalID: 7023944588178653725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_176
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 9
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615f824b0e7274bd0800000000000000
+      internalID: -2646102410008136426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_177
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 16
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea47448663658a920800000000000000
+      internalID: 3001743943319975086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_178
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 35
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1870717fafd920f30800000000000000
+      internalID: 4540365075555747713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_179
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 3
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8b39ee755e633a0800000000000000
+      internalID: -6685904430957348663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_180
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 0
+        width: 79
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374f22bb697aad180800000000000000
+      internalID: -9089768632067361677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_181
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6520c76cb1cb2b40800000000000000
+      internalID: 5416635991781811564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_182
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 12
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a204087c40361f730800000000000000
+      internalID: 4031112013651394602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_Lazer_Mavi_183
+      rect:
+        serializedVersion: 2
+        x: 1991
+        y: 19
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e60c7ce55e6abb0800000000000000
+      internalID: -4924996947242095071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bullet_Lazer_Mavi_0: 8491522827715490654
+      Bullet_Lazer_Mavi_1: 1463224497445854715
+      Bullet_Lazer_Mavi_10: -4189341125735854888
+      Bullet_Lazer_Mavi_100: -3197510310405840287
+      Bullet_Lazer_Mavi_101: 5955224396763801022
+      Bullet_Lazer_Mavi_102: -3622057266285806617
+      Bullet_Lazer_Mavi_103: -8726600458323420247
+      Bullet_Lazer_Mavi_104: -3210165830498163859
+      Bullet_Lazer_Mavi_105: -3737817280845173942
+      Bullet_Lazer_Mavi_106: -8484763721538755957
+      Bullet_Lazer_Mavi_107: -3264852172785707019
+      Bullet_Lazer_Mavi_108: -6360071367788013883
+      Bullet_Lazer_Mavi_109: -1461937013027753202
+      Bullet_Lazer_Mavi_11: 5210417472798090262
+      Bullet_Lazer_Mavi_110: -5244038668885510324
+      Bullet_Lazer_Mavi_111: 4035531038577576676
+      Bullet_Lazer_Mavi_112: 2129848002629661086
+      Bullet_Lazer_Mavi_113: -8750959820466002721
+      Bullet_Lazer_Mavi_114: 5789954056280490373
+      Bullet_Lazer_Mavi_115: -8941373173911656931
+      Bullet_Lazer_Mavi_116: -2145567829373393690
+      Bullet_Lazer_Mavi_117: 405205477682178706
+      Bullet_Lazer_Mavi_118: -7616901269550135464
+      Bullet_Lazer_Mavi_119: 4034103003549041116
+      Bullet_Lazer_Mavi_12: 1282026372237772564
+      Bullet_Lazer_Mavi_120: 7669352750472824767
+      Bullet_Lazer_Mavi_121: -8825285677539677937
+      Bullet_Lazer_Mavi_122: 2456937966323276399
+      Bullet_Lazer_Mavi_123: 2596900491582276049
+      Bullet_Lazer_Mavi_124: -8999548618223802257
+      Bullet_Lazer_Mavi_125: 3901571377619626577
+      Bullet_Lazer_Mavi_126: -7703438649362845161
+      Bullet_Lazer_Mavi_127: 5586347460452557061
+      Bullet_Lazer_Mavi_128: 842533674588147061
+      Bullet_Lazer_Mavi_129: 5676882327962222978
+      Bullet_Lazer_Mavi_13: 2119440927747477039
+      Bullet_Lazer_Mavi_130: -441720147925315163
+      Bullet_Lazer_Mavi_131: 5137109717309342744
+      Bullet_Lazer_Mavi_132: -5150705362670618603
+      Bullet_Lazer_Mavi_133: 2513119022709190467
+      Bullet_Lazer_Mavi_134: -4959325747822266090
+      Bullet_Lazer_Mavi_135: 5998726033746302473
+      Bullet_Lazer_Mavi_136: 8857443762481960382
+      Bullet_Lazer_Mavi_137: -2936481943381052446
+      Bullet_Lazer_Mavi_138: -6010174760372616648
+      Bullet_Lazer_Mavi_139: -9004971582382544442
+      Bullet_Lazer_Mavi_14: 4795528177773875587
+      Bullet_Lazer_Mavi_140: 2703221353273277407
+      Bullet_Lazer_Mavi_141: -4683274565419133280
+      Bullet_Lazer_Mavi_142: 4801523389607930169
+      Bullet_Lazer_Mavi_143: 5968554215270020748
+      Bullet_Lazer_Mavi_144: -5464168150406148930
+      Bullet_Lazer_Mavi_145: 2611521184785219735
+      Bullet_Lazer_Mavi_146: -7257416406170774640
+      Bullet_Lazer_Mavi_147: 4672157659906200461
+      Bullet_Lazer_Mavi_148: 7732605715689778993
+      Bullet_Lazer_Mavi_149: -4347626035918749018
+      Bullet_Lazer_Mavi_15: 8526118544768335519
+      Bullet_Lazer_Mavi_150: 3779361234913698235
+      Bullet_Lazer_Mavi_151: -5308851217556322279
+      Bullet_Lazer_Mavi_152: -856974822148535334
+      Bullet_Lazer_Mavi_153: 1537320880083218633
+      Bullet_Lazer_Mavi_154: -2116809769211391776
+      Bullet_Lazer_Mavi_155: 5036377680559556847
+      Bullet_Lazer_Mavi_156: 3279609945347090461
+      Bullet_Lazer_Mavi_157: -3928302676013482294
+      Bullet_Lazer_Mavi_158: 271116644146296554
+      Bullet_Lazer_Mavi_159: -1736932642330137865
+      Bullet_Lazer_Mavi_16: -1900888742057438662
+      Bullet_Lazer_Mavi_160: -8250381174668748474
+      Bullet_Lazer_Mavi_161: 7667348334672008200
+      Bullet_Lazer_Mavi_162: 3611301115950325806
+      Bullet_Lazer_Mavi_163: 7960447709249911796
+      Bullet_Lazer_Mavi_164: -5303417937184295181
+      Bullet_Lazer_Mavi_165: -2092922761949292557
+      Bullet_Lazer_Mavi_166: 7677501533092017431
+      Bullet_Lazer_Mavi_167: -2335997480623803526
+      Bullet_Lazer_Mavi_168: 7902051123075636544
+      Bullet_Lazer_Mavi_169: 8306602042418259772
+      Bullet_Lazer_Mavi_17: 120174461201721658
+      Bullet_Lazer_Mavi_170: 5297489086440902497
+      Bullet_Lazer_Mavi_171: -8617763516468086236
+      Bullet_Lazer_Mavi_172: 1939354587742589228
+      Bullet_Lazer_Mavi_173: -2534087291082023519
+      Bullet_Lazer_Mavi_174: 8985915378780443136
+      Bullet_Lazer_Mavi_175: 7023944588178653725
+      Bullet_Lazer_Mavi_176: -2646102410008136426
+      Bullet_Lazer_Mavi_177: 3001743943319975086
+      Bullet_Lazer_Mavi_178: 4540365075555747713
+      Bullet_Lazer_Mavi_179: -6685904430957348663
+      Bullet_Lazer_Mavi_18: -7313979948937070202
+      Bullet_Lazer_Mavi_180: -9089768632067361677
+      Bullet_Lazer_Mavi_181: 5416635991781811564
+      Bullet_Lazer_Mavi_182: 4031112013651394602
+      Bullet_Lazer_Mavi_183: -4924996947242095071
+      Bullet_Lazer_Mavi_19: 4300184058660617015
+      Bullet_Lazer_Mavi_2: -1749514939541938890
+      Bullet_Lazer_Mavi_20: -4413254468342132856
+      Bullet_Lazer_Mavi_21: 1156638856823764988
+      Bullet_Lazer_Mavi_22: -6047429976010550249
+      Bullet_Lazer_Mavi_23: 6873385089933872295
+      Bullet_Lazer_Mavi_24: 432926917050831255
+      Bullet_Lazer_Mavi_25: -8348357554048248388
+      Bullet_Lazer_Mavi_26: 5353989286138612681
+      Bullet_Lazer_Mavi_27: 4279838789565560863
+      Bullet_Lazer_Mavi_28: -1049575688415319669
+      Bullet_Lazer_Mavi_29: 8665578497954757215
+      Bullet_Lazer_Mavi_3: -5808780604940543444
+      Bullet_Lazer_Mavi_30: 5364540691623040989
+      Bullet_Lazer_Mavi_31: 3665265098949570902
+      Bullet_Lazer_Mavi_32: 5474828636255037694
+      Bullet_Lazer_Mavi_33: -6898563615412085494
+      Bullet_Lazer_Mavi_34: 3257771051127627279
+      Bullet_Lazer_Mavi_35: 6512551652486477255
+      Bullet_Lazer_Mavi_36: 1583983193496802887
+      Bullet_Lazer_Mavi_37: 3960538427326819546
+      Bullet_Lazer_Mavi_38: -2696985546298623599
+      Bullet_Lazer_Mavi_39: 5794507863738182493
+      Bullet_Lazer_Mavi_4: 4987122673765731158
+      Bullet_Lazer_Mavi_40: -4950855168485039098
+      Bullet_Lazer_Mavi_41: 3040260527591567193
+      Bullet_Lazer_Mavi_42: 6188271045718213472
+      Bullet_Lazer_Mavi_43: 6325063974393358093
+      Bullet_Lazer_Mavi_44: -4532287529799328954
+      Bullet_Lazer_Mavi_45: -3663764624883045679
+      Bullet_Lazer_Mavi_46: 5177088212565441099
+      Bullet_Lazer_Mavi_47: 6490773603792428827
+      Bullet_Lazer_Mavi_48: -9020716284800517293
+      Bullet_Lazer_Mavi_49: 3727644336599492531
+      Bullet_Lazer_Mavi_5: -6809492725526006996
+      Bullet_Lazer_Mavi_50: 8856659410355438864
+      Bullet_Lazer_Mavi_51: -3468290203258917913
+      Bullet_Lazer_Mavi_52: -7288943101920638878
+      Bullet_Lazer_Mavi_53: 4092491970700263988
+      Bullet_Lazer_Mavi_54: -1374882666692932924
+      Bullet_Lazer_Mavi_55: 4163056465296547092
+      Bullet_Lazer_Mavi_56: -2867561310570184394
+      Bullet_Lazer_Mavi_57: -892256492901649414
+      Bullet_Lazer_Mavi_58: -3117068827174527364
+      Bullet_Lazer_Mavi_59: 7463347144123630211
+      Bullet_Lazer_Mavi_6: -8113861792994816467
+      Bullet_Lazer_Mavi_60: -4505603417254210942
+      Bullet_Lazer_Mavi_61: 1348530710392857509
+      Bullet_Lazer_Mavi_62: -6956537583558007324
+      Bullet_Lazer_Mavi_63: -5839671607282107341
+      Bullet_Lazer_Mavi_64: 5208770342739667444
+      Bullet_Lazer_Mavi_65: 7496120501626821018
+      Bullet_Lazer_Mavi_66: -8141399420576484695
+      Bullet_Lazer_Mavi_67: 8866271635308139626
+      Bullet_Lazer_Mavi_68: -6468925848320537019
+      Bullet_Lazer_Mavi_69: -1327762093309396056
+      Bullet_Lazer_Mavi_7: 3655477581096806865
+      Bullet_Lazer_Mavi_70: 4622473755923799733
+      Bullet_Lazer_Mavi_71: -2172599609951992091
+      Bullet_Lazer_Mavi_72: 1668313645171959506
+      Bullet_Lazer_Mavi_73: 6410538984629353237
+      Bullet_Lazer_Mavi_74: -6037382332979846465
+      Bullet_Lazer_Mavi_75: 472205120774857978
+      Bullet_Lazer_Mavi_76: 101364308555434441
+      Bullet_Lazer_Mavi_77: 7759202175021158841
+      Bullet_Lazer_Mavi_78: -7497062749999182299
+      Bullet_Lazer_Mavi_79: 128474905070459547
+      Bullet_Lazer_Mavi_8: -8091207430029058661
+      Bullet_Lazer_Mavi_80: 4431716508383748711
+      Bullet_Lazer_Mavi_81: -8227946582334363687
+      Bullet_Lazer_Mavi_82: 6670702568066421295
+      Bullet_Lazer_Mavi_83: -1507447187011245634
+      Bullet_Lazer_Mavi_84: 8975716851693418725
+      Bullet_Lazer_Mavi_85: -218717723852119170
+      Bullet_Lazer_Mavi_86: 602421547593985415
+      Bullet_Lazer_Mavi_87: -8970867216044153035
+      Bullet_Lazer_Mavi_88: -1589760477490403176
+      Bullet_Lazer_Mavi_89: 8148729542236856732
+      Bullet_Lazer_Mavi_9: -6570881888763456589
+      Bullet_Lazer_Mavi_90: -8778649473587556932
+      Bullet_Lazer_Mavi_91: -5182792622750348405
+      Bullet_Lazer_Mavi_92: 344553642978783262
+      Bullet_Lazer_Mavi_93: -1864860315409966653
+      Bullet_Lazer_Mavi_94: -8842879974820769453
+      Bullet_Lazer_Mavi_95: -6751260641259869459
+      Bullet_Lazer_Mavi_96: -2679600877472834615
+      Bullet_Lazer_Mavi_97: 3064081651704625403
+      Bullet_Lazer_Mavi_98: 6126856246220553517
+      Bullet_Lazer_Mavi_99: 4806835456234158918
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
